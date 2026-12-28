@@ -34,10 +34,10 @@ test("pure helpers", () => {
   assert.equal(langForTarget("something-else"), "");
 });
 
-test("the nine expected pages were built, in navigation order", () => {
+test("the ten expected pages were built, in navigation order", () => {
   const order = readFileSync(join(root, "src", "order.txt"), "utf8").trim().split("\n");
   assert.deepEqual(order.slice().sort(), pages.slice().sort());
-  assert.equal(order.length, 9);
+  assert.equal(order.length, 10);
 });
 
 for (const name of pages) {
@@ -157,6 +157,20 @@ test("story: popovers are keyboard-reachable on the first rendering only", () =>
   const ipaWord = document.querySelector(".au-ipa_dn x-out");
   ipaWord.dispatchEvent(new document.defaultView.Event("click", {bubbles: true}));
   assert.equal(tip.textContent, "day (n)");
+});
+
+test("pvm: every form is shown as the source prints it, and markdown did not reshape it", () => {
+  const {document} = load("pvm.html").window;
+  const cells = (target) => [...document.querySelectorAll(`.au-target-inline.au-${target} x-out`)].map((x) => x.firstChild.textContent);
+  const forms = cells("pvm");
+  assert.ok(forms.length >= 55 + 3, `expected every form plus the story links, got ${forms.length}`);
+  for (const printed of ["*k-ma", "k-maː", "*cin/cən", "*kuːrˀ", "rkoʔ", "*-ŋamʔ (?)", "*/saŋ ∽ saaŋ/", "tkal"]) {
+    assert.ok(forms.includes(printed), `missing form ${printed}`);
+  }
+  assert.equal(document.querySelectorAll("main td em, main td strong em").length, 0, "an asterisk was read as emphasis");
+  assert.deepEqual(cells("pvm_coda").filter((f) => f === "tkaj"), ["tkaj"]);
+  for (const id of ["cf-terminology", "cf-north-south-voicing", "cf-gao"]) assert.ok(document.getElementById(id), id);
+  assert.equal(document.querySelectorAll("main td code").length >= 23, true, "every rule id is listed");
 });
 
 test("no unresolved gloss placeholders anywhere in the built site", () => {

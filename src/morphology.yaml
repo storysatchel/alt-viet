@@ -176,6 +176,33 @@ rules:
     - ["X", "x"]
     - ["[‹›]", ""]
 
+  # ------------------------------------------------------------------
+  # Proto-Viet-Muong. Only changes that a source states in segment notation are
+  # executable here, and each group is tagged with the id of the rule in
+  # data/pvm/rules.json it encodes (a test checks the tags and the quotations
+  # behind them). The environment "final consonant" is the end of the
+  # syllable, optionally followed by Ferlus's glottal constriction mark ˀ.
+  # Nothing here touches initials, vowels, presyllables or tone; the Sound
+  # change and PVM pages say which stated changes are not encoded and why.
+  # ------------------------------------------------------------------
+
+  # pvm-rule: R-FINAL-S-L
+  #   Ferlus 2004 §3 p.299: ancient lateral final -l > Viet -i/-y; ancient final
+  #   fricative -s > -lʰ > Viet -i/-y. (-p -t -c -k > -p -t -ch/-c: no change here.)
+  # pvm-rule: R-FINAL-H-RETENTION
+  #   Sidwell & Alves 2021 Table 3 p.181: *-lh > -j in Viet. -j is the Viet
+  #   offglide that Ferlus writes -i/-y.
+  pvm_final_s_l:
+    - ["s(?=ˀ?(?:$|[ /]))", "lʰ"]
+    - ["lʰ(?=ˀ?(?:$|[ /]))", "j"]
+    - ["l(?=ˀ?(?:$|[ /]))", "j"]
+
+  # pvm-rule: R-FINAL-H-RETENTION
+  #   Ferlus 2014 'Tonogenèse' PDF p.3: the archaising Vietic languages keep
+  #   final -h; Viet-Muong lose it (-ø).
+  pvm_final_h:
+    - ["h(?=ˀ?(?:$|[ /]))", ""]
+
 targets:
   # --- the corpus as written: modern standard quốc ngữ (NFC) -----------
   modern:
@@ -265,3 +292,24 @@ targets:
     post:
       - ["(^| )v", "$1b"]
       - ["(^| )V", "$1B"]
+
+  # --- Proto-Viet-Muong, as printed by the sources (see the PVM page) -----
+  # The `pvm` column is read verbatim (cell: verbatim, an Audition extension),
+  # so asterisks, ˀ, hyphens, brackets, alternations and (?) arrive exactly as
+  # in the source. Forms are data: nothing derives them, and no target below
+  # reaches them from mv, dn or dt.
+  pvm:
+    column: pvm
+    cell: verbatim
+    fallback: require-explicit
+    capPolicy: NoOp
+
+  # The source-stated changes to final consonants, applied to the printed form.
+  # A partial derivation: vowels, initials, presyllables and tone stay as printed.
+  pvm_coda:
+    fallback:
+      convertFrom: pvm
+    capPolicy: NoOp
+    post:
+      - "@pvm_final_s_l"
+      - "@pvm_final_h"

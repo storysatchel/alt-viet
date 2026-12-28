@@ -35,11 +35,14 @@ def translate(target, lines):
     return [l[2:-2] for l in lines_out]
 
 
-def lexicon_ids():
+def lexicon_ids(pvm=False):
+    """Ids in src/lexicon.csv. By default only the workshop's own lexemes, which have a
+    `translation`; the Proto-Viet-Muong rows (ids starting `pvm_`) have only a `pvm` form."""
     import csv
 
     with open(SRC / "lexicon.csv", encoding="utf-8", newline="") as f:
-        return [row["id"] for row in csv.DictReader(f)]
+        ids = [row["id"] for row in csv.DictReader(f)]
+    return [i for i in ids if i.startswith("pvm_") == pvm]
 
 
 def strip_tags(s):

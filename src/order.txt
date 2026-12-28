@@ -3,6 +3,7 @@ story.html
 interlinear.html
 history.html
 sound-change.html
+pvm.html
 pronunciation.html
 lexicon.html
 sources.html

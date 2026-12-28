@@ -10,6 +10,7 @@ and data/language_sources.tsv. This script writes:
   src/interlinear.md.au    word-by-word tables
   src/lexicon.md.au        the lexicon page
   src/sources.md.au        bibliography and per-segment provenance
+  src/pvm.md.au            the Proto-Viet-Muong page (see tools/pvm_stage.py and data/pvm/)
   src/assets/glosses.json  id -> English gloss, for the in-page word popovers
 
 Run `python3 tools/build_data.py` to regenerate, `--check` to verify that the
@@ -22,6 +23,9 @@ import json
 import sys
 import unicodedata
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import pvm_stage  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
@@ -66,9 +70,19 @@ class Data:
         self.sources = read_json("sources.json")
         self.by_id = {l["id"]: l for l in self.lexemes}
         self.anc_by_id = {a["lexeme_id"]: a for a in self.ancestral}
+        self.pvm = pvm_stage.Pvm()
         self.validate()
 
     def validate(self):
+        by_au_id = {au_id(l["id"]): l for l in self.lexemes}
+        pvm_entries = {e["id"]: e for e in self.pvm.entries}
+        for link in self.pvm.links:
+            lexeme = by_au_id.get(link["lexeme_id"])
+            if lexeme is None:
+                raise ValueError(f"pvm_links.tsv: {link['lexeme_id']} is not a lexicon entry")
+            viet = pvm_entries[link["pvm_entry"]]["viet"]
+            if nfc(viet) != lexeme["lemma"]:
+                raise ValueError(f"pvm_links.tsv: Viet reflex {viet!r} of {link['pvm_entry']} != lemma {lexeme['lemma']!r}")
         for s in self.segments:
             for key in ("id", "vi", "en"):
                 if nfc(s[key]) != s[key]:
@@ -129,7 +143,7 @@ def compound_parts(data):
 # lexicon.csv
 # --------------------------------------------------------------------------
 
-LEXICON_HEADER = ["id", "translation", "mv", "notes", "generator"]
+LEXICON_HEADER = ["id", "translation", "mv", "pvm", "notes", "generator"]
 
 
 def lexicon_rows(data):
@@ -139,15 +153,16 @@ def lexicon_rows(data):
         note = f"{l['gloss']} ({l['pos']})"
         if l.get("han"):
             note += f"; Sino-Vietnamese, Han {l['han']}"
-        rows.append([au_id(l["id"]), l["lemma"], anc["mv"] if anc else "", note, ""])
+        rows.append([au_id(l["id"]), l["lemma"], anc["mv"] if anc else "", "", note, ""])
     for a in data.ancestral:
         if a["lexeme_id"] in data.by_id:
             continue
-        rows.append([a["lexeme_id"], a["modern"], a["mv"], f"{a['gloss']} (attested example, not in the story)", ""])
+        rows.append([a["lexeme_id"], a["modern"], a["mv"], "", f"{a['gloss']} (attested example, not in the story)", ""])
     parts = compound_parts(data)
     for c in data.compounds:
         expr = "[" + "+".join("*" + au_id(p) for p in parts[c["id"]]) + "]"
-        rows.append([au_id(c["id"]), expr, "", f"{c['gloss']}" + (f"; {c['note']}" if c["note"] else ""), ""])
+        rows.append([au_id(c["id"]), expr, "", "", f"{c['gloss']}" + (f"; {c['note']}" if c["note"] else ""), ""])
+    rows.extend(pvm_stage.lexicon_rows(data.pvm))
     return rows
 
 
@@ -362,6 +377,7 @@ def generate(data):
         SRC / "interlinear.md.au": render_interlinear(data),
         SRC / "lexicon.md.au": render_lexicon_page(data),
         SRC / "sources.md.au": render_sources_page(data),
+        SRC / "pvm.md.au": pvm_stage.render_page(data.pvm),
         SRC / "assets" / "glosses.json": render_glosses_json(data),
     }
 
