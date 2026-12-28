@@ -33,13 +33,14 @@ A working draft. Four gates from the research bundle are open, and the site says
 
 ## Upstream contributions
 
-Building this site exposed four gaps in the multi-target Audition, fixed in one pull request,
+Building this site exposed five gaps in the multi-target Audition, fixed in one pull request,
 [gavmor/audition#5](https://github.com/gavmor/audition/pull/5), with tests:
 
 1. a `convertFrom` chain skipped the intermediate target's `post` rules;
 2. no per-target Unicode normalisation (`normalize: NFD`), needed to treat tone marks as characters;
 3. no way to share rules between targets (named `rules:` groups, included with `"@name"`);
-4. curly quotes, guillemets and dashes were glued to words instead of being punctuation.
+4. curly quotes, guillemets and dashes were glued to words instead of being punctuation;
+5. an inline `__@target ...__` span could only name a target listed in `--targets`.
 
 CI builds against that branch until the pull request is merged.
 

@@ -159,6 +159,13 @@ test("story: popovers are keyboard-reachable on the first rendering only", () =>
   assert.equal(tip.textContent, "day (n)");
 });
 
+test("no unresolved gloss placeholders anywhere in the built site", () => {
+  for (const name of pages) {
+    const text = readFileSync(join(docs, name), "utf8");
+    assert.doesNotMatch(text, /\(\w+\?\?\)/, `${name} has an unresolved (x??) gloss`);
+  }
+});
+
 test("stylesheet keeps the mobile layout rules and does not rely on hover alone", () => {
   const css = readFileSync(join(root, "src", "assets", "style.css"), "utf8");
   assert.match(css, /@media \(max-width: 767px\)[\s\S]*overflow-x: auto/);
