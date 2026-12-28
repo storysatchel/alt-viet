@@ -1,298 +1,267 @@
 ---
-# Compositional Neo-Chakobsa morphology for Audition (au)
-# Every feature is its own #TAG, applied sequentially left-to-right.
+# Vietnamese morphology and sound-change rules for the alt-viet workshop.
+#
+# Vietnamese is an isolating language: words do not inflect, so there are no
+# inflection tags beyond Audition's built-in #CAP (capitalise). Compounds are
+# written by juxtaposition, a space between syllables.
+#
+# Everything else is sound change, written as Audition `post` rules:
+#   lexicon.csv  `translation`  modern standard spelling (the corpus text)
+#   lexicon.csv  `mv`           Middle Vietnamese (1651) spelling, only where a
+#                               cluster initial is documented
+# and the targets below derive the other forms from those columns.
+# See the Sound change and Pronunciation pages for sources and status.
+inflections: {}
 
-inflections:
-  # --- Nominal Number ---
-  PL:
-    # Dictionary nominative plural of gifi; cases may use a different stem.
-    - ["^gifi$", "gaifi"]
-    - ["bit$", "bet"]
-    - ["^rudhi$", "raudhi"]
-    - ["^dimib$", "daimib"]
-    - ["^kaira$", "kairaa"]
-    - ["^gefth$", "gefth"]
-    - ["^ofma$", "ofma"]
-    - ["([aeiou])$", "$1n"]
-    - ["$", "i"]
-  SG:
-    - ["^(.*)$", "$1"]
+compound:
+  - ["$", "^", " ", ""]
 
-  # --- Nominal Case ---
-  NOM:
-    - ["^(.*)$", "$1"]
-  ACC:
-    - ["^rudhi$", "rudh"]
-    - ["^raudhi$", "rodh"]
-    - ["^dimib$", "dimbi"]
-    - ["^daimib$", "demba"]
-    - ["^gifi$", "gif"]
-    - ["^gefth$", "geftha"]
-    - ["^lisih$", "lis’hi"]
-    - ["^uzzuli$", "uzzul"]
-    - ["^nishi$", "ish"]
-    - ["([aeiou])$", "$1"]
-    - ["$", "i"]
-  GEN:
-    - ["^rudhi$", "rudha"]
-    - ["^raudhi$", "raudha"]
-    - ["^dimib$", "dimab"]
-    - ["^daimib$", "daimab"]
-    - ["^sihai$", "sihaya"]
-    - ["^vanir$", "vaanar"]
-    - ["([aeiou])$", "$1n"]
-    - ["$", "a"]
-  LOC:
-    - ["^([mbpf])", "um-$1"]
-    - ["^(.*)$", "un-$1"]
-  LOC_PLAIN:
-    - ["^(.*)$", "$1"]
-  ALL:
-    # Dictionary allative forms, keyed by singular and nominative plural.
-    - ["^gifi$", "a-gif"]
-    - ["^gaifi$", "a-gef"]
-    - ["^rudhi$", "a-rudh"]
-    - ["^raudhi$", "a-rodh"]
-    - ["^dimib$", "a-dimbi"]
-    - ["^daimib$", "a-demba"]
-    - ["^ekkeri$", "a-ker"]
-    - ["^(.*)$", "a-$1"]
-  ABL:
-    - ["^rudhi$", "is-rudha"]
-    - ["^raudhi$", "is-raudha"]
-    - ["^dimib$", "is-timab"]
-    - ["^daimib$", "is-taimab"]
-    - ["^(.*)$", "is-$1"]
+rules:
+  # ------------------------------------------------------------------
+  # Spelling-level sound changes. Each applies at the start of a syllable
+  # ("(^| )"), so it also works inside compounds such as "mlời khẩn cầu".
+  # ------------------------------------------------------------------
+  tl_to_tr:   # documented: tlước > trước, tlẻ > trẻ, tlên > trên
+    - ["(^| )tl", "$1tr"]
+    - ["(^| )Tl", "$1Tr"]
+  bl_to_gi:   # documented northern outcome: blăng > giăng, blời > giời
+    - ["(^| )bl", "$1gi"]
+    - ["(^| )Bl", "$1Gi"]
+  bl_to_tr:   # documented southern outcome, and modern spelling: blời > trời
+    - ["(^| )bl", "$1tr"]
+    - ["(^| )Bl", "$1Tr"]
+  ml_to_nh:   # documented northern outcome, via mnh: mlời > nhời
+    - ["(^| )ml", "$1nh"]
+    - ["(^| )Ml", "$1Nh"]
+  ml_to_l:    # documented southern outcome, and modern spelling: mlời > lời
+    - ["(^| )ml", "$1l"]
+    - ["(^| )Ml", "$1L"]
 
-  # --- Voice (applied first on verb citation form) ---
-  CAUS:
-    - ["^dimala$", "dimmuul"]
-    - ["^bela$", "belluu"]
-    - ["^heshiga$", "hesshuug"]
-    - ["^gasa$", "gassu"]
-    - ["^(.*)$", "$1"]
-  PASS:
-    - ["^dimala$", "dimaalas"]
-    - ["^bela$", "belaas"]
-    - ["^heshiga$", "heshiigas"]
-    - ["a$", "aas"]
-    - ["$", "as"]
+  # ------------------------------------------------------------------
+  # Grapheme-to-IPA, shared by both dialect profiles. Provisional: a broad
+  # transcription of the spelling, not a phonetic study. It runs on NFD text,
+  # so tone marks and vowel marks are separate combining characters:
+  #   U+0300 grave, U+0301 acute, U+0303 tilde, U+0309 hook, U+0323 dot below
+  #   U+0306 breve, U+0302 circumflex, U+031B horn
+  # Syllables are wrapped in ‹ › and carry a tone marker ¹..⁶ (ngang, huyền,
+  # hỏi, ngã, sắc, nặng) until the last rules turn it into tone letters.
+  # ASCII IPA vowels are written as capitals (A E I O U) while rules run so
+  # that they are not converted twice; the last rules lower-case them.
+  # ------------------------------------------------------------------
+  ipa_prepare:
+    - ["A", "a"]
+    - ["B", "b"]
+    - ["C", "c"]
+    - ["D", "d"]
+    - ["E", "e"]
+    - ["G", "g"]
+    - ["H", "h"]
+    - ["I", "i"]
+    - ["K", "k"]
+    - ["L", "l"]
+    - ["M", "m"]
+    - ["N", "n"]
+    - ["O", "o"]
+    - ["P", "p"]
+    - ["Q", "q"]
+    - ["R", "r"]
+    - ["S", "s"]
+    - ["T", "t"]
+    - ["U", "u"]
+    - ["V", "v"]
+    - ["X", "x"]
+    - ["Y", "y"]
+    - ["Đ", "đ"]
+    - ["([^ ,.;:!?“”‘’()]+)", "‹$1›"]
+    - ["‹([^›]*)\u0300([^›]*)›", "‹$1$2²›"]
+    - ["‹([^›]*)\u0309([^›]*)›", "‹$1$2³›"]
+    - ["‹([^›]*)\u0303([^›]*)›", "‹$1$2⁴›"]
+    - ["‹([^›]*)\u0301([^›]*)›", "‹$1$2⁵›"]
+    - ["‹([^›]*)\u0323([^›]*)›", "‹$1$2⁶›"]
+    - ["‹([^›²³⁴⁵⁶]*)›", "‹$1¹›"]
 
-  # --- Aspect (applied after Voice) ---
-  IMPF:
-    - ["^dimala$", "dimaal"]
-    - ["^heshiga$", "heshiig"]
-    - ["^(.*)$", "$1"]
-  PERF:
-    - ["^dimala$", "dinl"]
-    - ["^bela$", "bell"]
-    - ["^heshiga$", "heshg"]
-    - ["^dimmuul$", "dimmul"]
-    - ["^belluu$", "bellu"]
-    - ["^hesshuug$", "hesshug"]
-    - ["^dimaalas$", "dinlas"]
-    - ["^belaas$", "bellas"]
-    - ["^heshiigas$", "heshgas"]
-    - ["^(.*)$", "$1"]
+  ipa_onsets_common:
+    - ["‹ngh", "‹ŋ"]
+    - ["‹ng", "‹ŋ"]
+    - ["‹nh", "‹ɲ"]
+    - ["‹ph", "‹f"]
+    - ["‹th", "‹tʰ"]
+    - ["‹kh", "‹X"]
+    - ["‹gh", "‹ɣ"]
+    - ["‹qu", "‹kw"]
+    - ["‹c(?!h)", "‹k"]
+    - ["‹q", "‹k"]
+    - ["‹ch", "‹c"]
+    - ["‹đ", "‹ɗ"]
+    - ["‹b", "‹ɓ"]
+    - ["‹g(?!i)", "‹ɣ"]
 
-  # --- Person / Number / Relative / Mood ---
-  1SG:
-    - ["^dimala$", "dimaalii"]
-    - ["^bela$", "belii"]
-    - ["^belluu$", "belluuyi"]
-    - ["^bellu$", "belluyi"]
-    - ["^heshiga$", "heshiigii"]
-    - ["^rudhi$", "rudhii"]
-    - ["^gifth$", "gifthii"]
-    - ["^marri$", "marrii"]
-    - ["^azaagaha$", "azaagahayi"]
-    - ["[ai]$", "ii"]
-    - ["$", "ii"]
-  2SG:
-    - ["^ru$", "rush"]
-    - ["^dimala$", "dimaalash"]
-    - ["^yuchaa$", "yuchaash"]
-    - ["^dimib$", "dimbish"]
-    - ["^kaira$", "kairash"]
-    - ["^dinl$", "dinlasha"]
-    - ["^bell$", "bellasha"]
-    - ["^heshg$", "heshgasha"]
-    - ["^bellu$", "bellushu"]
-    - ["^belluu$", "belluush"]
-    - ["^dimmul$", "dimmulash"]
-    - ["^hesshug$", "hesshugash"]
-    - ["ii$", "iish"]
-    - ["(as|ul|ug)$", "$1ash"]
-    - ["a$", "aash"]
-    - ["$", "ash"]
-  3SG:
-    - ["^ru$", "ruha"]
-    - ["^dimala$", "dimaalaha"]
-    - ["^zeyasha$", "zeyaashaha"]
-    - ["^qula$", "qullaha"]
-    - ["^dinl$", "dinlaha"]
-    - ["^bell$", "bellaha"]
-    - ["^heshg$", "heshgaha"]
-    - ["^dimmul$", "dimmulha"]
-    - ["^belluu$", "belluuha"]
-    - ["^bellu$", "belluha"]
-    - ["^hesshug$", "hesshukha"]
-    - ["^marrii$", "marrii"]
-    - ["^azaagaha$", "azaagaha"]
-    - ["^yazaalaha$", "yazaalaha"]
-    - ["^hesshyu$", "hesshyu"]
-    - ["^tasa$", "tasa"]
-    - ["^uzzullu$", "uzzullu"]
-    - ["as$", "as’ha"]
-    - ["(ul|ug)$", "$1aha"]
-    - ["i$", "iha"]
-    - ["a$", "aaha"]
-    - ["$", "aha"]
-  1PL:
-    - ["^ru$", "rum"]
-    - ["^ekkeri$", "ekkerim"]
-    - ["^kaira$", "ekkerim"]
-    - ["^dimala$", "dimaalim"]
-    - ["^bela$", "beliim"]
-    - ["^dinl$", "dinlimi"]
-    - ["^bell$", "bellimi"]
-    - ["^heshg$", "heshgimi"]
-    - ["^bellu$", "bellumu"]
-    - ["^belluu$", "belluum"]
-    - ["a$", "iim"]
-    - ["$", "im"]
-  2PL:
-    - ["^ru$", "ruk"]
-    - ["^dimala$", "dimaalak"]
-    - ["^dinl$", "dinlaka"]
-    - ["^bell$", "bellaka"]
-    - ["^heshg$", "heshgaka"]
-    - ["^bellu$", "belluku"]
-    - ["^belluu$", "belluuk"]
-    - ["a$", "aak"]
-    - ["$", "ak"]
-  3PL:
-    - ["^ru$", "ruk"]
-    - ["^dimala$", "dimaalak"]
-    - ["^dinl$", "dinlaka"]
-    - ["^bell$", "bellaka"]
-    - ["^heshg$", "heshgaka"]
-    - ["^jara$", "jara"]
-    - ["as$", "asak"]
-    - ["a$", "aak"]
-    - ["$", "ak"]
-  REL:
-    - ["^bela$", "belaabit"]
-    - ["^(dimaal|bell|heshg|dinl|heshiig)$", "$1abit"]
-    - ["a$", "aabit"]
-    - ["^(.*)$", "$1bit"]
-  INF:
-    - ["^belluu$", "bellu"]
-    - ["^bellu$", "belluvu"]
-    - ["^hesshug$", "hesshugu"]
-    - ["^dimmul$", "dimmulu"]
-    - ["^(dimaal|bell|heshg)$", "$1aha"]
-    - ["^dinl$", "dinlaha"]
-    - ["^(dinlas|bellas|heshgas)$", "$1a"]
-    - ["^dimaalas$", "dimalas"]
-    - ["^heshiigas$", "heshigas"]
-    - ["^belaas$", "belas"]
-    - ["^(.*)$", "$1"]
-  IMP:
-    - ["^dimala$", "dinl"]
-    - ["^heshiga$", "heshga"]
-    - ["^dimaalas$", "dimalas"]
-    - ["^belaas$", "belas"]
-    - ["^heshiigas$", "heshigas"]
-    - ["^belluu$", "bellu"]
-    - ["^(.*)$", "$1"]
+  ipa_onsets_north:    # Hanoi: tr = ch, d = gi = r, s = x
+    - ["‹tr", "‹c"]
+    - ["‹gi(?=[aeiouy])", "‹z"]
+    - ["‹gi(?=[¹²³⁴⁵⁶])", "‹zi"]
+    - ["‹d", "‹z"]
+    - ["‹r", "‹z"]
+    - ["‹x", "‹s"]
 
-  # --- Post-inflection modifiers ---
-  POSS:
-    - ["^Chani$", "Chani’s"]
-    - ["^(.*)$", "$1"]
-  OBJ:
-    - ["^ru$", "ruk"]
-    - ["^(rush|ruk|rum)$", "$1"]
-    - ["sh$", "shii"]
-    - ["aaha$", "aahao"]
-    - ["ii$", "iiho"]
-    - ["u$", "uho"]
-    - ["a$", "akaa"]
-    - ["$", "ho"]
-  SACR:
-    - ["^(.*)$", "al-$1"]
-  SACR_JOIN:
-    - ["^(.*)$", "al$1"]
-  ADJ:
-    - ["i$", "ii"]
-    - ["$", "ii"]
-  NEG:
-    - ["a$", "araha"]
-    - ["$", "hama"]
-  NEG_OBJ:
-    - ["^(.*)$", "$1-ho"]
+  ipa_onsets_south:    # Saigon: tr retroflex, d = gi = v = j, s retroflex
+    - ["‹tr", "‹ʈ"]
+    - ["‹gi(?=[aeiouy])", "‹j"]
+    - ["‹gi(?=[¹²³⁴⁵⁶])", "‹ji"]
+    - ["‹d", "‹j"]
+    - ["‹r", "‹ɹ"]
+    - ["‹s", "‹ʂ"]
+    - ["‹x", "‹s"]
+    - ["‹v", "‹j"]
+
+  ipa_nuclei:
+    - ["u\u031Bo\u031Bi", "ɨəj"]
+    - ["u\u031Bo\u031Bu", "ɨəw"]
+    - ["u\u031Bo\u031B", "ɨə"]
+    - ["u\u031Ba", "ɨə"]
+    - ["uye\u0302", "wIə"]
+    - ["uo\u0302i", "Uəj"]
+    - ["uo\u0302", "Uə"]
+    - ["ie\u0302u", "Iəw"]
+    - ["ie\u0302", "Iə"]
+    - ["ye\u0302u", "Iəw"]
+    - ["ye\u0302", "Iə"]
+    - ["ue\u0302", "wE"]
+    - ["uy", "wI"]
+    - ["oa\u0306", "wA"]
+    - ["oa", "wAː"]
+    - ["oe", "wɛ"]
+    - ["ia", "Iə"]
+    - ["ua", "Uə"]
+    - ["a\u0302y", "əj"]
+    - ["a\u0302u", "əw"]
+    - ["ay", "Aj"]
+    - ["ai", "Aːj"]
+    - ["ao", "Aːw"]
+    - ["au", "Aw"]
+    - ["eo", "ɛw"]
+    - ["e\u0302u", "Ew"]
+    - ["iu", "Iw"]
+    - ["o\u031Bi", "əːj"]
+    - ["o\u0302i", "Oj"]
+    - ["oi", "ɔj"]
+    - ["u\u031Bi", "ɨj"]
+    - ["u\u031Bu", "ɨw"]
+    - ["ui", "Uj"]
+    - ["a\u0306", "A"]
+    - ["a\u0302", "ə"]
+    - ["e\u0302", "E"]
+    - ["o\u0302", "O"]
+    - ["o\u031B", "əː"]
+    - ["u\u031B", "ɨ"]
+    - ["a", "Aː"]
+    - ["e", "ɛ"]
+    - ["o", "ɔ"]
+    - ["y", "I"]
+    - ["i", "I"]
+    - ["u", "U"]
+
+  ipa_codas:
+    - ["c(?=[¹²³⁴⁵⁶]›)", "k"]
+    - ["ch(?=[¹²³⁴⁵⁶]›)", "c"]
+    - ["ng(?=[¹²³⁴⁵⁶]›)", "ŋ"]
+    - ["nh(?=[¹²³⁴⁵⁶]›)", "ɲ"]
+
+  ipa_finish:
+    - ["A", "a"]
+    - ["E", "e"]
+    - ["I", "i"]
+    - ["O", "o"]
+    - ["U", "u"]
+    - ["X", "x"]
+    - ["[‹›]", ""]
 
 targets:
-  transliteration:
+  # --- the corpus as written: modern standard quốc ngữ (NFC) -----------
+  modern:
     column: translation
     fallback: require-explicit
     capPolicy: ApplyCap
-  ipa:
+
+  # --- the 1651 model (Middle Vietnamese spelling of the modelled feature)
+  mv:
+    column: mv
     fallback:
-      convertFrom: transliteration
-    capPolicy: NoOp
-    # Ordered grapheme conversion; see README for scope and sources.
-    post:
-      - ["A", "a"]
-      - ["B", "b"]
-      - ["C", "c"]
-      - ["D", "d"]
-      - ["E", "e"]
-      - ["F", "f"]
-      - ["G", "g"]
-      - ["H", "h"]
-      - ["I", "i"]
-      - ["J", "j"]
-      - ["K", "k"]
-      - ["L", "l"]
-      - ["M", "m"]
-      - ["N", "n"]
-      - ["O", "o"]
-      - ["P", "p"]
-      - ["Q", "q"]
-      - ["R", "r"]
-      - ["S", "s"]
-      - ["T", "t"]
-      - ["U", "u"]
-      - ["V", "v"]
-      - ["W", "w"]
-      - ["X", "x"]
-      - ["Y", "y"]
-      - ["Z", "z"]
-      - ["([dst])[’']h", "$1·h"]
-      - ["cch", "tʃː"]
-      - ["ddh", "ðː"]
-      - ["ssh", "ʃː"]
-      - ["tth", "θː"]
-      - ["rr", "ʀː"]
-      - ["ch", "tʃ"]
-      - ["sh", "ʃ"]
-      - ["th", "θ"]
-      - ["dh", "ð"]
-      - ['([bdfgjklmnpqstvwyz])\1', '$1ː']
-      - ["aa", "aː"]
-      - ["ii", "iː"]
-      - ["uu", "uː"]
-      - ["[’']", "ʔ"]
-      - ["r", "ɾ"]
-      - ["ʀ", "r"]
-      - ["j", "dʒ"]
-      - ["y", "j"]
-      - ["·", ""]
-  dinlih:
+      fallbackTo: modern
+    capPolicy: ApplyCap
+
+  # --- the two standards of the alternate history ----------------------
+  # Đàng Ngoài (north) writes its own speech: blời > giời, mlời > nhời.
+  dn:
+    column: dn
     fallback:
-      convertFrom: transliteration
-    capPolicy: NoOp
+      convertFrom: mv
+    capPolicy: ApplyCap
     post:
-      - ["’", "'"]
+      - "@tl_to_tr"
+      - "@bl_to_gi"
+      - "@ml_to_nh"
+
+  # Đàng Trong (south). Its spelling coincides with modern quốc ngữ, which a
+  # test checks for every lexicon entry: the rules reproduce attested spelling.
+  dt:
+    column: dt
+    fallback:
+      convertFrom: mv
+    capPolicy: ApplyCap
+    post:
+      - "@tl_to_tr"
+      - "@bl_to_tr"
+      - "@ml_to_l"
+
+  # --- provisional IPA for each standard --------------------------------
+  ipa_dn:
+    column: ipa_dn
+    fallback:
+      convertFrom: dn
+    capPolicy: NoOp
+    normalize: NFD
+    post:
+      - "@ipa_prepare"
+      - "@ipa_onsets_common"
+      - "@ipa_onsets_north"
+      - "@ipa_nuclei"
+      - "@ipa_codas"
+      - "@ipa_finish"
+      - ["¹", "˧"]
+      - ["²", "˨˩"]
+      - ["³", "˧˩˧"]
+      - ["⁴", "˧ˀ˥"]
+      - ["⁵", "˧˥"]
+      - ["⁶", "˨˩ˀ"]
+
+  ipa_dt:
+    column: ipa_dt
+    fallback:
+      convertFrom: dt
+    capPolicy: NoOp
+    normalize: NFD
+    post:
+      - "@ipa_prepare"
+      - "@ipa_onsets_common"
+      - "@ipa_onsets_south"
+      - "@ipa_nuclei"
+      - "@ipa_codas"
+      - "@ipa_finish"
+      - ["¹", "˧"]
+      - ["²", "˨˩"]
+      - ["[³⁴]", "˨˩˦"]
+      - ["⁵", "˧˥"]
+      - ["⁶", "˨˩ˀ"]
+
+  # --- a mechanical practice device, not history ------------------------
+  # Every syllable-initial v is written b. It is kept only because the rule
+  # tests need a stable anchor; see the Sound change page for its label.
+  device_vb:
+    column: device_vb
+    fallback:
+      convertFrom: modern
+    capPolicy: ApplyCap
+    post:
+      - ["(^| )v", "$1b"]
+      - ["(^| )V", "$1B"]

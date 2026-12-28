@@ -1,0 +1,8 @@
+lexeme_id	modern	mv	gloss	in_corpus	grade	basis
+word-01	lời	mlời	word, speech	yes	E3	Wiktionary 'lời' cites mlời from Dictionarium Annamiticum Lusitanum et Latinum (1651); Wikipedia 'Vietnamese language' (Middle Vietnamese clusters) gives ml > mnh > nh (north), l (south)
+young-01	trẻ	tlẻ	young; child	yes	E3	Wiktionary 'trẻ' cites tlẻ from Dictionarium (1651); tl > tr
+on-01	trên	tlên	on, above	yes	E3	Wiktionary 'trên' cites Northern tlên from Dictionarium (1651); tl > tr
+ex_heaven	trời	blời	sky, heaven	no	E3	Wikipedia 'Vietnamese language': trời was blời in Middle Vietnamese (Gong 2019); the 15th-century An Nam dịch ngữ renders it with a Chinese character read /luei/; surviving as blời in Hảo Nho (Ninh Bình)
+ex_moon	trăng	blăng	moon	no	E3	Wikipedia 'Vietnamese language': blăng > trăng/giăng; Nôm character 𪩮 uses 巴 for the initial bl-
+ex_before	trước	tlước	before, in front of	no	E3	Wikipedia 'Vietnamese language': tlước > trước; Nôm character 𫏾 uses 車 for the initial tl-
+ex_reason	lẽ	mlẽ	reason	no	E3	Wikipedia 'Vietnamese language' note citing Gregerson (1981): mlẽ ~ mnhẽ in de Rhodes's time

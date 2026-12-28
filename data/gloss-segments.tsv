@@ -1,0 +1,158 @@
+seg_id	token_idx	token	kind	lemma	lexeme_id	token_gloss	pos	sv	compound_ids
+R01	0	Ngày	word	ngày	day-01	day	n		
+R01	1	xưa	word	xưa	yesteryear-01	long ago, former times	adj		
+R01	2	,	punct						
+R01	3	một	word	một	one-01	one, a (indefinite)	num		
+R01	4	người	word	người	person-01	person; classifier for people	n/CLF		c-boatkeeper-01
+R01	5	giữ	word	giữ	keep-01	keep, hold	v		c-boatkeeper-01
+R01	6	thuyền	word	thuyền	boat-01	boat, watercraft	n	SV	c-boatkeeper-01
+R01	7	sống	word	sống	live-01	live	v		
+R01	8	bên	word	bên	beside-01	beside	prep		
+R01	9	dòng	word	dòng	line-01	line, stream, flow; classifier for rivers/currents	n/CLF		c-river-01
+R01	10	sông	word	sông	river-01	river	n		c-river-01
+R01	11	.	punct						
+R02	0	Mỗi	word	mỗi	each-01	each, every	det	SV	
+R02	1	mùa	word	mùa	season-01	season	n		c-rainy-season-01
+R02	2	mưa	word	mưa	rain-01	rain	n		c-rainy-season-01
+R02	3	,	punct						
+R02	4	nước	word	nước	water-01	water	n		
+R02	5	dâng	word	dâng	rise-01	rise, swell	v		
+R02	6	cao	word	cao	high-01	high	adj		
+R02	7	và	word	và	and-01	and	conj		
+R02	8	đồng	word	đồng	field-01	field (wet-rice field)	n		c-rice-field-01
+R02	9	lúa	word	lúa	rice-01	rice (paddy)	n		c-rice-field-01
+R02	10	chìm	word	chìm	sink-01	sink, be submerged	v		
+R02	11	dưới	word	dưới	under-01	under, below	prep		
+R02	12	nước	word	nước	water-01	water	n		
+R02	13	.	punct						
+R03	0	Người	word	người	person-01	person; classifier for people	n/CLF		c-boatkeeper-01
+R03	1	giữ	word	giữ	keep-01	keep, hold	v		c-boatkeeper-01
+R03	2	thuyền	word	thuyền	boat-01	boat, watercraft	n	SV	c-boatkeeper-01
+R03	3	mang	word	mang	carry-01	carry, bring	v		
+R03	4	một	word	một	one-01	one, a (indefinite)	num		
+R03	5	chiếc	word	chiếc	clf-boat-01	classifier for boats, vehicles and similar objects	CLF		
+R03	6	thuyền	word	thuyền	boat-01	boat, watercraft	n	SV	
+R03	7	nhỏ	word	nhỏ	small-01	small	adj		
+R03	8	đến	word	đến	arrive-01	arrive, come to; to (purpose)	v/prep		
+R03	9	chân	word	chân	foot-01	foot, base	n		c-mountain-foot-01
+R03	10	núi	word	núi	mountain-01	mountain	n		c-mountain-foot-01
+R03	11	.	punct						
+R04	0	Người	word	người	person-01	person; classifier for people	n/CLF		
+R04	1	gọi	word	gọi	call-01	call, summon	v		
+R04	2	Sơn	word	Sơn	son-01	mountain [SV, bound]	bound	SV	c-son-tinh-01
+R04	3	Tinh	word	Tinh	tinh-01	spirit [SV, bound]	bound	SV	c-son-tinh-01
+R04	4	và	word	và	and-01	and	conj		
+R04	5	Thủy	word	Thủy	thuy-01	water [SV, bound]	bound	SV	c-thuy-tinh-01
+R04	6	Tinh	word	Tinh	tinh-01	spirit [SV, bound]	bound	SV	c-thuy-tinh-01
+R04	7	đến	word	đến	arrive-01	arrive, come to; to (purpose)	v/prep		
+R04	8	nghe	word	nghe	hear-01	hear, listen to	v		
+R04	9	lời	word	lời	word-01	word(s), speech	n		c-plea-01
+R04	10	khẩn	word	khẩn	entreat-01	entreat [SV, bound]	bound	SV	c-plea-01
+R04	11	cầu	word	cầu	request-01	request, pray [SV, bound]	bound	SV	c-plea-01
+R04	12	.	punct						
+R05	0	Người	word	người	person-01	person; classifier for people	n/CLF		
+R05	1	nói	word	nói	say-01	say, speak	v		
+R05	2	:	punct						
+R05	3	“	punct						
+R05	4	Xin	word	xin	please-01	please; beg, ask for	v/part		
+R05	5	hai	word	hai	two-01	two	num		c-two-hon-01
+R05	6	ngài	word	ngài	hon-you-01	you (respectful) [HON]	pron		c-two-hon-01
+R05	7	hãy	word	hãy	hort-01	HORT (hortative/imperative particle)	part		
+R05	8	nhìn	word	nhìn	look-01	look at, see	v		
+R05	9	những	word	những	pl-01	PL (plural marker)	det		
+R05	10	mái	word	mái	roof-01	roof	n		c-home-01
+R05	11	nhà	word	nhà	house-01	house, home	n		c-home-01
+R05	12	ven	word	ven	along-01	edge, alongside; riverside	n/prep		c-alongside-river-01
+R05	13	sông	word	sông	river-01	river	n		c-alongside-river-01
+R05	14	.	punct						
+R05	15	”	punct						
+R06	0	Sơn	word	Sơn	son-01	mountain [SV, bound]	bound	SV	c-son-tinh-01
+R06	1	Tinh	word	Tinh	tinh-01	spirit [SV, bound]	bound	SV	c-son-tinh-01
+R06	2	đặt	word	đặt	place-01	place, put, set	v		
+R06	3	một	word	một	one-01	one, a (indefinite)	num		
+R06	4	hòn	word	hòn	clf-round-01	classifier for round, lump-like objects	CLF		c-stone-01
+R06	5	đá	word	đá	stone-01	stone, rock	n		c-stone-01
+R06	6	trên	word	trên	on-01	on, above	prep		
+R06	7	bờ	word	bờ	bank-01	bank (of a river)	n		
+R06	8	.	punct						
+R07	0	Thủy	word	Thủy	thuy-01	water [SV, bound]	bound	SV	c-thuy-tinh-01
+R07	1	Tinh	word	Tinh	tinh-01	spirit [SV, bound]	bound	SV	c-thuy-tinh-01
+R07	2	đặt	word	đặt	place-01	place, put, set	v		
+R07	3	một	word	một	one-01	one, a (indefinite)	num		
+R07	4	dòng	word	dòng	line-01	line, stream, flow; classifier for rivers/currents	n/CLF		c-stream-01
+R07	5	nước	word	nước	water-01	water	n		c-stream-01
+R07	6	quanh	word	quanh	around-01	around	prep		
+R07	7	hòn	word	hòn	clf-round-01	classifier for round, lump-like objects	CLF		c-stone-01
+R07	8	đá	word	đá	stone-01	stone, rock	n		c-stone-01
+R07	9	.	punct						
+R08	0	Hai	word	hai	two-01	two	num		
+R08	1	vị	word	vị	classifier-deity-01	CLF.RESPECT (respectful classifier for persons/deities)	CLF	SV	c-deity-01
+R08	2	thần	word	thần	spirit-01	spirit, deity	n	SV	c-deity-01
+R08	3	hỏi	word	hỏi	ask-01	ask	v		
+R08	4	:	punct						
+R08	5	“	punct						
+R08	6	Con	word	con	child-01	'child' — elder-to-younger address	n/pron		
+R08	7	muốn	word	muốn	want-01	want	v		
+R08	8	chúng	word	chúng	plur-01	PL (plural marker, personal)	pron		c-we-01
+R08	9	ta	word	ta	we-01	we, us (speaker-group)	pron		c-we-01
+R08	10	làm	word	làm	do-01	do, make	v		
+R08	11	gì	word	gì	what-01	what, anything	pron		
+R08	12	?	punct						
+R08	13	”	punct						
+R09	0	Người	word	người	person-01	person; classifier for people	n/CLF		
+R09	1	đáp	word	đáp	reply-01	reply, answer	v	SV	
+R09	2	:	punct						
+R09	3	“	punct						
+R09	4	Xin	word	xin	please-01	please; beg, ask for	v/part		
+R09	5	cho	word	cho	give-01	give; for, to	v/prep		
+R09	6	dân	word	dân	people-01	people, population	n	SV	
+R09	7	làng	word	làng	village-01	village	n		
+R09	8	thời	word	thời	time-01	time [SV, bound]	bound	SV	
+R09	9	gian	word	gian	span-01	interval, span [SV, bound]	bound	SV	
+R09	10	đưa	word	đưa	bring-01	bring, lead, escort	v		c-bring-each-other-01
+R09	11	nhau	word	nhau	each-other-01	each other, one another [RECP]	RECP		c-bring-each-other-01
+R09	12	lên	word	lên	up-01	go up, rise; up	v/prep		c-up-high-01
+R09	13	cao	word	cao	high-01	high	adj		c-up-high-01
+R09	14	.	punct						
+R09	15	”	punct						
+R10	0	Từ	word	từ	from-01	from, since	prep	SV	c-from-then-01
+R10	1	đó	word	đó	that-01	that, there; then	det		c-from-then-01
+R10	2	,	punct						
+R10	3	khi	word	khi	when-01	when; time	conj/n		
+R10	4	mây	word	mây	cloud-01	cloud	n		c-dark-cloud-01
+R10	5	đen	word	đen	dark-01	dark, black	adj		c-dark-cloud-01
+R10	6	kéo	word	kéo	drag-01	drag, draw; roll (of clouds)	v		c-roll-in-01
+R10	7	về	word	về	return-01	return, come back; towards	v/prep		c-roll-in-01
+R10	8	,	punct						
+R10	9	dân	word	dân	people-01	people, population	n	SV	
+R10	10	làng	word	làng	village-01	village	n		
+R10	11	cùng	word	cùng	together-01	together, with each other	adv		c-call-each-other-01
+R10	12	gọi	word	gọi	call-01	call, summon	v		c-call-each-other-01
+R10	13	nhau	word	nhau	each-other-01	each other, one another [RECP]	RECP		c-call-each-other-01
+R10	14	.	punct						
+R11	0	Họ	word	họ	they-01	they, them (3PL)	pron		
+R11	1	đưa	word	đưa	bring-01	bring, lead, escort	v		
+R11	2	trẻ	word	trẻ	young-01	young; child	adj/n		c-children-01
+R11	3	nhỏ	word	nhỏ	small-01	small	adj		c-children-01
+R11	4	,	punct						
+R11	5	người	word	người	person-01	person; classifier for people	n/CLF		c-elders-01
+R11	6	già	word	già	old-01	old	adj		c-elders-01
+R11	7	và	word	và	and-01	and	conj		
+R11	8	hạt	word	hạt	grain-01	grain, seed	n		c-seed-01
+R11	9	giống	word	giống	seed-02	seed, breed; similar	n/adj		c-seed-01
+R11	10	lên	word	lên	up-01	go up, rise; up	v/prep		
+R11	11	nơi	word	nơi	place-02	place	n		c-high-place-01
+R11	12	cao	word	cao	high-01	high	adj		c-high-place-01
+R11	13	.	punct						
+R12	0	Nước	word	nước	water-01	water	n		
+R12	1	vẫn	word	vẫn	still-01	still, nevertheless	adv		
+R12	2	lên	word	lên	up-01	go up, rise; up	v/prep		
+R12	3	,	punct						
+R12	4	nhưng	word	nhưng	but-01	but	conj		
+R12	5	không	word	không	not-01	not, no; empty	adv/adj	SV	
+R12	6	ai	word	ai	who-01	who; anyone	pron		
+R12	7	phải	word	phải	must-01	must, have to; right	v/adj		
+R12	8	chờ	word	chờ	wait-01	wait, wait for	v		
+R12	9	một	word	một	one-01	one, a (indefinite)	num		c-alone-01
+R12	10	mình	word	mình	self-01	self, oneself	n/pron		c-alone-01
+R12	11	.	punct						

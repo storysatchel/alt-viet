@@ -1,0 +1,1302 @@
+{
+  "title": "The Boatkeeper's Promise — Lời hứa của người giữ thuyền",
+  "title_vi": "Lời hứa của người giữ thuyền",
+  "task": "t_b59ba985",
+  "prepared": "2026-12-27",
+  "status": "complete; native-speaker language and cultural review pending",
+  "source_tradition": "Vietnamese folk legend (truyền thuyết) of Sơn Tinh and Thủy Tinh; public domain premodern folklore, northern Red River Delta tradition",
+  "originality": "All Vietnamese segments and English working translations newly composed for this project. The boatkeeper, summons, cooperative dialogue, stone-and-water gesture, pact and ending are invented. No source wording reproduced.",
+  "not_authentic_traditional_version": true,
+  "recommended_license": "CC BY 4.0 for the newly authored text (project decision pending); traditional motif and names public domain",
+  "anchors_present": [
+    "và",
+    "ven",
+    "vị",
+    "về",
+    "vẫn"
+  ],
+  "segments": [
+    {
+      "id": "R01",
+      "vi": "Ngày xưa, một người giữ thuyền sống bên dòng sông.",
+      "en": "Long ago, a boatkeeper lived beside the river.",
+      "provenance": {
+        "tradition": "Sơn Tinh–Thủy Tinh legend cycle (Vietnamese folk tradition of the northern delta); only the shared riverine–mountain setting is used",
+        "regional_variants": "Legend localized above all in the Tản Viên / Ba Vì area (former Hà Tây and Vĩnh Phú; now Hà Nội and neighbouring provinces); Mường oral variants also set the action among rivers and the Tản Viên massif; details differ across variants",
+        "source_motif": "Formulaic folk-narrative opening ngày xưa ('long ago'); riverine daily life of the delta",
+        "publication_status": "Traditional setting and formula: public domain. Wording: original to this project.",
+        "interpretive_liberties": "Invents the unnamed boatkeeper (no such figure in the legend) and his occupation; sets an unspecified riverside village; names no historical era.",
+        "citations": [
+          "LEG-2",
+          "LEG-6"
+        ],
+        "evidence_grades": [
+          "E3"
+        ],
+        "license": "Traditional motif/names: public domain. Wording: project-original (CC BY 4.0 recommended, pending)."
+      },
+      "derived_demo": "Ngày xưa, một người giữ thuyền sống bên dòng sông.",
+      "annotation_note": "The ngày xưa formula is a general Vietnamese folk-narrative convention, not source-specific; only the riverine–mountain setting is drawn from the legend cycle."
+    },
+    {
+      "id": "R02",
+      "vi": "Mỗi mùa mưa, nước dâng cao và đồng lúa chìm dưới nước.",
+      "en": "Each rainy season the water rose, and the rice fields went under.",
+      "provenance": {
+        "tradition": "Sơn Tinh–Thủy Tinh legend cycle; seasonal-flood motif the legend is commonly understood to explain",
+        "regional_variants": "Flood timing varies: a scholarly summary of Lĩnh Nam chích quái links the legend to seasonal floods in the eighth and ninth months; other versions and modern local experience differ; text says only mùa mưa ('rainy season')",
+        "source_motif": "Annual inundation of rice fields in the northern delta",
+        "publication_status": "Traditional motif: public domain. Wording: original.",
+        "interpretive_liberties": "Presents flooding as a recurrent natural fact with no divine cause stated yet; mentions neither spirit; modern plain register (mùa mưa, đồng lúa).",
+        "citations": [
+          "LEG-2",
+          "LEG-3",
+          "LEG-6"
+        ],
+        "evidence_grades": [
+          "E3"
+        ],
+        "license": "Traditional motif/names: public domain. Wording: project-original (CC BY 4.0 recommended, pending)."
+      },
+      "derived_demo": "Mỗi mùa mưa, nước dâng cao bà đồng lúa chìm dưới nước.",
+      "annotation_note": "LEG-6 links the legend to floods in the eighth and ninth lunar months; text says only mùa mưa to avoid one calendar."
+    },
+    {
+      "id": "R03",
+      "vi": "Người giữ thuyền mang một chiếc thuyền nhỏ đến chân núi.",
+      "en": "The boatkeeper brought a small boat to the foot of the mountain.",
+      "provenance": {
+        "tradition": "Sơn Tinh–Thủy Tinh legend cycle; the sacred mountain (Tản Viên) as refuge of the mountain spirit",
+        "regional_variants": "Tản Viên identified with the Ba Vì range in northern tradition; Mường variants also culminate at Tản Viên; no boat appears in the traditional motif",
+        "source_motif": "Mountain as the immovable sacred place beside the floodable plain; chân núi ('foot of the mountain') as a settlement in the legend's variants",
+        "publication_status": "Traditional motif: public domain. Wording: original.",
+        "interpretive_liberties": "Invents the small boat and the journey to the mountain foot; does not name Ba Vì or Tản Viên in the narrative, keeping the story region-neutral.",
+        "citations": [
+          "LEG-1",
+          "LEG-4",
+          "LEG-5",
+          "LEG-6"
+        ],
+        "evidence_grades": [
+          "E1",
+          "E3"
+        ],
+        "license": "Traditional motif/names: public domain. Wording: project-original (CC BY 4.0 recommended, pending)."
+      },
+      "derived_demo": "Người giữ thuyền mang một chiếc thuyền nhỏ đến chân núi.",
+      "annotation_note": "The boat is this project's invention; the narrative names no mountain."
+    },
+    {
+      "id": "R04",
+      "vi": "Người gọi Sơn Tinh và Thủy Tinh đến nghe lời khẩn cầu.",
+      "en": "The boatkeeper called Sơn Tinh and Thủy Tinh to hear his plea.",
+      "provenance": {
+        "tradition": "Sơn Tinh–Thủy Tinh legend cycle; the two named spirits (Mountain Spirit and Water Spirit)",
+        "regional_variants": "Main written versions: rival suitors in the Hùng king's bridal contest; Đại Việt sử ký toàn thư: mortal suitors; a Giao Châu ký tradition quoted by a secondary page: close friends; Mường variants: water lord vua Khá",
+        "source_motif": "The paired spirits Sơn Tinh and Thủy Tinh as the two powers of the landscape",
+        "publication_status": "Traditional names: public domain. Wording: original.",
+        "interpretive_liberties": "Replaces the royal bride-contest summons with a mortal's summons; makes the summons consensual and framed as a plea (khẩn cầu); introduces both spirits together without rivalry.",
+        "citations": [
+          "LEG-1",
+          "LEG-3",
+          "LEG-5",
+          "LEG-6",
+          "LEG-7"
+        ],
+        "evidence_grades": [
+          "E1",
+          "E3"
+        ],
+        "license": "Traditional motif/names: public domain. Wording: project-original (CC BY 4.0 recommended, pending)."
+      },
+      "derived_demo": "Người gọi Sơn Tinh bà Thủy Tinh đến nghe lời khẩn cầu.",
+      "annotation_note": "LEG-7 (Giao Châu ký friendship report) is an unverified lead only; the retelling does not depend on it."
+    },
+    {
+      "id": "R05",
+      "vi": "Người nói: “Xin hai ngài hãy nhìn những mái nhà ven sông.”",
+      "en": "The boatkeeper said: “Please, both of you, look at the homes along the river.”",
+      "provenance": {
+        "tradition": "Sơn Tinh–Thủy Tinh legend cycle; flood-threatened settlement motif",
+        "regional_variants": "Variants dwell on destruction of homes and fields; in Lĩnh Nam chích quái villagers are defenders at the mountain's foot; who is endangered varies",
+        "source_motif": "Homes along the river exposed to the flood",
+        "publication_status": "Traditional motif: public domain. Wording: original.",
+        "interpretive_liberties": "Invents the direct speech; uses the honorific ngài for both spirits (a modern respectful register; old texts use titles such as Đại vương); asks the spirits only to look, not to fight.",
+        "citations": [
+          "LEG-3",
+          "LEG-6"
+        ],
+        "evidence_grades": [
+          "E3"
+        ],
+        "license": "Traditional motif/names: public domain. Wording: project-original (CC BY 4.0 recommended, pending)."
+      },
+      "derived_demo": "Người nói: “Xin hai ngài hãy nhìn những mái nhà ben sông.”",
+      "annotation_note": "Direct speech and the honorific ngài are invented; older texts use titles such as Đại vương."
+    },
+    {
+      "id": "R06",
+      "vi": "Sơn Tinh đặt một hòn đá trên bờ.",
+      "en": "Sơn Tinh placed a stone on the bank.",
+      "provenance": {
+        "tradition": "Sơn Tinh–Thủy Tinh legend cycle; Sơn Tinh's power over mountains and stone",
+        "regional_variants": "Written versions describe his command over mountains and rock (Lĩnh Nam chích quái, Việt điện u linh tập); popular tellings have him raise and hurl mountains and stones against the flood; Mường variants give the mountain hero a magical implement",
+        "source_motif": "Stone and mountain as the Mountain Spirit's element and defense",
+        "publication_status": "Traditional motif: public domain. Wording: original.",
+        "interpretive_liberties": "Converts a martial gesture into a calm collaborative one — a single stone laid on the bank instead of mountains thrown; the stone participates in a shared scene with Thủy Tinh's water, not a battle.",
+        "citations": [
+          "LEG-3",
+          "LEG-6"
+        ],
+        "evidence_grades": [
+          "E3"
+        ],
+        "license": "Traditional motif/names: public domain. Wording: project-original (CC BY 4.0 recommended, pending)."
+      },
+      "derived_demo": "Sơn Tinh đặt một hòn đá trên bờ.",
+      "annotation_note": "Gesture converted from throwing mountains to laying one stone."
+    },
+    {
+      "id": "R07",
+      "vi": "Thủy Tinh đặt một dòng nước quanh hòn đá.",
+      "en": "Thủy Tinh set a stream of water around the stone.",
+      "provenance": {
+        "tradition": "Sơn Tinh–Thủy Tinh legend cycle; Thủy Tinh's command of water",
+        "regional_variants": "Lĩnh Nam chích quái and Đại Việt sử ký toàn thư give Thủy Tinh power over clouds, rain and floodwaters; Đại Việt sử ký toàn thư calls him a mortal; Mường variants place a water king, vua Khá, below the human world",
+        "source_motif": "Water as the Water Spirit's element; water and stone in contact",
+        "publication_status": "Traditional motif: public domain. Wording: original.",
+        "interpretive_liberties": "Shows water as a gentle stream encircling the stone rather than the destructive flood of the legend; presents the two powers as complementary, not opposed; invents the gesture to match R06.",
+        "citations": [
+          "LEG-3",
+          "LEG-5",
+          "LEG-6"
+        ],
+        "evidence_grades": [
+          "E3"
+        ],
+        "license": "Traditional motif/names: public domain. Wording: project-original (CC BY 4.0 recommended, pending)."
+      },
+      "derived_demo": "Thủy Tinh đặt một dòng nước quanh hòn đá.",
+      "annotation_note": "Water is shown as a gentle stream around the stone, not the destructive flood."
+    },
+    {
+      "id": "R08",
+      "vi": "Hai vị thần hỏi: “Con muốn chúng ta làm gì?”",
+      "en": "The two spirits asked: “What do you want us to do?”",
+      "provenance": {
+        "tradition": "Sơn Tinh–Thủy Tinh legend cycle; personal, responsive deities",
+        "regional_variants": "In the legend the spirits contend before the Hùng king or act on their own; they do not consult a mortal; some traditions stress the mountain spirit's responsiveness to prayers in drought and flood",
+        "source_motif": "The two spirits as approachable powers who answer those who appeal to them",
+        "publication_status": "Traditional names and motif: public domain. Wording: original.",
+        "interpretive_liberties": "Invents the question and the consultative tone; divine address con ('child') to the mortal; respectful classifier vị in hai vị thần; carries the workshop vị anchor.",
+        "citations": [
+          "LEG-2",
+          "LEG-3"
+        ],
+        "evidence_grades": [
+          "E3"
+        ],
+        "license": "Traditional motif/names: public domain. Wording: project-original (CC BY 4.0 recommended, pending)."
+      },
+      "derived_demo": "Hai bị thần hỏi: “Con muốn chúng ta làm gì?”",
+      "annotation_note": "LEG-2 excerpt notes Sơn Tinh's responsiveness to prayers in drought and flood."
+    },
+    {
+      "id": "R09",
+      "vi": "Người đáp: “Xin cho dân làng thời gian đưa nhau lên cao.”",
+      "en": "The boatkeeper replied: “Please give the villagers time to help one another up to higher ground.”",
+      "provenance": {
+        "tradition": "Sơn Tinh–Thủy Tinh legend cycle; readings of the legend as a flood-control and communal-defense narrative",
+        "regional_variants": "Traditional versions emphasize the mountain spirit's defense, the king's iron net, and villagers' fences, drums and arrows; Mường variants end with the water receding before the mountain",
+        "source_motif": "Village solidarity facing rising water; higher ground",
+        "publication_status": "Traditional motif: public domain. Wording: original.",
+        "interpretive_liberties": "Invents the request for time instead of victory, weapons or divine combat; invents the mutual-aid pact (đưa nhau lên cao); shifts agency from heroes to villagers.",
+        "citations": [
+          "LEG-2",
+          "LEG-3",
+          "LEG-6"
+        ],
+        "evidence_grades": [
+          "E3"
+        ],
+        "license": "Traditional motif/names: public domain. Wording: project-original (CC BY 4.0 recommended, pending)."
+      },
+      "derived_demo": "Người đáp: “Xin cho dân làng thời gian đưa nhau lên cao.”",
+      "annotation_note": "The mutual-aid pact and the request for time are invented."
+    },
+    {
+      "id": "R10",
+      "vi": "Từ đó, khi mây đen kéo về, dân làng cùng gọi nhau.",
+      "en": "From then on, when dark clouds rolled in, the villagers called out to one another.",
+      "provenance": {
+        "tradition": "Sơn Tinh–Thủy Tinh legend cycle; storm signs and communal warning",
+        "regional_variants": "Lĩnh Nam chích quái describes people at the mountain foot rallying with drums and shouts; other variants stress rain, wind and the sudden rise of water",
+        "source_motif": "Dark clouds (mây đen kéo về) as the sign of rising water; calling out to neighbours",
+        "publication_status": "Traditional motif: public domain. Wording: original.",
+        "interpretive_liberties": "Invents từ đó ('from then on') as the origin of a village custom — an etiological close not attested in the tradition; recasts the annual flood-as-revenge into a signal for mutual aid; carries the workshop về anchor.",
+        "citations": [
+          "LEG-6"
+        ],
+        "evidence_grades": [
+          "E3"
+        ],
+        "license": "Traditional motif/names: public domain. Wording: project-original (CC BY 4.0 recommended, pending)."
+      },
+      "derived_demo": "Từ đó, khi mây đen kéo bề, dân làng cùng gọi nhau.",
+      "annotation_note": "từ đó 'from then on' is an invented etiological close, not attested in the tradition."
+    },
+    {
+      "id": "R11",
+      "vi": "Họ đưa trẻ nhỏ, người già và hạt giống lên nơi cao.",
+      "en": "They carried children, elders, and seeds to higher ground.",
+      "provenance": {
+        "tradition": "Sơn Tinh–Thủy Tinh legend cycle; the mountain as refuge from the flood",
+        "regional_variants": "Mường variants have people and animals fleeing upward as the water rises to the peaks and the Tản Viên massif remains above it; Lĩnh Nam chích quái places refuge and defense at the mountain's foot",
+        "source_motif": "Flight to high ground in flood time",
+        "publication_status": "Traditional motif: public domain. Wording: original.",
+        "interpretive_liberties": "Invents the triad trẻ nhỏ, người già và hạt giống (children, elders, seeds); the emphasis on seeds — continuity of the next harvest — is this project's addition.",
+        "citations": [
+          "LEG-5",
+          "LEG-6"
+        ],
+        "evidence_grades": [
+          "E3"
+        ],
+        "license": "Traditional motif/names: public domain. Wording: project-original (CC BY 4.0 recommended, pending)."
+      },
+      "derived_demo": "Họ đưa trẻ nhỏ, người già bà hạt giống lên nơi cao.",
+      "annotation_note": "The triad children–elders–seeds is invented."
+    },
+    {
+      "id": "R12",
+      "vi": "Nước vẫn lên, nhưng không ai phải chờ một mình.",
+      "en": "The water still rose, but no one had to wait alone.",
+      "provenance": {
+        "tradition": "Sơn Tinh–Thủy Tinh legend cycle; annual flood and consolation in community",
+        "regional_variants": "Traditional variants typically end with Thủy Tinh's defeat or withdrawal and his yearly return; some blame jealousy, others fate; Mường variants end with the water made to subside",
+        "source_motif": "The water that keeps rising despite everything (the annual flood as a fact of delta life) paired with not facing disaster alone",
+        "publication_status": "Traditional motif: public domain. Wording: original.",
+        "interpretive_liberties": "Invents the closing consolation and replaces the legend's conflict-resolved-by-force ending with a shared-risk ending: the pact does not stop the water; no spirit is blamed; carries the workshop vẫn anchor.",
+        "citations": [
+          "LEG-3",
+          "LEG-5",
+          "LEG-6"
+        ],
+        "evidence_grades": [
+          "E3"
+        ],
+        "license": "Traditional motif/names: public domain. Wording: project-original (CC BY 4.0 recommended, pending)."
+      },
+      "derived_demo": "Nước bẫn lên, nhưng không ai phải chờ một mình.",
+      "annotation_note": "Shared-risk ending replaces the legend's conflict-resolved-by-force close."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Sơn Tinh",
+      "qualifier": "",
+      "gloss": "Mountain Spirit; the mountain deity of the legend",
+      "section": "5.1 Proper names and tradition figures (in the retelling or in the provenance notes)",
+      "in_corpus": true,
+      "note": "In corpus (R04, R06). Chữ Hán 山精. Identified in the northern cult with Tản Viên Sơn Thánh.",
+      "json_glossary_gloss": "Mountain Spirit; the mountain deity of the legend"
+    },
+    {
+      "term": "Thủy Tinh",
+      "qualifier": "",
+      "gloss": "Water Spirit; the water deity of the legend",
+      "section": "5.1 Proper names and tradition figures (in the retelling or in the provenance notes)",
+      "in_corpus": true,
+      "note": "In corpus (R04, R07). Chữ Hán 水精. Typographic variant *Thuỷ Tinh* (same word, older tone-mark placement).",
+      "json_glossary_gloss": "Water Spirit; the water deity of the legend (typographic variant: Thuỷ Tinh)"
+    },
+    {
+      "term": "Tản Viên",
+      "qualifier": "(núi Tản Viên)",
+      "gloss": "Tản Viên mountain; the sacred mountain of the mountain saint",
+      "section": "5.1 Proper names and tradition figures (in the retelling or in the provenance notes)",
+      "in_corpus": false,
+      "note": "Provenance notes only. Identified with the Ba Vì range, west of the Red River Delta; named in *Lĩnh Nam chích quái* as \"Tản Viên sơn truyện\".",
+      "json_glossary_gloss": "Tản Viên mountain; the sacred mountain of the mountain saint, identified with the Ba Vì range"
+    },
+    {
+      "term": "Tản Viên Sơn Thánh",
+      "qualifier": "",
+      "gloss": "\"Saint of Tản Viên Mountain\"; title of the mountain saint",
+      "section": "5.1 Proper names and tradition figures (in the retelling or in the provenance notes)",
+      "in_corpus": false,
+      "note": "Provenance notes only. Identified with Sơn Tinh; one of the *Tứ bất tử*.",
+      "json_glossary_gloss": "Saint of Tản Viên Mountain; title of the mountain saint, one of the Tứ bất tử"
+    },
+    {
+      "term": "Ba Vì",
+      "qualifier": "",
+      "gloss": "Ba Vì mountain range / district, Hà Nội",
+      "section": "5.1 Proper names and tradition figures (in the retelling or in the provenance notes)",
+      "in_corpus": false,
+      "note": "Provenance notes only. Modern identification of Tản Viên mountain.",
+      "json_glossary_gloss": "Ba Vì mountain range / district, Hà Nội; modern identification of Tản Viên mountain"
+    },
+    {
+      "term": "Tứ bất tử",
+      "qualifier": "",
+      "gloss": "\"Four Immortal Saints\" of Vietnamese folk belief",
+      "section": "5.1 Proper names and tradition figures (in the retelling or in the provenance notes)",
+      "in_corpus": false,
+      "note": "Provenance notes only. Tản Viên Sơn Thánh is counted among them.",
+      "json_glossary_gloss": "Four Immortal Saints of Vietnamese folk belief"
+    },
+    {
+      "term": "Tam vị Tản Viên Sơn Thánh",
+      "qualifier": "",
+      "gloss": "The three mountain brother-deities of Ba Vì: Sơn Tinh, Cao Sơn, Quý Minh",
+      "section": "5.1 Proper names and tradition figures (in the retelling or in the provenance notes)",
+      "in_corpus": false,
+      "note": "Provenance notes only. One regional cult configuration.",
+      "json_glossary_gloss": null
+    },
+    {
+      "term": "Cao Sơn, Quý Minh",
+      "qualifier": "",
+      "gloss": "Brother mountain deities in that three-deity tradition",
+      "section": "5.1 Proper names and tradition figures (in the retelling or in the provenance notes)",
+      "in_corpus": false,
+      "note": "Provenance notes only.",
+      "json_glossary_gloss": "Brother mountain deities in the Tam vị Tản Viên Sơn Thánh tradition"
+    },
+    {
+      "term": "Mỵ Nương",
+      "qualifier": "",
+      "gloss": "The Hùng king's daughter in the Sơn Tinh–Thủy Tinh legend",
+      "section": "5.1 Proper names and tradition figures (in the retelling or in the provenance notes)",
+      "in_corpus": false,
+      "note": "Provenance notes only (not in the corpus). Name used in several written versions.",
+      "json_glossary_gloss": "The Hùng king's daughter in the Sơn Tinh–Thủy Tinh legend"
+    },
+    {
+      "term": "Ngọc Hoa",
+      "qualifier": "",
+      "gloss": "Variant name of the Hùng king's daughter in some traditions (e.g. the Lăng Xương tradition)",
+      "section": "5.1 Proper names and tradition figures (in the retelling or in the provenance notes)",
+      "in_corpus": false,
+      "note": "Provenance notes only.",
+      "json_glossary_gloss": "Variant name of the Hùng king's daughter in some traditions"
+    },
+    {
+      "term": "Hùng Vương",
+      "qualifier": "",
+      "gloss": "The Hùng Kings, legendary rulers of Văn Lang",
+      "section": "5.1 Proper names and tradition figures (in the retelling or in the provenance notes)",
+      "in_corpus": false,
+      "note": "Provenance notes only. Mỵ Nương's father in the legend.",
+      "json_glossary_gloss": "The Hùng Kings, legendary rulers of Văn Lang"
+    },
+    {
+      "term": "Lạc Long Quân, Âu Cơ",
+      "qualifier": "",
+      "gloss": "Legendary progenitors of the Vietnamese",
+      "section": "5.1 Proper names and tradition figures (in the retelling or in the provenance notes)",
+      "in_corpus": false,
+      "note": "Provenance notes only. In *Lĩnh Nam chích quái*, Tản Viên is among their children.",
+      "json_glossary_gloss": "Legendary progenitors of the Vietnamese"
+    },
+    {
+      "term": "Nguyễn Tuấn",
+      "qualifier": "(also Nguyễn Tùng)",
+      "gloss": "Mortal name given to Tản Viên Sơn Thánh in some traditions (Lăng Xương, Phú Thọ)",
+      "section": "5.1 Proper names and tradition figures (in the retelling or in the provenance notes)",
+      "in_corpus": false,
+      "note": "Provenance notes only.",
+      "json_glossary_gloss": "Mortal name given to Tản Viên Sơn Thánh in some traditions (also Nguyễn Tùng)"
+    },
+    {
+      "term": "vua Khá",
+      "qualifier": "",
+      "gloss": "Water king of Mường variants",
+      "section": "5.1 Proper names and tradition figures (in the retelling or in the provenance notes)",
+      "in_corpus": false,
+      "note": "Provenance notes only.",
+      "json_glossary_gloss": "Water king of Mường variants"
+    },
+    {
+      "term": "Mường",
+      "qualifier": "",
+      "gloss": "Ethnic group of northern Vietnam with related oral narrative variants",
+      "section": "5.1 Proper names and tradition figures (in the retelling or in the provenance notes)",
+      "in_corpus": false,
+      "note": "Provenance notes only.",
+      "json_glossary_gloss": null
+    },
+    {
+      "term": "truyền thuyết",
+      "qualifier": "",
+      "gloss": "legend (traditional narrative)",
+      "section": "5.1 Proper names and tradition figures (in the retelling or in the provenance notes)",
+      "in_corpus": false,
+      "note": "Genre label; the Sơn Tinh–Thủy Tinh story is usually classed as *truyền thuyết*.",
+      "json_glossary_gloss": "legend (traditional narrative)"
+    },
+    {
+      "term": "thần thoại",
+      "qualifier": "",
+      "gloss": "myth",
+      "section": "5.1 Proper names and tradition figures (in the retelling or in the provenance notes)",
+      "in_corpus": false,
+      "note": "Genre label; secondary sources often call the story a mythologized legend.",
+      "json_glossary_gloss": "myth"
+    },
+    {
+      "term": "Việt điện u linh tập",
+      "qualifier": "",
+      "gloss": "14th-century Vietnamese collection of spirit tales; one of the earliest records of the legend",
+      "section": "5.1 Proper names and tradition figures (in the retelling or in the provenance notes)",
+      "in_corpus": false,
+      "note": "Provenance notes only.",
+      "json_glossary_gloss": null
+    },
+    {
+      "term": "Lĩnh Nam chích quái",
+      "qualifier": "",
+      "gloss": "14th-century Vietnamese collection of tales, including \"Tản Viên sơn truyện\"",
+      "section": "5.1 Proper names and tradition figures (in the retelling or in the provenance notes)",
+      "in_corpus": false,
+      "note": "Provenance notes only.",
+      "json_glossary_gloss": null
+    },
+    {
+      "term": "Đại Việt sử ký toàn thư",
+      "qualifier": "",
+      "gloss": "15th-century national chronicle that also records the legend with its own emphases",
+      "section": "5.1 Proper names and tradition figures (in the retelling or in the provenance notes)",
+      "in_corpus": false,
+      "note": "Provenance notes only.",
+      "json_glossary_gloss": null
+    },
+    {
+      "term": "Giao Châu ký",
+      "qualifier": "",
+      "gloss": "Older record quoted in *Việt điện u linh tập*; a secondary page attributes to it the friendship of Sơn Tinh and Thủy Tinh",
+      "section": "5.1 Proper names and tradition figures (in the retelling or in the provenance notes)",
+      "in_corpus": false,
+      "note": "Provenance notes only; unverified lead.",
+      "json_glossary_gloss": null
+    },
+    {
+      "term": "người giữ thuyền",
+      "qualifier": "",
+      "gloss": "boatkeeper, \"keeper of boats\"",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "Invented role title for this retelling; not an attested folk title. Literally *người* (person) + *giữ* (keep) + *thuyền* (boat). Do not replace with *người đưa đò* (ferryman) — that would change the invented role.",
+      "json_glossary_gloss": "boatkeeper (invented role title for this retelling, not an attested folk title)"
+    },
+    {
+      "term": "ngày xưa",
+      "qualifier": "",
+      "gloss": "long ago",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "Formulaic opening of folk narrative; the fuller form *ngày xửa ngày xưa* is also common.",
+      "json_glossary_gloss": "long ago (formulaic folk-narrative opening)"
+    },
+    {
+      "term": "dòng sông",
+      "qualifier": "",
+      "gloss": "river",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "",
+      "json_glossary_gloss": null
+    },
+    {
+      "term": "mùa mưa",
+      "qualifier": "",
+      "gloss": "rainy season",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "Regional alternates (not used here): *mùa nước nổi* (\"flood season\", southern usage).",
+      "json_glossary_gloss": "rainy season"
+    },
+    {
+      "term": "nước dâng cao",
+      "qualifier": "",
+      "gloss": "the water rises high",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "*dâng* = rise; *cao* = high.",
+      "json_glossary_gloss": null
+    },
+    {
+      "term": "đồng lúa",
+      "qualifier": "",
+      "gloss": "rice field(s)",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "",
+      "json_glossary_gloss": "rice field(s)"
+    },
+    {
+      "term": "chìm dưới nước",
+      "qualifier": "",
+      "gloss": "sink under the water",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "",
+      "json_glossary_gloss": null
+    },
+    {
+      "term": "chiếc thuyền nhỏ",
+      "qualifier": "",
+      "gloss": "a small boat",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "*chiếc* = classifier for boats and similar objects.",
+      "json_glossary_gloss": null
+    },
+    {
+      "term": "chân núi",
+      "qualifier": "",
+      "gloss": "foot of the mountain",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "",
+      "json_glossary_gloss": "foot of the mountain"
+    },
+    {
+      "term": "lời khẩn cầu",
+      "qualifier": "",
+      "gloss": "earnest plea, prayer of entreaty",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "*khẩn cầu* = implore; respectful/religious register.",
+      "json_glossary_gloss": "earnest plea; prayer of entreaty (respectful/religious register)"
+    },
+    {
+      "term": "hai ngài",
+      "qualifier": "",
+      "gloss": "\"you, both of you\" (honorific)",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "*ngài* = respectful third/second-person pronoun used of deities and superiors.",
+      "json_glossary_gloss": null
+    },
+    {
+      "term": "mái nhà",
+      "qualifier": "",
+      "gloss": "roof / house",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "In the translation rendered \"homes\".",
+      "json_glossary_gloss": null
+    },
+    {
+      "term": "ven sông",
+      "qualifier": "",
+      "gloss": "alongside the river",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "*ven* = edge, riverside. Workshop anchor `ven` → `ben`.",
+      "json_glossary_gloss": "alongside the river"
+    },
+    {
+      "term": "hòn đá",
+      "qualifier": "",
+      "gloss": "stone, rock",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "",
+      "json_glossary_gloss": "stone, rock"
+    },
+    {
+      "term": "bờ",
+      "qualifier": "",
+      "gloss": "bank (of river)",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "",
+      "json_glossary_gloss": null
+    },
+    {
+      "term": "dòng nước",
+      "qualifier": "",
+      "gloss": "stream, current, flow of water",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "",
+      "json_glossary_gloss": "stream, current, flow of water"
+    },
+    {
+      "term": "quanh",
+      "qualifier": "",
+      "gloss": "around",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "",
+      "json_glossary_gloss": null
+    },
+    {
+      "term": "vị",
+      "qualifier": "",
+      "gloss": "respectful classifier for persons/deities",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "In *hai vị thần* = \"the two deities\". Workshop anchor `vị` → `bị`.",
+      "json_glossary_gloss": "respectful classifier for persons/deities"
+    },
+    {
+      "term": "vị thần",
+      "qualifier": "",
+      "gloss": "deity, spirit",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "*vị* (classifier) + *thần* (spirit).",
+      "json_glossary_gloss": "deity, spirit"
+    },
+    {
+      "term": "con",
+      "qualifier": "",
+      "gloss": "\"child\" — here the spirits' address to the mortal",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "Elder-to-younger kinship pronoun; in the dialogue it means \"you (child)\" not \"I\". Translation renders the sense, not the kinship word.",
+      "json_glossary_gloss": "'child' — the spirits' elder-to-younger address to the mortal"
+    },
+    {
+      "term": "dân làng",
+      "qualifier": "",
+      "gloss": "the villagers, village people",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "",
+      "json_glossary_gloss": "the villagers, village people"
+    },
+    {
+      "term": "thời gian",
+      "qualifier": "",
+      "gloss": "time",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "",
+      "json_glossary_gloss": null
+    },
+    {
+      "term": "đưa nhau",
+      "qualifier": "",
+      "gloss": "bring/carry each other; help one another along",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "*đưa* = lead/bring; *nhau* = each other.",
+      "json_glossary_gloss": "bring/carry each other; help one another along"
+    },
+    {
+      "term": "lên cao",
+      "qualifier": "",
+      "gloss": "up high, to higher ground",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "",
+      "json_glossary_gloss": null
+    },
+    {
+      "term": "từ đó",
+      "qualifier": "",
+      "gloss": "from then on",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "",
+      "json_glossary_gloss": null
+    },
+    {
+      "term": "mây đen kéo về",
+      "qualifier": "",
+      "gloss": "dark clouds roll in",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "*kéo về* = draw/gather back in. Workshop anchor `về` → `bề`.",
+      "json_glossary_gloss": "dark clouds roll in"
+    },
+    {
+      "term": "cùng gọi nhau",
+      "qualifier": "",
+      "gloss": "call out to one another together",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "*cùng* = together.",
+      "json_glossary_gloss": null
+    },
+    {
+      "term": "trẻ nhỏ",
+      "qualifier": "",
+      "gloss": "small children",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "",
+      "json_glossary_gloss": "small children"
+    },
+    {
+      "term": "người già",
+      "qualifier": "",
+      "gloss": "elders, old people",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "",
+      "json_glossary_gloss": "elders, old people"
+    },
+    {
+      "term": "hạt giống",
+      "qualifier": "",
+      "gloss": "seed(s)",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "Culturally significant: seed kept for the next season, i.e. the survival of the harvest.",
+      "json_glossary_gloss": "seed(s); symbol of continuity of the next harvest"
+    },
+    {
+      "term": "nơi cao",
+      "qualifier": "",
+      "gloss": "high place, higher ground",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "",
+      "json_glossary_gloss": null
+    },
+    {
+      "term": "vẫn",
+      "qualifier": "",
+      "gloss": "still",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "Workshop anchor `vẫn` → `bẫn`.",
+      "json_glossary_gloss": "still"
+    },
+    {
+      "term": "không ai",
+      "qualifier": "",
+      "gloss": "no one",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "",
+      "json_glossary_gloss": null
+    },
+    {
+      "term": "phải chờ một mình",
+      "qualifier": "",
+      "gloss": "have to wait alone",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "*một mình* = alone, by oneself.",
+      "json_glossary_gloss": "have to wait alone"
+    },
+    {
+      "term": "tín ngưỡng",
+      "qualifier": "",
+      "gloss": "folk belief, cult",
+      "section": "5.3 Ritual and cultural terms appearing in the provenance notes (not in the corpus)",
+      "in_corpus": false,
+      "note": "E.g. the Tản Viên mountain-spirit cult.",
+      "json_glossary_gloss": "folk belief, cult"
+    },
+    {
+      "term": "thờ phụng",
+      "qualifier": "",
+      "gloss": "worship, veneration",
+      "section": "5.3 Ritual and cultural terms appearing in the provenance notes (not in the corpus)",
+      "in_corpus": false,
+      "note": "",
+      "json_glossary_gloss": "worship, veneration"
+    },
+    {
+      "term": "đền",
+      "qualifier": "",
+      "gloss": "temple, shrine",
+      "section": "5.3 Ritual and cultural terms appearing in the provenance notes (not in the corpus)",
+      "in_corpus": false,
+      "note": "Temples of Tản Viên Sơn Thánh are clustered in Ba Vì district.",
+      "json_glossary_gloss": "temple, shrine"
+    },
+    {
+      "term": "miếu",
+      "qualifier": "",
+      "gloss": "shrine, small temple",
+      "section": "5.3 Ritual and cultural terms appearing in the provenance notes (not in the corpus)",
+      "in_corpus": false,
+      "note": "",
+      "json_glossary_gloss": "shrine, small temple"
+    },
+    {
+      "term": "lễ hội",
+      "qualifier": "",
+      "gloss": "festival",
+      "section": "5.3 Ritual and cultural terms appearing in the provenance notes (not in the corpus)",
+      "in_corpus": false,
+      "note": "Village festivals honouring Tản Viên and Ngọc Hoa are noted in the sources.",
+      "json_glossary_gloss": "festival"
+    },
+    {
+      "term": "cầu đảo",
+      "qualifier": "",
+      "gloss": "prayer rite for rain or for relief from flood",
+      "section": "5.3 Ritual and cultural terms appearing in the provenance notes (not in the corpus)",
+      "in_corpus": false,
+      "note": "Attested in the description of Sơn Tinh's responsiveness to drought and flood.",
+      "json_glossary_gloss": "prayer rite for rain or relief from flood"
+    },
+    {
+      "term": "thánh",
+      "qualifier": "",
+      "gloss": "saint, sacred spirit",
+      "section": "5.3 Ritual and cultural terms appearing in the provenance notes (not in the corpus)",
+      "in_corpus": false,
+      "note": "E.g. *Tản Viên Sơn Thánh*.",
+      "json_glossary_gloss": "saint, sacred spirit"
+    },
+    {
+      "term": "sính lễ",
+      "qualifier": "",
+      "gloss": "betrothal gifts",
+      "section": "5.3 Ritual and cultural terms appearing in the provenance notes (not in the corpus)",
+      "in_corpus": false,
+      "note": "Motif of the legend's bridal contest (elephant, rooster, horse in the popular telling); absent from this retelling.",
+      "json_glossary_gloss": "betrothal gifts (motif of the legend's bridal contest)"
+    },
+    {
+      "term": "thủy tộc",
+      "qualifier": "",
+      "gloss": "water creatures; the aquatic host",
+      "section": "5.3 Ritual and cultural terms appearing in the provenance notes (not in the corpus)",
+      "in_corpus": false,
+      "note": "Appears in the legend's written versions; absent here.",
+      "json_glossary_gloss": "water creatures; the aquatic host"
+    },
+    {
+      "term": "trị thủy",
+      "qualifier": "",
+      "gloss": "flood control, water management",
+      "section": "5.3 Ritual and cultural terms appearing in the provenance notes (not in the corpus)",
+      "in_corpus": false,
+      "note": "Common interpretive frame for the legend.",
+      "json_glossary_gloss": "flood control, water management"
+    },
+    {
+      "term": "lũ lụt",
+      "qualifier": "",
+      "gloss": "flood(s)",
+      "section": "5.3 Ritual and cultural terms appearing in the provenance notes (not in the corpus)",
+      "in_corpus": false,
+      "note": "",
+      "json_glossary_gloss": "flood(s)"
+    },
+    {
+      "term": "Sơn thần",
+      "qualifier": "",
+      "gloss": "mountain spirit (generic)",
+      "section": "5.3 Ritual and cultural terms appearing in the provenance notes (not in the corpus)",
+      "in_corpus": false,
+      "note": "Generic Vietnamese term; Sơn Tinh is the named spirit of the legend.",
+      "json_glossary_gloss": null
+    },
+    {
+      "term": "ngài",
+      "qualifier": "",
+      "gloss": "respectful pronoun ('you'), used of deities and superiors",
+      "section": "reconciled addition from mythic-corpus.json",
+      "in_corpus": true,
+      "note": "Native Vietnamese; cited in md as part of the phrase hai ngài.",
+      "json_glossary_gloss": "respectful pronoun ('you'), used of deities and superiors"
+    }
+  ],
+  "schema_version": "2.0-reconciled",
+  "package_task": "t_375276a5",
+  "reconciled_from": [
+    "mythic-corpus.json",
+    "vietnamese-mythic-retelling.md",
+    "pod-research-memo.md"
+  ],
+  "upstream_sha256": {
+    "mythic-corpus.json": "9054d384782534d4d3300f7e83ba3af697ee43bef9d15a3edfbe591e8f8e6c90",
+    "vietnamese-mythic-retelling.md": "205d468102921ab80b256b5f3943263720cd205e3c518053f35d38dba1ae12bf",
+    "pod-research-memo.md": "41aeb06480e5418ef85ea261272bf9019e1603385cb927e94f424132cad34960",
+    "workshop-brief.md": "590f1613dc13361cb0bc9f7e5a7f793a4a6bf6f5b29f26bcd6b06b44782244d6"
+  },
+  "glossary_entry_count": 68,
+  "frame": {
+    "pod_id": "QUANG-TRUNG-1792",
+    "premise_speculative": "Quang Trung (Nguyễn Huệ) survives the 1792 illness with capacity intact and rules c. 1792–1810; the Tây Sơn state endures and its promotion of chữ Nôm in administration, education, examinations and Confucian-canon translation becomes institutional practice (fiction [S]).",
+    "source": "pod-research-memo.md (t_b9e2cbf8)",
+    "retelling_layer": "traditional mythic layer (truyền thuyết), timeless ngày xưa register; set in-world before the POD and unchanged by it",
+    "official_script_in_au": "chữ Nôm (speculative)",
+    "learner_input_script": "quốc ngữ, labelled as the workshop's romanized teaching transliteration, not the historical script of the AU",
+    "superseded_frame": "workshop-brief.md 1427 Ming-occupation POD and Bến Việt boat-community lect: withdrawn; do not use."
+  },
+  "license": {
+    "traditional_motif_and_names": "public domain",
+    "newly_authored_vi_and_en_text": "project-original; recommended CC BY 4.0 (project decision pending)",
+    "recommended_attribution": "The Boatkeeper's Promise / Lời hứa của người giữ thuyền — original retelling for the alternate-history Vietnamese workshop, 2026"
+  },
+  "language": {
+    "variety": "standard modern Vietnamese (northern/Hanoi-oriented neutral register)",
+    "orthography": "quốc ngữ, NFC, full diacritics and tone marks preserved",
+    "sv_tokens": 23,
+    "sv_tokens_excluding_nativized": 22,
+    "sv_nativized_tokens": 1,
+    "word_tokens": 130,
+    "sv_token_share": 0.1769,
+    "sv_types": 15,
+    "type_total": 90,
+    "pronunciation_reference": "Hanoi Vietnamese; provisional teaching reference, not a historical reconstruction"
+  },
+  "derived_demo_rule": {
+    "name": "workshop v→b orthographic device",
+    "status": "ARTIFICIAL workshop device retained only for the existing demo rule tests; NOT a historical sound change, NOT a feature of the 1792 AU, NOT the retired 'Bến Việt' lect.",
+    "rule": "Every orthographic syllable beginning v or V (including after whitespace or an opening quote) is written b or B; all other positions, vowel marks, tone marks, case and punctuation are unchanged. Input is NFC-normalized first.",
+    "anchors": {
+      "và": "bà",
+      "về": "bề",
+      "ven": "ben",
+      "vị": "bị",
+      "vẫn": "bẫn",
+      "Về": "Bề"
+    },
+    "anchor_presence_check": "Token match after stripping punctuation (về occurs in R10 as về,)",
+    "unchanged_controls": {
+      "bà": "bà",
+      "thuyền": "thuyền",
+      "Sơn": "Sơn"
+    },
+    "display_policy": "If the derived row is shown, label it 'workshop mechanical device (fictional); not historical Vietnamese'."
+  },
+  "sources": {
+    "access_date": "2026-12-27",
+    "evidence_grades": {
+      "E1": "full or substantial text read in this project's sessions (download/extract/read); see per-source scope",
+      "E2": "abstract, metadata, or partial preview only; no full text read",
+      "E3": "search-result excerpt only; page not retrieved",
+      "E4": "secondary citation or orientation only; not used as evidence"
+    },
+    "legend_sources": [
+      {
+        "id": "LEG-1",
+        "upstream_id": "S1",
+        "citation": "Bảo tàng Lịch sử Quốc gia (Vietnam National Museum of History), \"'Gốc tích' của Tản Viên Sơn Thánh vẫn là ẩn số?\", 7 June 2011.",
+        "url": "https://baotanglichsu.vn/vi/Articles/3096/8283/goc-tich-cua-tan-vien-son-thanh-van-la-an-so.html",
+        "consulted": "Full page retrieved and read (corpus task t_b59ba985).",
+        "evidence_grade": "E1",
+        "supports": "Tản Viên Sơn Thánh = Sơn Tinh, one of the Tứ bất tử; the three-brother cult (Sơn Tinh, Cao Sơn, Quý Minh) at Ba Vì; the Nguyễn Tuấn of Lăng Xương (Phú Thọ) and Ngọc Hoa tradition; Lạc Long Quân/Âu Cơ parentage.",
+        "limits": "Museum web article; no printed edition/page apparatus. Distinct from HIST-11 (a different museum article, on Quang Trung's death).",
+        "rights": "Publicly accessible web page. Cited only; no text copied. Note that this is the museum's own summary of legend scholarship.",
+        "user_facing_bibliography": true
+      },
+      {
+        "id": "LEG-2",
+        "upstream_id": "S2",
+        "citation": "Nguyễn Thị Nương, \"Mẫu gốc Sơn Tinh Thuỷ Tinh và sáng tạo của Hoà Vang trong truyện ngắn Sự tích những ngày đẹp trời\", Khoa Ngữ văn, ĐHSP Hà Nội.",
+        "url": "https://nguvan.hnue.edu.vn/Nghi%C3%AAn-c%E1%BB%A9u/V%C4%83n-h%E1%BB%8Dc-Vi%E1%BB%87t-Nam-trung-%C4%91%E1%BA%A1i/p/mau-goc-son-tinh-thuy-tinh-va-sang-tao-cua-hoa-vang-trong-truyen-ngan-su-tich-nhung-ngay-dep-troi-360",
+        "consulted": "Search-result excerpt only; direct fetch timed out on 2026-12-27.",
+        "evidence_grade": "E3",
+        "supports": "Sơn Tinh–Thủy Tinh as a mythologized legend of the Hùng Vương cycle rooted in flood-fighting experience; recorded in Lĩnh Nam chích quái, Việt điện u linh tập, Thánh Tông di thảo; many related variants in the Hà Tây area; the mountain spirit's responsiveness to prayers in drought and flood.",
+        "limits": "Excerpt only; page not read in full. Journal-article framing not verified.",
+        "rights": "Public web page. Cited only; no text copied.",
+        "user_facing_bibliography": true
+      },
+      {
+        "id": "LEG-3",
+        "upstream_id": "S3",
+        "citation": "\"Từ truyền thuyết đi vào chính sử: Cuộc chiến Sơn Tinh, Thủy Tinh\", Khoa Ngữ văn, ĐHSP Hà Nội.",
+        "url": "https://nguvan.hnue.edu.vn/Nghi%C3%AAn-c%E1%BB%A9u/V%C4%83n-h%E1%BB%8Dc-d%C3%A2n-gian/p/1772",
+        "consulted": "Search-result excerpt only; direct fetch returned a server error on 2026-12-27.",
+        "evidence_grade": "E3",
+        "supports": "Việt điện u linh tập and Lĩnh Nam chích quái as the oldest written records; how Đại Việt sử ký toàn thư differs (Mỵ Nương of Âu Cơ's line, mortal suitors, the king fighting with Sơn Tinh).",
+        "limits": "Excerpt only; page not read in full.",
+        "rights": "Public web page. Cited only; no text copied.",
+        "user_facing_bibliography": true
+      },
+      {
+        "id": "LEG-4",
+        "upstream_id": "S4",
+        "citation": "Lê Minh Khai, \"The Daoist-Muong view of the spirit of Mount Tản Viên\", 1 August 2014 (personal blog).",
+        "url": "https://leminhkhai.wordpress.com/2014/08/01/the-daoist-muong-view-of-the-spirit-of-mount-tan-vien/",
+        "consulted": "Search-result excerpt only (secondary blog).",
+        "evidence_grade": "E3",
+        "supports": "Mount Tản Viên = Ba Vì range at the western edge of the Red River Delta; 19th-century incorporation into the Nguyễn Tùng/Nguyễn Tuấn tale.",
+        "limits": "Blog (self-published), excerpt only; use as orientation, not as scholarly authority.",
+        "rights": "Public blog post. Cited only; no text copied.",
+        "user_facing_bibliography": true
+      },
+      {
+        "id": "LEG-5",
+        "upstream_id": "S5",
+        "citation": "\"Nhóm truyện Sơn Tinh và kiểu truyện Sơn Tinh ở một số địa phương\", lop6.net (quotes Bùi Thiện, sưu tầm và biên soạn, Truyện cổ Mường, NXB Văn hóa dân tộc, 1978).",
+        "url": "https://lop6.net/nhom-truyen-son-tinh-va-kieu-truyen-son-tinh-o-mot-so-dia-phuong-11298/",
+        "consulted": "Search-result excerpt only.",
+        "evidence_grade": "E3",
+        "supports": "Mường oral variants: the mountain hero's humble birth, the water king vua Khá, the flood rising to the peaks, Tản Viên as final refuge.",
+        "limits": "Secondary web page quoting a 1978 print collection (which was not inspected); Mường community representatives were not consulted.",
+        "rights": "Web page secondary; quoted 1978 collection likely protected. No wording copied; descriptive fact only.",
+        "user_facing_bibliography": true
+      },
+      {
+        "id": "LEG-6",
+        "upstream_id": "S6",
+        "citation": "Rising Asia Journal, \"Book Three: Suppressing Monsters and Spirits\" (Lĩnh Nam Chích Quái, narrative 15, \"Truyện Tản Viên\"; translation by Eric Henry).",
+        "url": "https://www.rajraf.org/article/book-threesuppressing-monsters-and-spirits/1262",
+        "consulted": "Search-result excerpt only; the linked translation is protected and was not copied.",
+        "evidence_grade": "E3",
+        "supports": "Lĩnh Nam chích quái's Tản Viên story includes the Sơn Tinh–Thủy Tinh rivalry over Mỵ Nương and links it to seasonal floods in the eighth and ninth months; Sơn Tinh's power over mountains and stone; Thủy Tinh's power over clouds, rain and floodwaters; villagers at the mountain foot rallying with drums and shouts.",
+        "limits": "Translation excerpt only; modern translation is protected and must not be reproduced or quoted beyond a cited paraphrase.",
+        "rights": "Modern translation protected (© translator/journal). Cite URL only; no wording reproduced. Premodern Lĩnh Nam chích quái itself is public domain.",
+        "user_facing_bibliography": true
+      },
+      {
+        "id": "LEG-7",
+        "upstream_id": "S7",
+        "citation": "mytourguide.com.vn, \"Sơn Tinh\".",
+        "url": "https://mytourguide.com.vn/son-tinh.html",
+        "consulted": "Search-result excerpt only (secondary page).",
+        "evidence_grade": "E3",
+        "supports": "A quotation attributed to Giao Châu ký (as transmitted in Việt điện u linh tập) that Sơn Tinh and Thủy Tinh were close friends in Gia Ninh cave, Phong Châu. Unverified lead only; the retelling does not depend on it.",
+        "limits": "Unverified secondary lead; the attribution to Giao Châu ký was not checked against any edition.",
+        "rights": "Public web page. Cited only; no text copied.",
+        "user_facing_bibliography": false
+      },
+      {
+        "id": "LEG-8",
+        "upstream_id": "S8",
+        "citation": "Wikipedia tiếng Việt, \"Sơn Tinh – Thủy Tinh\".",
+        "url": "https://vi.wikipedia.org/wiki/S%C6%A1n_Tinh_-_Th%E1%BB%A7y_Tinh",
+        "consulted": "Search-result excerpt only.",
+        "evidence_grade": "E3",
+        "supports": "Tertiary orientation only; no claim rests on it alone.",
+        "limits": "Encyclopedia; excluded as evidence per the historical memo's standard (no Wikipedia citations); must not appear as a citation in user-facing bibliography.",
+        "rights": "CC BY-SA on Wikipedia; not reused.",
+        "user_facing_bibliography": false
+      }
+    ],
+    "historical_sources": [
+      {
+        "id": "HIST-1",
+        "upstream_id": "R1",
+        "citation": "Taylor, K. W. 2013. A History of the Vietnamese. Cambridge: Cambridge University Press. DOI 10.1017/CBO9781139021210. Ch. 8 \"Nguyen Hue, the Quang Trung emperor\", pp. 377–380; ch. 9 opening, p. 398.",
+        "url": "https://ia801800.us.archive.org/4/items/a-history-of-the-vietnamese-by-k.-w.-taylor-z-lib.org/A%20History%20of%20the%20Vietnamese%20by%20K.%20W.%20Taylor%20(z-lib.org).pdf ; front matter: https://assets.cambridge.org/97805218/75868/frontmatter/9780521875868_frontmatter.pdf",
+        "consulted": "Full-text OCR of the 1097-page scan downloaded from the Internet Archive; passages on the Quang Trung reign and 1792 succession read; printed pagination and section titles confirmed from the CUP front-matter PDF table of contents.",
+        "evidence_grade": "E1",
+        "supports": "F1 (reign, death in mid-1792 aged about 40, campaign preparations), F3 (succession, regency crisis, Nguyễn Ánh's advance), F6 (no definite surviving evidence of a Hán→Nôm shift; judgement that a change did occur but could yield little in a few years), S4/S6 basis (court at Phú Xuân; Nôm verse context).",
+        "limits": "The scan carries no printed page numbers in its text layer; page citations are section ranges from the CUP TOC, not page-exact line matches.",
+        "rights": "Book © Cambridge University Press. Cited only; the archive scan is a third-party copy and must not be redistributed. Short factual attribution only.",
+        "user_facing_bibliography": true
+      },
+      {
+        "id": "HIST-2",
+        "upstream_id": "R2",
+        "citation": "Dutton, George. 2005. \"Reassessing Confucianism in the Tây Sơn Regime (1788–1802).\" South East Asia Research 13(2): 157–183. DOI 10.5367/0000000054604506.",
+        "url": "https://doi.org/10.5367/0000000054604506",
+        "consulted": "Crossref metadata; publisher abstract via DOI; quoted sentences read in indexed full-text excerpts returned by web search.",
+        "evidence_grade": "E2",
+        "supports": "F5 (Tây Sơn Nôm use qualified: mostly Chinese official documents, Nôm texts exceptional rather than representative; canon-translation project barely under way at Quang Trung's death; premature death an important cause of the limits), Table 2 (Confucianized regime; approximate dates of translation project 1788 and provincial exams 1789).",
+        "limits": "Paywalled; full text not downloaded; individual quotation page numbers not verified, so the whole article range is cited.",
+        "rights": "© South East Asia Research / publisher. Cited only; no text reproduced.",
+        "user_facing_bibliography": true
+      },
+      {
+        "id": "HIST-3",
+        "upstream_id": "R3",
+        "citation": "Thompson, C. Michele. 2010. \"Sinification as Limitation: Minh Mạng's Prohibition on Use of Nôm and the Resulting Marginalization of Nôm Medical Texts.\" In Florence Bretelle-Establet (ed.), Looking at It from Asia: The Processes That Shaped the Sources of History of Science, 393–412. Boston Studies in the Philosophy of Science. Dordrecht: Springer. DOI 10.1007/978-90-481-3676-6_13.",
+        "url": "https://doi.org/10.1007/978-90-481-3676-6_13",
+        "consulted": "Crossref metadata; indexed summary of the book/chapter; author's earlier conference paper (HIST-18) read in part for orientation.",
+        "evidence_grade": "E2",
+        "supports": "F9 (Minh Mạng's 1820 order for Kangxi-dictionary standard characters in memorials and examinations; prohibitions of Nôm; marginalization of Nôm medical texts).",
+        "limits": "Springer chapter page returned HTTP 503; the published chapter PDF was not read. Claims attributed to HIST-3 are limited to what the chapter title and indexed summary state, confirmed by HIST-18.",
+        "rights": "© Springer. Cited only; no text reproduced.",
+        "user_facing_bibliography": true
+      },
+      {
+        "id": "HIST-4",
+        "upstream_id": "R4",
+        "citation": "Woodside, Alexander Barton. 1971. Vietnam and the Chinese Model: A Comparative Study of Vietnamese and Chinese Government in the First Half of the Nineteenth Century. Cambridge, MA: Harvard University Press. Pp. 54–55.",
+        "url": "",
+        "consulted": "Not accessed directly; cited as in HIST-3 and HIST-18 (notes 39–41).",
+        "evidence_grade": "E4",
+        "supports": "F9 (the 1820 Kangxi-dictionary order, as attributed via HIST-18 notes).",
+        "limits": "Secondary citation only; verify against the book before quoting Woodside directly.",
+        "rights": "© Harvard University Press. Not consulted directly; cite only through HIST-3/HIST-18 or after independent verification.",
+        "user_facing_bibliography": true
+      },
+      {
+        "id": "HIST-5",
+        "upstream_id": "R5",
+        "citation": "Nguyễn, Tuấn-Cường, and Anh-Chưởng Bùi. 2020. \"The Chinese script, Confucian script, and Nôm script: Some reflections on writing and politics in monarchical Vietnam.\" Journal of Chinese Writing Systems 4(3): 146–160. DOI 10.1177/2513850220952175.",
+        "url": "https://doi.org/10.1177/2513850220952175",
+        "consulted": "Crossref metadata; publisher abstract.",
+        "evidence_grade": "E2",
+        "supports": "F8 (Chinese script remained dominant written form even after Nôm's invention; Nguyễn dynasty kept Literary Chinese in official/examination sphere).",
+        "limits": "Paywalled; abstract-level claims only.",
+        "rights": "© Journal of Chinese Writing Systems / SAGE. Cited only; no text reproduced.",
+        "user_facing_bibliography": true
+      },
+      {
+        "id": "HIST-6",
+        "upstream_id": "R6",
+        "citation": "Bùi, Anh-Chưởng. n.d. (repository upload September 2023). \"Nghiên cứu việc sử dụng chữ Hán, chữ Nôm giai đoạn 1802–1884 dưới tác động của chính sách đối với văn tự\" [Research on the use of Hán and Nôm scripts, 1802–1884, under the impact of script policy]. Tóm tắt luận án tiến sĩ Hán Nôm. Hà Nội: Trường Đại học Khoa học Xã hội và Nhân văn, Đại học Quốc gia Hà Nội.",
+        "url": "https://ussh.vnu.edu.vn/uploads/ussh/dao-tao/2023_09/bui-anh-chuong-tom-tat-luan-an.pdf",
+        "consulted": "PDF of the dissertation abstract downloaded and text extracted; sections on the Nguyễn court's language choices (including the 1807 Gia Long edict quoting Khâm Định Đại Nam Hội Điển Sự Lệ, quyển 103) and the conclusions read.",
+        "evidence_grade": "E1",
+        "supports": "F7 (Gia Long's 1807 edict restoring Classical-Chinese examinations), F8 (Nguyễn script policy).",
+        "limits": "The abstract PDF does not print a defence year; \"2023\" is inferred from the repository upload path. Vietnamese-language source; translations are the memo author's.",
+        "rights": "Dissertation abstract posted by the university. Cited only; no text reproduced.",
+        "user_facing_bibliography": true
+      },
+      {
+        "id": "HIST-7",
+        "upstream_id": "R7",
+        "citation": "Collins, Lee, and Ngô Trung Việt. 2024. \"IRGN2673: Vietnamese Hán-Nôm Normalization Guidelines.\" ISO/IEC JTC1/SC2/WG2/IRG, National Body Proposal (source: Vietnam), 19 January 2024.",
+        "url": "https://www.unicode.org/irg/docs/n2673-VNNormalizationGuidelines.pdf",
+        "consulted": "PDF downloaded and text extracted; introduction's statement on the lack of official standardization and on character variation read.",
+        "evidence_grade": "E1",
+        "supports": "F10 (Nôm never officially standardized; variant forms pervasive).",
+        "limits": "A national-body technical encoding proposal, not a historical monograph; used only for the standardization/variation point.",
+        "rights": "Unicode IRG document, publicly posted. Cited only; no text reproduced.",
+        "user_facing_bibliography": true
+      },
+      {
+        "id": "HIST-8",
+        "upstream_id": "R8",
+        "citation": "Huỳnh, Đức Du. 2025. \"An analytical study on the rationale and characteristics of Vietnamese Sinographic variant characters.\" Journal of Chinese Writing Systems 9(2): 93–105. DOI 10.1177/25138502251339769.",
+        "url": "https://doi.org/10.1177/25138502251339769",
+        "consulted": "Crossref metadata; publisher abstract.",
+        "evidence_grade": "E2",
+        "supports": "F10 (numerous variant forms classified by modern scholars).",
+        "limits": "Paywalled; abstract-level claim only.",
+        "rights": "© Journal of Chinese Writing Systems / SAGE. Cited only; no text reproduced.",
+        "user_facing_bibliography": true
+      },
+      {
+        "id": "HIST-9",
+        "upstream_id": "R9",
+        "citation": "Vietnam Law Magazine (Vietnam Law and Legal Forum). 2011. \"The state and law under the Tay Son dynasty (1776–1802).\" 24 February 2011 (no author byline shown).",
+        "url": "http://vietnamlawmagazine.vn/the-state-and-law-under-the-tay-son-dynasty-1776-1802-4509.html",
+        "consulted": "HTML downloaded, converted to text, and read: sections on education, the Sùng Chính Institute (1791), examinations, and the Nôm order.",
+        "evidence_grade": "E1",
+        "supports": "F4 (official account of Tây Sơn Nôm use, Sùng Chính Institute 1791, village schools, order on compulsory Nôm).",
+        "limits": "Government-affiliated outlet, no byline; its stronger claims are qualified by HIST-1 and HIST-2. Historiographical position noted (tends to frame Tây Sơn as progressive/nationalist).",
+        "rights": "Public web article. Cited only; no text reproduced.",
+        "user_facing_bibliography": true
+      },
+      {
+        "id": "HIST-10",
+        "upstream_id": "R10",
+        "citation": "Bùi Minh Đức. 2008. \"Nguyên nhân cái chết của vua Quang Trung.\" Tạp chí Sông Hương, posted 8 August 2008.",
+        "url": "https://tapchisonghuong.com.vn/tin-tuc/p0/c7/n544/Nguyen-nhan-cai-chet-cua-vua-Quang-Trung.html",
+        "consulted": "HTML downloaded, converted to text, and read: survey of contradictory death dates and the medical hypothesis.",
+        "evidence_grade": "E1",
+        "supports": "F2 (disagreement over death date and cause; stroke hypothesis).",
+        "limits": "Magazine article (Huế), not peer-reviewed; used for the existence of disagreement, not for the diagnosis.",
+        "rights": "Public web article. Cited only; no text reproduced.",
+        "user_facing_bibliography": true
+      },
+      {
+        "id": "HIST-11",
+        "upstream_id": "R11",
+        "citation": "Bảo tàng Lịch sử Quốc gia [National Museum of History]. n.d. \"Quang Trung qua đời vì chứng tai biến?\"",
+        "url": "https://baotanglichsu.vn/vi/Articles/3098/14032/quang-trung-qua-djoi-vi-chung-tai-bien.html",
+        "consulted": "HTML downloaded, converted to text, and read: opening on the death as a mystery and the survey of sources.",
+        "evidence_grade": "E1",
+        "supports": "F2 (uncertainty over date/cause).",
+        "limits": "Museum website article, n.d.; distinct from LEG-1 (different museum article). Used only for uncertainty over date/cause.",
+        "rights": "Public web article. Cited only; no text reproduced.",
+        "user_facing_bibliography": true
+      },
+      {
+        "id": "HIST-12",
+        "upstream_id": "R12",
+        "citation": "DeFrancis, John. 1977. Colonialism and Language Policy in Viet Nam. Contributions to the Sociology of Language 19. The Hague / Paris / New York: Mouton. ISBN 90-279-7643-0. De Gruyter edition DOI 10.1515/9783110802405.",
+        "url": "https://api.pageplace.de/preview/DT0400.9783110802405_A37427618/preview-9783110802405_A37427618.pdf",
+        "consulted": "Publisher preview PDF downloaded: title page, copyright, contents, chronological outline (pp. xi–xii), and preface read.",
+        "evidence_grade": "E2",
+        "supports": "F11 chronology (romanization, quốc ngữ press, colonial schooling, examination abolition dates).",
+        "limits": "Body chapters not read; used for chronology and the table of contents' structure of the script history.",
+        "rights": "© De Gruyter/Mouton. Preview cited only; no text reproduced.",
+        "user_facing_bibliography": true
+      },
+      {
+        "id": "HIST-13",
+        "upstream_id": "R13",
+        "citation": "Weng, Jeffrey. 2020. \"End of an Era: Transforming Language and Society in Japan, Korea, and Vietnam, c. 1870–1950.\" European Journal of Sociology 61(2): 269–299. DOI 10.1017/S0003975620000120.",
+        "url": "https://www.jeffreyweng.com/CJKV.pdf",
+        "consulted": "Author's PDF downloaded and text extracted; pp. 292–293 read (French role in spreading quốc ngữ; Franco-Vietnamese schooling from 1879; Gia Định Báo 1865; examination discontinuation in Tonkin 1916 and Annam 1919).",
+        "evidence_grade": "E1",
+        "supports": "F11; S7 basis; caution against romanticizing quốc ngữ as purely colonial.",
+        "limits": "Page references from the PDF's printed page markers.",
+        "rights": "Author-hosted PDF of a peer-reviewed article. Cited only; no text reproduced.",
+        "user_facing_bibliography": true
+      },
+      {
+        "id": "HIST-14",
+        "upstream_id": "R14",
+        "citation": "Phạm, Ben, and Sharynne McLeod. 2016. \"Consonants, vowels and tones across Vietnamese dialects.\" International Journal of Speech-Language Pathology 18(2): 122–134. DOI 10.3109/17549507.2015.1101162.",
+        "url": "https://doi.org/10.3109/17549507.2015.1101162",
+        "consulted": "Crossref metadata; PubMed/publisher abstract and indexed excerpts on the northern/Hanoi basis of Standard Vietnamese and dialect tone inventories.",
+        "evidence_grade": "E2",
+        "supports": "F12 (northern six tones; central/southern mergers; hỏi/ngã merger).",
+        "limits": "Paywalled; abstract/excerpt-level claims only.",
+        "rights": "© Taylor & Francis. Cited only; no text reproduced.",
+        "user_facing_bibliography": true
+      },
+      {
+        "id": "HIST-15",
+        "upstream_id": "R15",
+        "citation": "Brunelle, Marc, and James Kirby. 2026. \"Tonogenesis and the Evolution of Tone Systems.\" In The Wiley Blackwell Companion to Diachronic and Historical Linguistics, 1–35. Hoboken, NJ: Wiley. DOI 10.1002/9781119898023.wbcdl076.",
+        "url": "https://doi.org/10.1002/9781119898023.wbcdl076",
+        "consulted": "Crossref metadata; indexed excerpt stating northern six tones vs central/southern mergers of hỏi/ngã (C1/C2).",
+        "evidence_grade": "E2",
+        "supports": "F12.",
+        "limits": "Paywalled; excerpt-level claim only.",
+        "rights": "© Wiley. Cited only; no text reproduced.",
+        "user_facing_bibliography": true
+      },
+      {
+        "id": "HIST-16",
+        "upstream_id": "R16",
+        "citation": "Kirby, James P. 2011. \"Vietnamese (Hanoi Vietnamese).\" Journal of the International Phonetic Association 41(3): 381–392. DOI 10.1017/S0025100311000181.",
+        "url": "https://doi.org/10.1017/S0025100311000181",
+        "consulted": "Crossref metadata only; used as bibliographic corroboration for the Hanoi description alongside HIST-15.",
+        "evidence_grade": "E2",
+        "supports": "Hanoi reference-variety description; pronunciation layer must be checked against this source before publishing detailed phonetics.",
+        "limits": "Article text not read; no specific transcription or tone value may be attributed to it without reading it.",
+        "rights": "© Cambridge University Press / IPA. Cited only; no text reproduced.",
+        "user_facing_bibliography": true
+      },
+      {
+        "id": "HIST-17",
+        "upstream_id": "R17",
+        "citation": "Alves, Mark J. 2024. \"An Updated Overview of the Austroasiatic Components of Vietnamese.\" Languages 9(12): 377. DOI 10.3390/languages9120377.",
+        "url": "https://www.mdpi.com/2226-471X/9/12/377",
+        "consulted": "Open-access MDPI HTML downloaded and text extracted; read the statement on the 25–35% Sino-Vietnamese range and the inflated 70% figure.",
+        "evidence_grade": "E1",
+        "supports": "F13 (25–35% range dictionary/lexical-set based; 70% inflated and method-dependent).",
+        "limits": "Open access; direct read.",
+        "rights": "Open access (MDPI, CC BY). Cited only; no text reproduced.",
+        "user_facing_bibliography": true
+      },
+      {
+        "id": "HIST-18",
+        "upstream_id": "R18",
+        "citation": "Thompson, C. Michele. 2005. \"Scripts and Medical Scripture in Vietnam: Nôm and Classical Chinese in the Historic Transmission of Medical Knowledge in Pre-Twentieth Century Vietnam.\" Thời Đại Mới 5 (July 2005); conference paper, International Nôm Conference, 12–13 November 2004, National Library of Vietnam, Hà Nội.",
+        "url": "https://tapchithoidai.diendan.org/ThoiDai5/200505_MicheleThompson.pdf",
+        "consulted": "Conference paper PDF downloaded and read in part for orientation.",
+        "evidence_grade": "E4",
+        "supports": "Orientation only; points to Woodside (HIST-4 notes). Not used as evidence for any claim.",
+        "limits": "Marked \"Do Not Cite Without Permission\". Must not be cited in user-facing text; the published version is HIST-3.",
+        "rights": "© author. Do not cite; do not reproduce.",
+        "user_facing_bibliography": false
+      }
+    ],
+    "id_crosswalk": {
+      "LEG-1..LEG-8": "corpus sources S1..S8",
+      "HIST-1..HIST-18": "memo sources [R1]..[R18]"
+    },
+    "user_facing_exclusions": [
+      "LEG-7",
+      "LEG-8",
+      "HIST-18"
+    ]
+  }
+}

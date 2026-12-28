@@ -1,0 +1,241 @@
+# Interlinear glosses
+
+One table per segment. Every word is a lexicon entry; the *lexeme* column is the id used in the Audition source, so two words that look alike are never confused. SV marks Sino-Vietnamese words. The glosses are an English working translation.
+
+## R01
+
+Ngày xưa, một người giữ thuyền sống bên dòng sông.
+
+*Long ago, a boatkeeper lived beside the river.*
+
+| Word | Lexeme | Gloss | POS | |
+| --- | --- | --- | --- | --- |
+| Ngày | `day_01` | day | n |  |
+| xưa | `yesteryear_01` | long ago, former times | adj |  |
+| một | `one_01` | one, a (indefinite) | num |  |
+| người | `person_01` | person; classifier for people | n/CLF |  |
+| giữ | `keep_01` | keep, hold | v |  |
+| thuyền | `boat_01` | boat, watercraft | n | SV |
+| sống | `live_01` | live | v |  |
+| bên | `beside_01` | beside | prep |  |
+| dòng | `line_01` | line, stream, flow; classifier for rivers/currents | n/CLF |  |
+| sông | `river_01` | river | n |  |
+
+## R02
+
+Mỗi mùa mưa, nước dâng cao và đồng lúa chìm dưới nước.
+
+*Each rainy season the water rose, and the rice fields went under.*
+
+| Word | Lexeme | Gloss | POS | |
+| --- | --- | --- | --- | --- |
+| Mỗi | `each_01` | each, every | det | SV |
+| mùa | `season_01` | season | n |  |
+| mưa | `rain_01` | rain | n |  |
+| nước | `water_01` | water | n |  |
+| dâng | `rise_01` | rise, swell | v |  |
+| cao | `high_01` | high | adj |  |
+| và | `and_01` | and | conj |  |
+| đồng | `field_01` | field (wet-rice field) | n |  |
+| lúa | `rice_01` | rice (paddy) | n |  |
+| chìm | `sink_01` | sink, be submerged | v |  |
+| dưới | `under_01` | under, below | prep |  |
+| nước | `water_01` | water | n |  |
+
+## R03
+
+Người giữ thuyền mang một chiếc thuyền nhỏ đến chân núi.
+
+*The boatkeeper brought a small boat to the foot of the mountain.*
+
+| Word | Lexeme | Gloss | POS | |
+| --- | --- | --- | --- | --- |
+| Người | `person_01` | person; classifier for people | n/CLF |  |
+| giữ | `keep_01` | keep, hold | v |  |
+| thuyền | `boat_01` | boat, watercraft | n | SV |
+| mang | `carry_01` | carry, bring | v |  |
+| một | `one_01` | one, a (indefinite) | num |  |
+| chiếc | `clf_boat_01` | classifier for boats, vehicles and similar objects | CLF |  |
+| thuyền | `boat_01` | boat, watercraft | n | SV |
+| nhỏ | `small_01` | small | adj |  |
+| đến | `arrive_01` | arrive, come to; to (purpose) | v/prep |  |
+| chân | `foot_01` | foot, base | n |  |
+| núi | `mountain_01` | mountain | n |  |
+
+## R04
+
+Người gọi Sơn Tinh và Thủy Tinh đến nghe lời khẩn cầu.
+
+*The boatkeeper called Sơn Tinh and Thủy Tinh to hear his plea.*
+
+| Word | Lexeme | Gloss | POS | |
+| --- | --- | --- | --- | --- |
+| Người | `person_01` | person; classifier for people | n/CLF |  |
+| gọi | `call_01` | call, summon | v |  |
+| Sơn | `son_01` | mountain [SV, bound] | bound | SV |
+| Tinh | `tinh_01` | spirit [SV, bound] | bound | SV |
+| và | `and_01` | and | conj |  |
+| Thủy | `thuy_01` | water [SV, bound] | bound | SV |
+| Tinh | `tinh_01` | spirit [SV, bound] | bound | SV |
+| đến | `arrive_01` | arrive, come to; to (purpose) | v/prep |  |
+| nghe | `hear_01` | hear, listen to | v |  |
+| lời | `word_01` | word(s), speech | n |  |
+| khẩn | `entreat_01` | entreat [SV, bound] | bound | SV |
+| cầu | `request_01` | request, pray [SV, bound] | bound | SV |
+
+## R05
+
+Người nói: “Xin hai ngài hãy nhìn những mái nhà ven sông.”
+
+*The boatkeeper said: “Please, both of you, look at the homes along the river.”*
+
+| Word | Lexeme | Gloss | POS | |
+| --- | --- | --- | --- | --- |
+| Người | `person_01` | person; classifier for people | n/CLF |  |
+| nói | `say_01` | say, speak | v |  |
+| Xin | `please_01` | please; beg, ask for | v/part |  |
+| hai | `two_01` | two | num |  |
+| ngài | `hon_you_01` | you (respectful) [HON] | pron |  |
+| hãy | `hort_01` | HORT (hortative/imperative particle) | part |  |
+| nhìn | `look_01` | look at, see | v |  |
+| những | `pl_01` | PL (plural marker) | det |  |
+| mái | `roof_01` | roof | n |  |
+| nhà | `house_01` | house, home | n |  |
+| ven | `along_01` | edge, alongside; riverside | n/prep |  |
+| sông | `river_01` | river | n |  |
+
+## R06
+
+Sơn Tinh đặt một hòn đá trên bờ.
+
+*Sơn Tinh placed a stone on the bank.*
+
+| Word | Lexeme | Gloss | POS | |
+| --- | --- | --- | --- | --- |
+| Sơn | `son_01` | mountain [SV, bound] | bound | SV |
+| Tinh | `tinh_01` | spirit [SV, bound] | bound | SV |
+| đặt | `place_01` | place, put, set | v |  |
+| một | `one_01` | one, a (indefinite) | num |  |
+| hòn | `clf_round_01` | classifier for round, lump-like objects | CLF |  |
+| đá | `stone_01` | stone, rock | n |  |
+| trên | `on_01` | on, above | prep |  |
+| bờ | `bank_01` | bank (of a river) | n |  |
+
+## R07
+
+Thủy Tinh đặt một dòng nước quanh hòn đá.
+
+*Thủy Tinh set a stream of water around the stone.*
+
+| Word | Lexeme | Gloss | POS | |
+| --- | --- | --- | --- | --- |
+| Thủy | `thuy_01` | water [SV, bound] | bound | SV |
+| Tinh | `tinh_01` | spirit [SV, bound] | bound | SV |
+| đặt | `place_01` | place, put, set | v |  |
+| một | `one_01` | one, a (indefinite) | num |  |
+| dòng | `line_01` | line, stream, flow; classifier for rivers/currents | n/CLF |  |
+| nước | `water_01` | water | n |  |
+| quanh | `around_01` | around | prep |  |
+| hòn | `clf_round_01` | classifier for round, lump-like objects | CLF |  |
+| đá | `stone_01` | stone, rock | n |  |
+
+## R08
+
+Hai vị thần hỏi: “Con muốn chúng ta làm gì?”
+
+*The two spirits asked: “What do you want us to do?”*
+
+| Word | Lexeme | Gloss | POS | |
+| --- | --- | --- | --- | --- |
+| Hai | `two_01` | two | num |  |
+| vị | `classifier_deity_01` | CLF.RESPECT (respectful classifier for persons/deities) | CLF | SV |
+| thần | `spirit_01` | spirit, deity | n | SV |
+| hỏi | `ask_01` | ask | v |  |
+| Con | `child_01` | 'child' — elder-to-younger address | n/pron |  |
+| muốn | `want_01` | want | v |  |
+| chúng | `plur_01` | PL (plural marker, personal) | pron |  |
+| ta | `we_01` | we, us (speaker-group) | pron |  |
+| làm | `do_01` | do, make | v |  |
+| gì | `what_01` | what, anything | pron |  |
+
+## R09
+
+Người đáp: “Xin cho dân làng thời gian đưa nhau lên cao.”
+
+*The boatkeeper replied: “Please give the villagers time to help one another up to higher ground.”*
+
+| Word | Lexeme | Gloss | POS | |
+| --- | --- | --- | --- | --- |
+| Người | `person_01` | person; classifier for people | n/CLF |  |
+| đáp | `reply_01` | reply, answer | v | SV |
+| Xin | `please_01` | please; beg, ask for | v/part |  |
+| cho | `give_01` | give; for, to | v/prep |  |
+| dân | `people_01` | people, population | n | SV |
+| làng | `village_01` | village | n |  |
+| thời | `time_01` | time [SV, bound] | bound | SV |
+| gian | `span_01` | interval, span [SV, bound] | bound | SV |
+| đưa | `bring_01` | bring, lead, escort | v |  |
+| nhau | `each_other_01` | each other, one another [RECP] | RECP |  |
+| lên | `up_01` | go up, rise; up | v/prep |  |
+| cao | `high_01` | high | adj |  |
+
+## R10
+
+Từ đó, khi mây đen kéo về, dân làng cùng gọi nhau.
+
+*From then on, when dark clouds rolled in, the villagers called out to one another.*
+
+| Word | Lexeme | Gloss | POS | |
+| --- | --- | --- | --- | --- |
+| Từ | `from_01` | from, since | prep | SV |
+| đó | `that_01` | that, there; then | det |  |
+| khi | `when_01` | when; time | conj/n |  |
+| mây | `cloud_01` | cloud | n |  |
+| đen | `dark_01` | dark, black | adj |  |
+| kéo | `drag_01` | drag, draw; roll (of clouds) | v |  |
+| về | `return_01` | return, come back; towards | v/prep |  |
+| dân | `people_01` | people, population | n | SV |
+| làng | `village_01` | village | n |  |
+| cùng | `together_01` | together, with each other | adv |  |
+| gọi | `call_01` | call, summon | v |  |
+| nhau | `each_other_01` | each other, one another [RECP] | RECP |  |
+
+## R11
+
+Họ đưa trẻ nhỏ, người già và hạt giống lên nơi cao.
+
+*They carried children, elders, and seeds to higher ground.*
+
+| Word | Lexeme | Gloss | POS | |
+| --- | --- | --- | --- | --- |
+| Họ | `they_01` | they, them (3PL) | pron |  |
+| đưa | `bring_01` | bring, lead, escort | v |  |
+| trẻ | `young_01` | young; child | adj/n |  |
+| nhỏ | `small_01` | small | adj |  |
+| người | `person_01` | person; classifier for people | n/CLF |  |
+| già | `old_01` | old | adj |  |
+| và | `and_01` | and | conj |  |
+| hạt | `grain_01` | grain, seed | n |  |
+| giống | `seed_02` | seed, breed; similar | n/adj |  |
+| lên | `up_01` | go up, rise; up | v/prep |  |
+| nơi | `place_02` | place | n |  |
+| cao | `high_01` | high | adj |  |
+
+## R12
+
+Nước vẫn lên, nhưng không ai phải chờ một mình.
+
+*The water still rose, but no one had to wait alone.*
+
+| Word | Lexeme | Gloss | POS | |
+| --- | --- | --- | --- | --- |
+| Nước | `water_01` | water | n |  |
+| vẫn | `still_01` | still, nevertheless | adv |  |
+| lên | `up_01` | go up, rise; up | v/prep |  |
+| nhưng | `but_01` | but | conj |  |
+| không | `not_01` | not, no; empty | adv/adj | SV |
+| ai | `who_01` | who; anyone | pron |  |
+| phải | `must_01` | must, have to; right | v/adj |  |
+| chờ | `wait_01` | wait, wait for | v |  |
+| một | `one_01` | one, a (indefinite) | num |  |
+| mình | `self_01` | self, oneself | n/pron |  |

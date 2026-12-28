@@ -1,0 +1,617 @@
+{
+  "count": 68,
+  "entries": [
+    {
+      "term": "Sơn Tinh",
+      "qualifier": "",
+      "gloss": "Mountain Spirit; the mountain deity of the legend",
+      "section": "5.1 Proper names and tradition figures (in the retelling or in the provenance notes)",
+      "in_corpus": true,
+      "note": "In corpus (R04, R06). Chữ Hán 山精. Identified in the northern cult with Tản Viên Sơn Thánh.",
+      "json_glossary_gloss": "Mountain Spirit; the mountain deity of the legend"
+    },
+    {
+      "term": "Thủy Tinh",
+      "qualifier": "",
+      "gloss": "Water Spirit; the water deity of the legend",
+      "section": "5.1 Proper names and tradition figures (in the retelling or in the provenance notes)",
+      "in_corpus": true,
+      "note": "In corpus (R04, R07). Chữ Hán 水精. Typographic variant *Thuỷ Tinh* (same word, older tone-mark placement).",
+      "json_glossary_gloss": "Water Spirit; the water deity of the legend (typographic variant: Thuỷ Tinh)"
+    },
+    {
+      "term": "Tản Viên",
+      "qualifier": "(núi Tản Viên)",
+      "gloss": "Tản Viên mountain; the sacred mountain of the mountain saint",
+      "section": "5.1 Proper names and tradition figures (in the retelling or in the provenance notes)",
+      "in_corpus": false,
+      "note": "Provenance notes only. Identified with the Ba Vì range, west of the Red River Delta; named in *Lĩnh Nam chích quái* as \"Tản Viên sơn truyện\".",
+      "json_glossary_gloss": "Tản Viên mountain; the sacred mountain of the mountain saint, identified with the Ba Vì range"
+    },
+    {
+      "term": "Tản Viên Sơn Thánh",
+      "qualifier": "",
+      "gloss": "\"Saint of Tản Viên Mountain\"; title of the mountain saint",
+      "section": "5.1 Proper names and tradition figures (in the retelling or in the provenance notes)",
+      "in_corpus": false,
+      "note": "Provenance notes only. Identified with Sơn Tinh; one of the *Tứ bất tử*.",
+      "json_glossary_gloss": "Saint of Tản Viên Mountain; title of the mountain saint, one of the Tứ bất tử"
+    },
+    {
+      "term": "Ba Vì",
+      "qualifier": "",
+      "gloss": "Ba Vì mountain range / district, Hà Nội",
+      "section": "5.1 Proper names and tradition figures (in the retelling or in the provenance notes)",
+      "in_corpus": false,
+      "note": "Provenance notes only. Modern identification of Tản Viên mountain.",
+      "json_glossary_gloss": "Ba Vì mountain range / district, Hà Nội; modern identification of Tản Viên mountain"
+    },
+    {
+      "term": "Tứ bất tử",
+      "qualifier": "",
+      "gloss": "\"Four Immortal Saints\" of Vietnamese folk belief",
+      "section": "5.1 Proper names and tradition figures (in the retelling or in the provenance notes)",
+      "in_corpus": false,
+      "note": "Provenance notes only. Tản Viên Sơn Thánh is counted among them.",
+      "json_glossary_gloss": "Four Immortal Saints of Vietnamese folk belief"
+    },
+    {
+      "term": "Tam vị Tản Viên Sơn Thánh",
+      "qualifier": "",
+      "gloss": "The three mountain brother-deities of Ba Vì: Sơn Tinh, Cao Sơn, Quý Minh",
+      "section": "5.1 Proper names and tradition figures (in the retelling or in the provenance notes)",
+      "in_corpus": false,
+      "note": "Provenance notes only. One regional cult configuration.",
+      "json_glossary_gloss": null
+    },
+    {
+      "term": "Cao Sơn, Quý Minh",
+      "qualifier": "",
+      "gloss": "Brother mountain deities in that three-deity tradition",
+      "section": "5.1 Proper names and tradition figures (in the retelling or in the provenance notes)",
+      "in_corpus": false,
+      "note": "Provenance notes only.",
+      "json_glossary_gloss": "Brother mountain deities in the Tam vị Tản Viên Sơn Thánh tradition"
+    },
+    {
+      "term": "Mỵ Nương",
+      "qualifier": "",
+      "gloss": "The Hùng king's daughter in the Sơn Tinh–Thủy Tinh legend",
+      "section": "5.1 Proper names and tradition figures (in the retelling or in the provenance notes)",
+      "in_corpus": false,
+      "note": "Provenance notes only (not in the corpus). Name used in several written versions.",
+      "json_glossary_gloss": "The Hùng king's daughter in the Sơn Tinh–Thủy Tinh legend"
+    },
+    {
+      "term": "Ngọc Hoa",
+      "qualifier": "",
+      "gloss": "Variant name of the Hùng king's daughter in some traditions (e.g. the Lăng Xương tradition)",
+      "section": "5.1 Proper names and tradition figures (in the retelling or in the provenance notes)",
+      "in_corpus": false,
+      "note": "Provenance notes only.",
+      "json_glossary_gloss": "Variant name of the Hùng king's daughter in some traditions"
+    },
+    {
+      "term": "Hùng Vương",
+      "qualifier": "",
+      "gloss": "The Hùng Kings, legendary rulers of Văn Lang",
+      "section": "5.1 Proper names and tradition figures (in the retelling or in the provenance notes)",
+      "in_corpus": false,
+      "note": "Provenance notes only. Mỵ Nương's father in the legend.",
+      "json_glossary_gloss": "The Hùng Kings, legendary rulers of Văn Lang"
+    },
+    {
+      "term": "Lạc Long Quân, Âu Cơ",
+      "qualifier": "",
+      "gloss": "Legendary progenitors of the Vietnamese",
+      "section": "5.1 Proper names and tradition figures (in the retelling or in the provenance notes)",
+      "in_corpus": false,
+      "note": "Provenance notes only. In *Lĩnh Nam chích quái*, Tản Viên is among their children.",
+      "json_glossary_gloss": "Legendary progenitors of the Vietnamese"
+    },
+    {
+      "term": "Nguyễn Tuấn",
+      "qualifier": "(also Nguyễn Tùng)",
+      "gloss": "Mortal name given to Tản Viên Sơn Thánh in some traditions (Lăng Xương, Phú Thọ)",
+      "section": "5.1 Proper names and tradition figures (in the retelling or in the provenance notes)",
+      "in_corpus": false,
+      "note": "Provenance notes only.",
+      "json_glossary_gloss": "Mortal name given to Tản Viên Sơn Thánh in some traditions (also Nguyễn Tùng)"
+    },
+    {
+      "term": "vua Khá",
+      "qualifier": "",
+      "gloss": "Water king of Mường variants",
+      "section": "5.1 Proper names and tradition figures (in the retelling or in the provenance notes)",
+      "in_corpus": false,
+      "note": "Provenance notes only.",
+      "json_glossary_gloss": "Water king of Mường variants"
+    },
+    {
+      "term": "Mường",
+      "qualifier": "",
+      "gloss": "Ethnic group of northern Vietnam with related oral narrative variants",
+      "section": "5.1 Proper names and tradition figures (in the retelling or in the provenance notes)",
+      "in_corpus": false,
+      "note": "Provenance notes only.",
+      "json_glossary_gloss": null
+    },
+    {
+      "term": "truyền thuyết",
+      "qualifier": "",
+      "gloss": "legend (traditional narrative)",
+      "section": "5.1 Proper names and tradition figures (in the retelling or in the provenance notes)",
+      "in_corpus": false,
+      "note": "Genre label; the Sơn Tinh–Thủy Tinh story is usually classed as *truyền thuyết*.",
+      "json_glossary_gloss": "legend (traditional narrative)"
+    },
+    {
+      "term": "thần thoại",
+      "qualifier": "",
+      "gloss": "myth",
+      "section": "5.1 Proper names and tradition figures (in the retelling or in the provenance notes)",
+      "in_corpus": false,
+      "note": "Genre label; secondary sources often call the story a mythologized legend.",
+      "json_glossary_gloss": "myth"
+    },
+    {
+      "term": "Việt điện u linh tập",
+      "qualifier": "",
+      "gloss": "14th-century Vietnamese collection of spirit tales; one of the earliest records of the legend",
+      "section": "5.1 Proper names and tradition figures (in the retelling or in the provenance notes)",
+      "in_corpus": false,
+      "note": "Provenance notes only.",
+      "json_glossary_gloss": null
+    },
+    {
+      "term": "Lĩnh Nam chích quái",
+      "qualifier": "",
+      "gloss": "14th-century Vietnamese collection of tales, including \"Tản Viên sơn truyện\"",
+      "section": "5.1 Proper names and tradition figures (in the retelling or in the provenance notes)",
+      "in_corpus": false,
+      "note": "Provenance notes only.",
+      "json_glossary_gloss": null
+    },
+    {
+      "term": "Đại Việt sử ký toàn thư",
+      "qualifier": "",
+      "gloss": "15th-century national chronicle that also records the legend with its own emphases",
+      "section": "5.1 Proper names and tradition figures (in the retelling or in the provenance notes)",
+      "in_corpus": false,
+      "note": "Provenance notes only.",
+      "json_glossary_gloss": null
+    },
+    {
+      "term": "Giao Châu ký",
+      "qualifier": "",
+      "gloss": "Older record quoted in *Việt điện u linh tập*; a secondary page attributes to it the friendship of Sơn Tinh and Thủy Tinh",
+      "section": "5.1 Proper names and tradition figures (in the retelling or in the provenance notes)",
+      "in_corpus": false,
+      "note": "Provenance notes only; unverified lead.",
+      "json_glossary_gloss": null
+    },
+    {
+      "term": "người giữ thuyền",
+      "qualifier": "",
+      "gloss": "boatkeeper, \"keeper of boats\"",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "Invented role title for this retelling; not an attested folk title. Literally *người* (person) + *giữ* (keep) + *thuyền* (boat). Do not replace with *người đưa đò* (ferryman) — that would change the invented role.",
+      "json_glossary_gloss": "boatkeeper (invented role title for this retelling, not an attested folk title)"
+    },
+    {
+      "term": "ngày xưa",
+      "qualifier": "",
+      "gloss": "long ago",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "Formulaic opening of folk narrative; the fuller form *ngày xửa ngày xưa* is also common.",
+      "json_glossary_gloss": "long ago (formulaic folk-narrative opening)"
+    },
+    {
+      "term": "dòng sông",
+      "qualifier": "",
+      "gloss": "river",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "",
+      "json_glossary_gloss": null
+    },
+    {
+      "term": "mùa mưa",
+      "qualifier": "",
+      "gloss": "rainy season",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "Regional alternates (not used here): *mùa nước nổi* (\"flood season\", southern usage).",
+      "json_glossary_gloss": "rainy season"
+    },
+    {
+      "term": "nước dâng cao",
+      "qualifier": "",
+      "gloss": "the water rises high",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "*dâng* = rise; *cao* = high.",
+      "json_glossary_gloss": null
+    },
+    {
+      "term": "đồng lúa",
+      "qualifier": "",
+      "gloss": "rice field(s)",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "",
+      "json_glossary_gloss": "rice field(s)"
+    },
+    {
+      "term": "chìm dưới nước",
+      "qualifier": "",
+      "gloss": "sink under the water",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "",
+      "json_glossary_gloss": null
+    },
+    {
+      "term": "chiếc thuyền nhỏ",
+      "qualifier": "",
+      "gloss": "a small boat",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "*chiếc* = classifier for boats and similar objects.",
+      "json_glossary_gloss": null
+    },
+    {
+      "term": "chân núi",
+      "qualifier": "",
+      "gloss": "foot of the mountain",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "",
+      "json_glossary_gloss": "foot of the mountain"
+    },
+    {
+      "term": "lời khẩn cầu",
+      "qualifier": "",
+      "gloss": "earnest plea, prayer of entreaty",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "*khẩn cầu* = implore; respectful/religious register.",
+      "json_glossary_gloss": "earnest plea; prayer of entreaty (respectful/religious register)"
+    },
+    {
+      "term": "hai ngài",
+      "qualifier": "",
+      "gloss": "\"you, both of you\" (honorific)",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "*ngài* = respectful third/second-person pronoun used of deities and superiors.",
+      "json_glossary_gloss": null
+    },
+    {
+      "term": "mái nhà",
+      "qualifier": "",
+      "gloss": "roof / house",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "In the translation rendered \"homes\".",
+      "json_glossary_gloss": null
+    },
+    {
+      "term": "ven sông",
+      "qualifier": "",
+      "gloss": "alongside the river",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "*ven* = edge, riverside. Workshop anchor `ven` → `ben`.",
+      "json_glossary_gloss": "alongside the river"
+    },
+    {
+      "term": "hòn đá",
+      "qualifier": "",
+      "gloss": "stone, rock",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "",
+      "json_glossary_gloss": "stone, rock"
+    },
+    {
+      "term": "bờ",
+      "qualifier": "",
+      "gloss": "bank (of river)",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "",
+      "json_glossary_gloss": null
+    },
+    {
+      "term": "dòng nước",
+      "qualifier": "",
+      "gloss": "stream, current, flow of water",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "",
+      "json_glossary_gloss": "stream, current, flow of water"
+    },
+    {
+      "term": "quanh",
+      "qualifier": "",
+      "gloss": "around",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "",
+      "json_glossary_gloss": null
+    },
+    {
+      "term": "vị",
+      "qualifier": "",
+      "gloss": "respectful classifier for persons/deities",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "In *hai vị thần* = \"the two deities\". Workshop anchor `vị` → `bị`.",
+      "json_glossary_gloss": "respectful classifier for persons/deities"
+    },
+    {
+      "term": "vị thần",
+      "qualifier": "",
+      "gloss": "deity, spirit",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "*vị* (classifier) + *thần* (spirit).",
+      "json_glossary_gloss": "deity, spirit"
+    },
+    {
+      "term": "con",
+      "qualifier": "",
+      "gloss": "\"child\" — here the spirits' address to the mortal",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "Elder-to-younger kinship pronoun; in the dialogue it means \"you (child)\" not \"I\". Translation renders the sense, not the kinship word.",
+      "json_glossary_gloss": "'child' — the spirits' elder-to-younger address to the mortal"
+    },
+    {
+      "term": "dân làng",
+      "qualifier": "",
+      "gloss": "the villagers, village people",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "",
+      "json_glossary_gloss": "the villagers, village people"
+    },
+    {
+      "term": "thời gian",
+      "qualifier": "",
+      "gloss": "time",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "",
+      "json_glossary_gloss": null
+    },
+    {
+      "term": "đưa nhau",
+      "qualifier": "",
+      "gloss": "bring/carry each other; help one another along",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "*đưa* = lead/bring; *nhau* = each other.",
+      "json_glossary_gloss": "bring/carry each other; help one another along"
+    },
+    {
+      "term": "lên cao",
+      "qualifier": "",
+      "gloss": "up high, to higher ground",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "",
+      "json_glossary_gloss": null
+    },
+    {
+      "term": "từ đó",
+      "qualifier": "",
+      "gloss": "from then on",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "",
+      "json_glossary_gloss": null
+    },
+    {
+      "term": "mây đen kéo về",
+      "qualifier": "",
+      "gloss": "dark clouds roll in",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "*kéo về* = draw/gather back in. Workshop anchor `về` → `bề`.",
+      "json_glossary_gloss": "dark clouds roll in"
+    },
+    {
+      "term": "cùng gọi nhau",
+      "qualifier": "",
+      "gloss": "call out to one another together",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "*cùng* = together.",
+      "json_glossary_gloss": null
+    },
+    {
+      "term": "trẻ nhỏ",
+      "qualifier": "",
+      "gloss": "small children",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "",
+      "json_glossary_gloss": "small children"
+    },
+    {
+      "term": "người già",
+      "qualifier": "",
+      "gloss": "elders, old people",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "",
+      "json_glossary_gloss": "elders, old people"
+    },
+    {
+      "term": "hạt giống",
+      "qualifier": "",
+      "gloss": "seed(s)",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "Culturally significant: seed kept for the next season, i.e. the survival of the harvest.",
+      "json_glossary_gloss": "seed(s); symbol of continuity of the next harvest"
+    },
+    {
+      "term": "nơi cao",
+      "qualifier": "",
+      "gloss": "high place, higher ground",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "",
+      "json_glossary_gloss": null
+    },
+    {
+      "term": "vẫn",
+      "qualifier": "",
+      "gloss": "still",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "Workshop anchor `vẫn` → `bẫn`.",
+      "json_glossary_gloss": "still"
+    },
+    {
+      "term": "không ai",
+      "qualifier": "",
+      "gloss": "no one",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "",
+      "json_glossary_gloss": null
+    },
+    {
+      "term": "phải chờ một mình",
+      "qualifier": "",
+      "gloss": "have to wait alone",
+      "section": "5.2 Words in the corpus (authored vocabulary)",
+      "in_corpus": true,
+      "note": "*một mình* = alone, by oneself.",
+      "json_glossary_gloss": "have to wait alone"
+    },
+    {
+      "term": "tín ngưỡng",
+      "qualifier": "",
+      "gloss": "folk belief, cult",
+      "section": "5.3 Ritual and cultural terms appearing in the provenance notes (not in the corpus)",
+      "in_corpus": false,
+      "note": "E.g. the Tản Viên mountain-spirit cult.",
+      "json_glossary_gloss": "folk belief, cult"
+    },
+    {
+      "term": "thờ phụng",
+      "qualifier": "",
+      "gloss": "worship, veneration",
+      "section": "5.3 Ritual and cultural terms appearing in the provenance notes (not in the corpus)",
+      "in_corpus": false,
+      "note": "",
+      "json_glossary_gloss": "worship, veneration"
+    },
+    {
+      "term": "đền",
+      "qualifier": "",
+      "gloss": "temple, shrine",
+      "section": "5.3 Ritual and cultural terms appearing in the provenance notes (not in the corpus)",
+      "in_corpus": false,
+      "note": "Temples of Tản Viên Sơn Thánh are clustered in Ba Vì district.",
+      "json_glossary_gloss": "temple, shrine"
+    },
+    {
+      "term": "miếu",
+      "qualifier": "",
+      "gloss": "shrine, small temple",
+      "section": "5.3 Ritual and cultural terms appearing in the provenance notes (not in the corpus)",
+      "in_corpus": false,
+      "note": "",
+      "json_glossary_gloss": "shrine, small temple"
+    },
+    {
+      "term": "lễ hội",
+      "qualifier": "",
+      "gloss": "festival",
+      "section": "5.3 Ritual and cultural terms appearing in the provenance notes (not in the corpus)",
+      "in_corpus": false,
+      "note": "Village festivals honouring Tản Viên and Ngọc Hoa are noted in the sources.",
+      "json_glossary_gloss": "festival"
+    },
+    {
+      "term": "cầu đảo",
+      "qualifier": "",
+      "gloss": "prayer rite for rain or for relief from flood",
+      "section": "5.3 Ritual and cultural terms appearing in the provenance notes (not in the corpus)",
+      "in_corpus": false,
+      "note": "Attested in the description of Sơn Tinh's responsiveness to drought and flood.",
+      "json_glossary_gloss": "prayer rite for rain or relief from flood"
+    },
+    {
+      "term": "thánh",
+      "qualifier": "",
+      "gloss": "saint, sacred spirit",
+      "section": "5.3 Ritual and cultural terms appearing in the provenance notes (not in the corpus)",
+      "in_corpus": false,
+      "note": "E.g. *Tản Viên Sơn Thánh*.",
+      "json_glossary_gloss": "saint, sacred spirit"
+    },
+    {
+      "term": "sính lễ",
+      "qualifier": "",
+      "gloss": "betrothal gifts",
+      "section": "5.3 Ritual and cultural terms appearing in the provenance notes (not in the corpus)",
+      "in_corpus": false,
+      "note": "Motif of the legend's bridal contest (elephant, rooster, horse in the popular telling); absent from this retelling.",
+      "json_glossary_gloss": "betrothal gifts (motif of the legend's bridal contest)"
+    },
+    {
+      "term": "thủy tộc",
+      "qualifier": "",
+      "gloss": "water creatures; the aquatic host",
+      "section": "5.3 Ritual and cultural terms appearing in the provenance notes (not in the corpus)",
+      "in_corpus": false,
+      "note": "Appears in the legend's written versions; absent here.",
+      "json_glossary_gloss": "water creatures; the aquatic host"
+    },
+    {
+      "term": "trị thủy",
+      "qualifier": "",
+      "gloss": "flood control, water management",
+      "section": "5.3 Ritual and cultural terms appearing in the provenance notes (not in the corpus)",
+      "in_corpus": false,
+      "note": "Common interpretive frame for the legend.",
+      "json_glossary_gloss": "flood control, water management"
+    },
+    {
+      "term": "lũ lụt",
+      "qualifier": "",
+      "gloss": "flood(s)",
+      "section": "5.3 Ritual and cultural terms appearing in the provenance notes (not in the corpus)",
+      "in_corpus": false,
+      "note": "",
+      "json_glossary_gloss": "flood(s)"
+    },
+    {
+      "term": "Sơn thần",
+      "qualifier": "",
+      "gloss": "mountain spirit (generic)",
+      "section": "5.3 Ritual and cultural terms appearing in the provenance notes (not in the corpus)",
+      "in_corpus": false,
+      "note": "Generic Vietnamese term; Sơn Tinh is the named spirit of the legend.",
+      "json_glossary_gloss": null
+    },
+    {
+      "term": "ngài",
+      "qualifier": "",
+      "gloss": "respectful pronoun ('you'), used of deities and superiors",
+      "section": "reconciled addition from mythic-corpus.json",
+      "in_corpus": true,
+      "note": "Native Vietnamese; cited in md as part of the phrase hai ngài.",
+      "json_glossary_gloss": "respectful pronoun ('you'), used of deities and superiors"
+    }
+  ]
+}
