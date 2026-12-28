@@ -4,7 +4,7 @@
   "type": "module",
   "description": "Test-only dependencies for the alt-viet workshop. The site itself ships no JavaScript dependencies.",
   "scripts": {
-    "test": "node --test tests/"
+    "test": "node --test tests/ui.test.mjs"
   },
   "devDependencies": {
     "axe-core": "^4.10.0",

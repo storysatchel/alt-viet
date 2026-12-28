@@ -49,7 +49,7 @@ CI builds against that branch until the pull request is merged.
 git clone https://github.com/gavmor/audition && cd audition && git checkout feat/sound-change-support && bun install
 AU=/path/to/audition/au ./build                         # writes docs/
 AU=/path/to/audition/au python3 -m unittest discover -s tests -v
-node --test tests/*.mjs
+node --test tests/ui.test.mjs
 python3 tools/build_data.py --check                     # generated sources are up to date
 ```
 

@@ -1,5 +1,5 @@
 // Structure, accessibility and behaviour checks on the built site (docs/) and on
-// the page script. Run after ./build:  node --test tests/
+// the page script. Run after ./build:  node --test tests/ui.test.mjs
 import {strict as assert} from "node:assert";
 import {existsSync, readdirSync, readFileSync} from "node:fs";
 import {dirname, join} from "node:path";

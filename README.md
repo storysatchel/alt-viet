@@ -51,7 +51,7 @@ git clone --branch feat/sound-change-support https://github.com/gavmor/audition 
 npm ci                                                            # test dependencies only (jsdom, axe-core)
 AU=/tmp/audition/au ./build                                       # generate, compile, write docs/
 AU=/tmp/audition/au python3 -m unittest discover -s tests -v      # data, sound change, IPA
-node --test tests/                                                # built pages, accessibility, page script
+node --test tests/ui.test.mjs                                      # built pages, accessibility, page script
 ./serve                                                           # http://localhost:3000
 ```
 

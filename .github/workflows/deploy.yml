@@ -55,7 +55,7 @@ jobs:
         run: AU=/tmp/audition/au python3 -m unittest discover -s tests -v
 
       - name: Test (built pages, accessibility, page script)
-        run: node --test tests/
+        run: node --test tests/ui.test.mjs
 
       - name: Upload Pages artifact
         if: github.event_name != 'pull_request'
