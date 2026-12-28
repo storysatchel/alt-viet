@@ -58,6 +58,16 @@ cite the dictionary (LNG-2); they should be checked against the dictionary befor
   attested in northern speech or writing was not checked.
 - A native-speaker and historical-linguist review is still required (see [About](about.html)).
 
+## Before 1651: Proto-Viet-Muong
+
+The [Proto-Viet-Muong page](pvm.html) lists reconstructed forms exactly as the scholars print them, each with its source and
+locator, and every sound change those sources state. Only two of the stated changes are run by Audition, and only on
+final consonants (target `pvm_coda`): *-s* and *-l* become *-j*, and *-h* is lost. They are tagged in `src/morphology.yaml`
+with the id of the rule they encode. **No rule connects PVM to the 1651 forms.** The sources give changes of initials, vowels and tone
+as prose or as chains with a few examples, with disputed dates and causes, not as environments that could be run on the words
+here; `mv` therefore stays explicit data, and `mv`, `dn`, `dt` and the IPA targets read nothing from PVM. The story, and the
+alternate history, are unchanged by it.
+
 ## A mechanical device, not history
 
 An earlier version of the corpus notes kept one artificial rule so that rule tests have a stable anchor: every

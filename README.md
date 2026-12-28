@@ -30,23 +30,24 @@ original to this project.
 
 | Path | What |
 | --- | --- |
-| `data/` | Source of truth: corpus, lexicon, gloss alignment, sources, `ancestral.tsv` (1651 forms), `language_sources.tsv` |
+| `data/` | Source of truth: corpus, lexicon, gloss alignment, sources, `ancestral.tsv` (1651 forms), `language_sources.tsv`; `pvm/` (cited Proto-Viet-Muong source corpus) and `pvm_links.tsv` |
 | `tools/build_data.py` | Writes the generated Audition sources from `data/` (`--check` verifies them) |
-| `src/*.md.au` | Pages. `story`, `interlinear`, `lexicon`, `sources` are generated; the rest are hand-written |
+| `tools/pvm_stage.py` | The PVM stage: lexicon rows (`pvm` column) and the PVM page, from `data/pvm/` |
+| `src/*.md.au` | Pages. `story`, `interlinear`, `lexicon`, `sources`, `pvm` are generated; the rest are hand-written |
 | `src/lexicon.csv` | Generated lexicon: modern spelling plus the `mv` (1651) column |
 | `src/morphology.yaml` | Compounding, sound-change rules, IPA rules and the targets that use them |
 | `src/assets/` | `style.css`, `workshop.mjs` (word popovers, view toggles, language tags), `glosses.json` |
-| `tests/` | `test_workshop.py` (data, corpus fidelity, sound change, IPA) and `ui.test.mjs` (built pages, accessibility, page script) |
+| `tests/` | `test_workshop.py` (data, corpus fidelity, sound change, IPA), `test_pvm_stage.py` (the PVM stage) and `ui.test.mjs` (built pages, accessibility, page script) |
 | `research/` | Dossier and memos from the research phase; the 1792 frame there is superseded for the language layer |
 
 ## Build and test
 
-Audition from the `gavmor/audition` branch `feat/sound-change-support` is required: it adds rule groups, `normalize`,
-multi-hop `post` rules and curly-quote punctuation ([PR #5](https://github.com/gavmor/audition/pull/5)). Install
+Audition from the `gavmor/audition` branch `feat/literal-columns` is required: it adds rule groups, `normalize`,
+multi-hop `post` rules, curly-quote punctuation ([PR #5](https://github.com/gavmor/audition/pull/5)) and verbatim `cell` columns ([PR #6](https://github.com/gavmor/audition/pull/6)). Install
 `bun`, `node` 22 or later and `python3`.
 
 ```
-git clone --branch feat/sound-change-support https://github.com/gavmor/audition /tmp/audition
+git clone --branch feat/literal-columns https://github.com/gavmor/audition /tmp/audition
 (cd /tmp/audition && bun install)
 npm ci                                                            # test dependencies only (jsdom, axe-core)
 AU=/tmp/audition/au ./build                                       # generate, compile, write docs/
