@@ -1,8 +1,9 @@
-name: Build and deploy Pages
+name: Build, test and deploy Pages
 
 on:
   push:
     branches: ["main"]
+  pull_request:
   workflow_dispatch:
 
 permissions:
@@ -11,8 +12,14 @@ permissions:
   id-token: write
 
 concurrency:
-  group: "pages"
+  group: "pages-${{ github.ref }}"
   cancel-in-progress: false
+
+env:
+  # The multi-target Audition with rule groups, `normalize` and multi-hop post
+  # rules. Pin to a ref; switch to `main` once gavmor/audition#5 is merged.
+  AUDITION_REPO: gavmor/audition
+  AUDITION_REF: feat/sound-change-support
 
 jobs:
   build:
@@ -31,25 +38,33 @@ jobs:
 
       - name: Install Audition
         run: |
-          git clone --depth 1 https://github.com/gavmor/audition.git /tmp/audition
+          git clone --depth 1 --branch "$AUDITION_REF" "https://github.com/$AUDITION_REPO.git" /tmp/audition
           cd /tmp/audition && bun install
+          git -C /tmp/audition log -1 --format='Audition %H'
 
-      - name: Test pronunciation conversion and audio controls
-        run: |
-          AU=/tmp/audition/au python3 -m unittest discover -s tests -v
-          node --test tests/test_tts.mjs
+      - name: Install test dependencies
+        run: npm ci
 
-      - name: Build site with Audition and mdsite
-        run: |
-          (cd src && rm -f *.md && /tmp/audition/au -s --targets transliteration,ipa,dinlih)
-          npx -y @benchristel/mdsite
+      - name: Generated sources are up to date
+        run: python3 tools/build_data.py --check
+
+      - name: Build site
+        run: AU=/tmp/audition/au ./build
+
+      - name: Test (data, sound change, IPA)
+        run: AU=/tmp/audition/au python3 -m unittest discover -s tests -v
+
+      - name: Test (built pages, accessibility, page script)
+        run: node --test tests/ui.test.mjs
 
       - name: Upload Pages artifact
+        if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
         with:
           path: docs
 
   deploy:
+    if: github.event_name != 'pull_request'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

@@ -1,0 +1,67 @@
+# About this workshop
+
+## Status
+
+A working draft. Four gates from the research bundle are open, and the site says so wherever it matters:
+
+1. **Native-speaker review has not happened.** It is required before any public launch. It should cover the respectfulness of
+   *hai ngài*, *hai vị thần* and the divine address *con*, the naturalness of *lời khẩn cầu* and *đưa nhau lên cao*, and
+   whether the story may put invented dialogue in the mouths of venerated spirits. A historical linguist should also
+   check the 1651 forms against the dictionary itself.
+2. **No licence is chosen.** CC BY 4.0 is recommended for the new text; none has been applied, so no licence file
+   is included. The traditional motif and names are public domain; the wording is original to this project.
+3. **No Nôm.** The characters in the research files are Sino-Vietnamese morpheme glosses, not attested Nôm spellings.
+4. **Pronunciation is provisional** and no audio is shipped. See [Pronunciation](pronunciation.html).
+
+## Attribution
+
+- **Template.** This site was generated from the GitHub template
+  [storysatchel/chakobsa](https://github.com/storysatchel/chakobsa), not forked from it, so no commit history comes
+  across. That template is itself a fork of
+  [benchristel/audition-mdsite-template](https://github.com/benchristel/audition-mdsite-template). What remains of
+  it is the project layout, `build`, the page template's header, navigation and footer structure, and the style-sheet
+  skeleton. None of the template repositories carries a licence file, so the terms of reuse for those files are unstated.
+- **Tools.** [Audition](https://github.com/benchristel/audition) and [mdsite](https://github.com/benchristel/mdsite)
+  by Ben Christel (the multi-target `--targets` build is in the
+  [gavmor/audition](https://github.com/gavmor/audition) fork), and the
+  [Blades](https://www.npmjs.com/package/@sveti/blades) CSS framework, loaded from a CDN.
+- **Removed from the template.** All Chakobsa and *Dune* content, the images credited to the Petersons, the Dinlih font
+  reference, and the speech engines (ZONOS 3 and Kokoro) with their code and licence notices. None of that is in this repository.
+- **Text and research.** The twelve sentences, their English working translation, the lexicon and the sources come
+  from the research bundle in `data/` and `research/`; the bundle's own limits are in `research/bundle-README.md`.
+  Every segment's provenance is on the [sources page](sources.html).
+
+## Upstream contributions
+
+Building this site exposed five gaps in the multi-target Audition, fixed in one pull request,
+[gavmor/audition#5](https://github.com/gavmor/audition/pull/5), with tests:
+
+1. a `convertFrom` chain skipped the intermediate target's `post` rules;
+2. no per-target Unicode normalisation (`normalize: NFD`), needed to treat tone marks as characters;
+3. no way to share rules between targets (named `rules:` groups, included with `"@name"`);
+4. curly quotes, guillemets and dashes were glued to words instead of being punctuation;
+5. an inline `__@target ...__` span could only name a target listed in `--targets`.
+
+CI builds against that branch until the pull request is merged.
+
+## Build and test
+
+```
+git clone https://github.com/gavmor/audition && cd audition && git checkout feat/sound-change-support && bun install
+AU=/path/to/audition/au ./build                         # writes docs/
+AU=/path/to/audition/au python3 -m unittest discover -s tests -v
+node --test tests/ui.test.mjs
+python3 tools/build_data.py --check                     # generated sources are up to date
+```
+
+`tools/build_data.py` writes `src/lexicon.csv`, `story.md.au`, `interlinear.md.au`, `lexicon.md.au`,
+`sources.md.au` and `assets/glosses.json` from `data/`. The hand-written pages are the other `src/*.md.au` files.
+Edit the data, not the generated pages.
+
+## Accessibility and layout
+
+- Words on the first line of each story block are keyboard-focusable; Escape closes the gloss. Every gloss is also
+  on the [interlinear page](interlinear.html) as an ordinary table, which is the accessible route through the text.
+- Vietnamese and IPA text carry `lang="vi"` and `lang="vi-fonipa"`.
+- The tables scroll sideways inside their own box on narrow screens, and the page navigation becomes a dropdown.
+- Not yet verified: screen-reader behaviour and a check on real phones. The automated checks are in `tests/`.

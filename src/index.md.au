@@ -1,26 +1,39 @@
-# Neo-Chakobsa corpus & morphology
+# The Boatkeeper's Promise: a Vietnamese alternate-history workshop
 
-A collection of Neo-Chakobsa texts, phrasebooks, and inflectional paradigms rendered with [Audition](https://github.com/benchristel/audition) (`au`) and displayed in both Latin transliteration and the *Dinlih* script (`Chakobsa.ttf`). Hover or tap any rendered Neo-Chakobsa word to inspect its underlying Audition morphological gloss.
+A small teaching workshop that does two things with one short text. It reads twelve original sentences,
+glossed word by word. And it shows what happens to those words when documented sound changes are attached to
+an invented history in which Vietnam stays divided into two states.
 
-## Pronunciation
+<div class="frame-note" role="note">
+<strong>Alternate-history frame (fiction).</strong> The Trịnh–Nguyễn partition never ends, so there are two
+Vietnamese standards, Đàng Ngoài and Đàng Trong. The partition itself and the real sound changes are documented; the
+two standards are invented. Read [the timeline](history.html) for what is which.
+<strong>Draft for native-speaker review:</strong> not yet checked by a Vietnamese speaker.
+</div>
 
-IPA is an automatic, approximate conversion of the romanization using the [Chakobsa pronunciation appendix](https://wiki.languageinvention.com/Appendix:Chakobsa_pronunciation). It does not mark stress or predictable initial glottal stops, and it cannot resolve ambiguities in spelling or morphology. Check the source dictionary and audio for individual pronunciations; generated IPA is not a phonetic transcription of the actors.
+## Start here
 
-## Documents
+- [The story](story.html): twelve sentences, each in the modern standard, in the Đàng Ngoài standard, and in provisional IPA.
+- [Interlinear glosses](interlinear.html): every word with its gloss and part of speech, as tables.
+- [Timeline](history.html): why a 1792 divergence could not change the sounds, the divergences considered, and the one chosen.
+- [Sound change](sound-change.html): the rules, the documented examples, and the check that the rules rebuild the real spelling.
+- [Pronunciation](pronunciation.html): the provisional IPA and its two profiles.
+- [Lexicon](lexicon.html): all words and compounds with their 1651, Đàng Ngoài and Đàng Trong forms.
+- [Sources](sources.html): bibliography, evidence grades, and where each sentence comes from.
+- [About](about.html): attribution, status, limits, and how to build and test.
 
-- [War Chant (Source & interlinear)](source.html): the *Dune: Part Three* chant rendered with Audition glosses, *Dinlih* script, and the Petersons' primary plates.
-- [Dune: Part One dialogue](part-one.html): all 24 documented Neo-Chakobsa dialogue turns from *Dune: Part One*.
-- [Dune: Part Two dialogue](part-two.html): all 155 documented Neo-Chakobsa dialogue turns from *Dune: Part Two*.
-- [Declaration of Independence](declaration.html): opening passages glossed into Neo-Chakobsa VSO syntax via Audition.
-- [Greetings & phrasebook](greetings.html): documented Neo-Chakobsa greetings, expressions of gratitude, and idioms rendered via Audition.
-- [Morphology & paradigms](paradigms.html): exhaustive verb conjugation (*dimala*, *bela*) and noun declension (*rudhi*, *dimib*) tables generated directly from `lexicon.csv` and `morphology.yaml`.
-- [Dinlih script renderer](renderer.html): interactive romanized-to-Chakobsa script renderer.
-- [Lexicon](lexicon.html): documented lemmas and chant forms.
-- [Grammar notes](grammar.html): VSO syntax, case system, aspect/voice/mood, and open hypotheses.
-- [Canon check](canon.html): primary sources and provenance.
-- [Open questions for Gavin](questions.html): unresolved scope and evidence items.
+## Sample
 
-## Quick sample
+> __day_01#CAP yesteryear_01, one_01 person_01 keep_01 boat_01 live_01 beside_01 line_01 river_01.__  
+> "Long ago, a boatkeeper lived beside the river."
 
-> __hello#CAP greeting. thank#IMPF#1SG#CAP to#2PL#OBJ.__  
-> "Hello / greetings. I thank you (all)."
+## How to read the story page
+
+Under each English sentence the Vietnamese appears several times. The first line is the modern standard text
+(*quốc ngữ*) as written for this workshop. The next is the Đàng Ngoài standard; it differs from the first only
+where a sound change shows in spelling. IPA lines follow. Use the **Show** checkboxes to hide any of them. Hover,
+tap, or move keyboard focus to a word on the first line to see its gloss; the [interlinear page](interlinear.html) has
+every gloss as a table.
+
+This is a learning exercise built on a small invented text. It is not a reconstruction of historical speech and
+makes no prediction about what Vietnamese would have become.

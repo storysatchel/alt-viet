@@ -1,0 +1,30 @@
+README.md:80: Cô mây trắng kể chuyện Sơn Tinh, Thủy Tinh
+implementation-dossier.md:39: Quang Trung survives the 1792 illness
+implementation-dossier.md:68: died mid-to-late 1792 after an illness
+implementation-dossier.md:120: as told in a Phú Xuân household, 1805
+implementation-dossier.md:178: ). R09's English was changed from
+implementation-dossier.md:240: , `bẫn` (unpleasant/foolish sense). Identity is by **lexeme ID** (e.g. `and-01` → `bà`), never by derived surface string. Surface `bà` in the derived row is `and-01`, not the noun
+implementation-dossier.md:269: ) rather than the southern `mùa nước nổi` (
+implementation-dossier.md:272: ) and **`hai vị thần`** (respectful classifier +
+implementation-dossier.md:272: ); the spirits call the mortal **`con`** (
+implementation-dossier.md:287: is acceptable as a loose category label, but do not write
+implementation-dossier.md:355: ; the free translation uses the Vietnamese names (`Sơn Tinh`, `Thủy Tinh`) rather than
+implementation-dossier.md:447: 'Gốc tích' của Tản Viên Sơn Thánh vẫn là ẩn số?
+implementation-dossier.md:448: Mẫu gốc Sơn Tinh Thuỷ Tinh và sáng tạo của Hoà Vang…
+implementation-dossier.md:449: Từ truyền thuyết đi vào chính sử: Cuộc chiến Sơn Tinh, Thủy Tinh
+implementation-dossier.md:450: The Daoist-Muong view of the spirit of Mount Tản Viên
+implementation-dossier.md:451: Nhóm truyện Sơn Tinh và kiểu truyện Sơn Tinh ở một số địa phương
+implementation-dossier.md:452: Book Three: Suppressing Monsters and Spirits
+implementation-dossier.md:463: Reassessing Confucianism in the Tây Sơn Regime (1788–1802).
+implementation-dossier.md:470: The state and law under the Tay Son dynasty (1776–1802).
+implementation-dossier.md:471: Nguyên nhân cái chết của vua Quang Trung.
+implementation-dossier.md:472: Quang Trung qua đời vì chứng tai biến?
+implementation-dossier.md:476: Tonogenesis and the Evolution of Tone Systems.
+implementation-dossier.md:478: An Updated Overview of the Austroasiatic Components of Vietnamese.
+implementation-dossier.md:479: Scripts and Medical Scripture in Vietnam…
+implementation-dossier.md:496: no historical claim about 1427 or any other century
+implementation-dossier.md:497: can stand as traditional mythic layer regardless of chosen POD… frame compatibility… reconcile in t_375276a5
+implementation-dossier.md:499: , historical-sounding framing. Memo §4.2: do not present invented sound changes as historically motivated; if kept label artificial. Corpus glossary still lists `ven→ben` etc. as
+implementation-dossier.md:499: . | Rule retained **only** as a mechanical workshop device for existing rule tests; anchors verified (§3.4). Status: fictional, not AU history, not Tây Sơn. **
+implementation-dossier.md:504: loosely. Retelling §7.2 distinguishes *truyền thuyết* (legend) from *thần thoại* (myth) and recommends keeping the distinction. | Standard label: **
+implementation-dossier.md:507: called Mountain Spirit and Water Spirit

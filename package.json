@@ -1,0 +1,13 @@
+{
+  "name": "alt-viet-workshop",
+  "private": true,
+  "type": "module",
+  "description": "Test-only dependencies for the alt-viet workshop. The site itself ships no JavaScript dependencies.",
+  "scripts": {
+    "test": "node --test tests/ui.test.mjs"
+  },
+  "devDependencies": {
+    "axe-core": "^4.10.0",
+    "jsdom": "^26.0.0"
+  }
+}

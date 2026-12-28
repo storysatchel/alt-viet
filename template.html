@@ -3,19 +3,21 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>{{title}}</title>
+    <title>{{title}} · Vietnamese alternate-history workshop</title>
+    <meta name="description" content="A teaching workshop on a short Vietnamese text and an invented history in which Vietnam stays divided, with documented sound changes and provisional IPA. Draft for native-speaker review.">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@sveti/blades@3/css/blades.min.css">
     <link rel="stylesheet" href="/assets/style.css">
-    <script type="module" src="/assets/tts.mjs"></script>
-    <script type="module" src="/assets/kokoro-ui.mjs"></script>
+    <script>document.documentElement.classList.add("js");</script>
+    <script type="module" src="/assets/workshop.mjs"></script>
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="container site-header">
-      <nav>
+      <nav aria-label="Site">
         <ul>
           <li>
             <a class="site-title contrast" href="index.html">
-              <strong>Fremen language workshop</strong>
+              <strong>Vietnamese alternate-history workshop</strong>
             </a>
           </li>
         </ul>
@@ -35,7 +37,7 @@
           {{toc}}
         </nav>
       </aside>
-      <article>
+      <article id="content" tabindex="-1">
         <header class="article-header">
           <div class="prev-and-next-links">
             <div class="left">{{prev}}</div>
@@ -53,7 +55,8 @@
       </article>
     </main>
     <footer class="container site-footer">
-      <small>Fan workshop, not canon. Rendered with Audition, mdsite, Blades CSS, and chakobsa-tools.</small>
+      <small>Draft, for native-speaker review. Alternate history is fiction. Built with Audition, mdsite and Blades CSS from a template derived from <a href="https://github.com/benchristel/audition-mdsite-template">benchristel/audition-mdsite-template</a>; see <a href="about.html">About</a>.</small>
     </footer>
+    <div id="gloss-tip" class="gloss-tip" role="status" aria-live="polite" hidden></div>
   </body>
 </html>

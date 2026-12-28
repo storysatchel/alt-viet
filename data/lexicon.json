@@ -1,0 +1,1053 @@
+{
+  "lexemes": [
+    {
+      "id": "day-01",
+      "lemma": "ngày",
+      "gloss": "day",
+      "pos": "n",
+      "sv": false,
+      "han": "",
+      "note": "In the formula ngày xưa (R01)."
+    },
+    {
+      "id": "yesteryear-01",
+      "lemma": "xưa",
+      "gloss": "long ago, former times",
+      "pos": "adj",
+      "sv": false,
+      "han": "",
+      "note": "Bound in the formula ngày xưa (R01)."
+    },
+    {
+      "id": "one-01",
+      "lemma": "một",
+      "gloss": "one, a (indefinite)",
+      "pos": "num",
+      "sv": false,
+      "han": "",
+      "note": "Also in compound một mình 'alone'."
+    },
+    {
+      "id": "person-01",
+      "lemma": "người",
+      "gloss": "person; classifier for people",
+      "pos": "n/CLF",
+      "sv": false,
+      "han": "",
+      "note": "In compound người giữ thuyền 'boatkeeper'."
+    },
+    {
+      "id": "keep-01",
+      "lemma": "giữ",
+      "gloss": "keep, hold",
+      "pos": "v",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "boat-01",
+      "lemma": "thuyền",
+      "gloss": "boat, watercraft",
+      "pos": "n",
+      "sv": true,
+      "han": "船",
+      "note": "Sino-Vietnamese (船); verified against en.wiktionary.org/wiki/thuyền."
+    },
+    {
+      "id": "live-01",
+      "lemma": "sống",
+      "gloss": "live",
+      "pos": "v",
+      "sv": false,
+      "han": "",
+      "note": "Tone: sắc."
+    },
+    {
+      "id": "beside-01",
+      "lemma": "bên",
+      "gloss": "beside",
+      "pos": "prep",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "line-01",
+      "lemma": "dòng",
+      "gloss": "line, stream, flow; classifier for rivers/currents",
+      "pos": "n/CLF",
+      "sv": false,
+      "han": "",
+      "note": "In compounds c-river-01 (dòng sông) and c-stream-01 (dòng nước)."
+    },
+    {
+      "id": "river-01",
+      "lemma": "sông",
+      "gloss": "river",
+      "pos": "n",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "each-01",
+      "lemma": "mỗi",
+      "gloss": "each, every",
+      "pos": "det",
+      "sv": true,
+      "han": "每",
+      "note": "Sino-Vietnamese (每); doublet of mọi."
+    },
+    {
+      "id": "season-01",
+      "lemma": "mùa",
+      "gloss": "season",
+      "pos": "n",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "rain-01",
+      "lemma": "mưa",
+      "gloss": "rain",
+      "pos": "n",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "water-01",
+      "lemma": "nước",
+      "gloss": "water",
+      "pos": "n",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "rise-01",
+      "lemma": "dâng",
+      "gloss": "rise, swell",
+      "pos": "v",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "high-01",
+      "lemma": "cao",
+      "gloss": "high",
+      "pos": "adj",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "and-01",
+      "lemma": "và",
+      "gloss": "and",
+      "pos": "conj",
+      "sv": false,
+      "han": "",
+      "note": "Workshop anchor: derived demo bà."
+    },
+    {
+      "id": "field-01",
+      "lemma": "đồng",
+      "gloss": "field (wet-rice field)",
+      "pos": "n",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "rice-01",
+      "lemma": "lúa",
+      "gloss": "rice (paddy)",
+      "pos": "n",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "sink-01",
+      "lemma": "chìm",
+      "gloss": "sink, be submerged",
+      "pos": "v",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "under-01",
+      "lemma": "dưới",
+      "gloss": "under, below",
+      "pos": "prep",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "carry-01",
+      "lemma": "mang",
+      "gloss": "carry, bring",
+      "pos": "v",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "clf-boat-01",
+      "lemma": "chiếc",
+      "gloss": "classifier for boats, vehicles and similar objects",
+      "pos": "CLF",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "small-01",
+      "lemma": "nhỏ",
+      "gloss": "small",
+      "pos": "adj",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "arrive-01",
+      "lemma": "đến",
+      "gloss": "arrive, come to; to (purpose)",
+      "pos": "v/prep",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "foot-01",
+      "lemma": "chân",
+      "gloss": "foot, base",
+      "pos": "n",
+      "sv": false,
+      "han": "",
+      "note": "In compound c-mountain-foot-01 'foot of the mountain'."
+    },
+    {
+      "id": "mountain-01",
+      "lemma": "núi",
+      "gloss": "mountain",
+      "pos": "n",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "call-01",
+      "lemma": "gọi",
+      "gloss": "call, summon",
+      "pos": "v",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "son-01",
+      "lemma": "Sơn",
+      "gloss": "mountain [SV, bound]",
+      "pos": "bound",
+      "sv": true,
+      "han": "山",
+      "note": "Only in the proper name Sơn Tinh."
+    },
+    {
+      "id": "tinh-01",
+      "lemma": "Tinh",
+      "gloss": "spirit [SV, bound]",
+      "pos": "bound",
+      "sv": true,
+      "han": "精",
+      "note": "Only in the proper names Sơn Tinh and Thủy Tinh."
+    },
+    {
+      "id": "thuy-01",
+      "lemma": "Thủy",
+      "gloss": "water [SV, bound]",
+      "pos": "bound",
+      "sv": true,
+      "han": "水",
+      "note": "Only in the proper name Thủy Tinh. Variant spelling Thuỷ Tinh."
+    },
+    {
+      "id": "hear-01",
+      "lemma": "nghe",
+      "gloss": "hear, listen to",
+      "pos": "v",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "word-01",
+      "lemma": "lời",
+      "gloss": "word(s), speech",
+      "pos": "n",
+      "sv": false,
+      "han": "",
+      "note": "In compound c-plea-01 'earnest plea'."
+    },
+    {
+      "id": "entreat-01",
+      "lemma": "khẩn",
+      "gloss": "entreat [SV, bound]",
+      "pos": "bound",
+      "sv": true,
+      "han": "懇",
+      "note": "With cầu in khẩn cầu 'entreat, plead'."
+    },
+    {
+      "id": "request-01",
+      "lemma": "cầu",
+      "gloss": "request, pray [SV, bound]",
+      "pos": "bound",
+      "sv": true,
+      "han": "求",
+      "note": "With khẩn in khẩn cầu 'entreat, plead'."
+    },
+    {
+      "id": "say-01",
+      "lemma": "nói",
+      "gloss": "say, speak",
+      "pos": "v",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "please-01",
+      "lemma": "xin",
+      "gloss": "please; beg, ask for",
+      "pos": "v/part",
+      "sv": false,
+      "han": "",
+      "note": "Polite request/entreaty marker."
+    },
+    {
+      "id": "two-01",
+      "lemma": "hai",
+      "gloss": "two",
+      "pos": "num",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "hon-you-01",
+      "lemma": "ngài",
+      "gloss": "you (respectful) [HON]",
+      "pos": "pron",
+      "sv": false,
+      "han": "",
+      "note": "Respectful pronoun used of deities/superiors; native Vietnamese (Proto-Vietic)."
+    },
+    {
+      "id": "hort-01",
+      "lemma": "hãy",
+      "gloss": "HORT (hortative/imperative particle)",
+      "pos": "part",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "look-01",
+      "lemma": "nhìn",
+      "gloss": "look at, see",
+      "pos": "v",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "pl-01",
+      "lemma": "những",
+      "gloss": "PL (plural marker)",
+      "pos": "det",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "roof-01",
+      "lemma": "mái",
+      "gloss": "roof",
+      "pos": "n",
+      "sv": false,
+      "han": "",
+      "note": "In compound c-home-01 (mái nhà) 'home, house'."
+    },
+    {
+      "id": "house-01",
+      "lemma": "nhà",
+      "gloss": "house, home",
+      "pos": "n",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "along-01",
+      "lemma": "ven",
+      "gloss": "edge, alongside; riverside",
+      "pos": "n/prep",
+      "sv": false,
+      "han": "",
+      "note": "Workshop anchor: derived demo ben."
+    },
+    {
+      "id": "place-01",
+      "lemma": "đặt",
+      "gloss": "place, put, set",
+      "pos": "v",
+      "sv": false,
+      "han": "",
+      "note": "Native (Proto-Vietic); not Sino-Vietnamese."
+    },
+    {
+      "id": "clf-round-01",
+      "lemma": "hòn",
+      "gloss": "classifier for round, lump-like objects",
+      "pos": "CLF",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "stone-01",
+      "lemma": "đá",
+      "gloss": "stone, rock",
+      "pos": "n",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "on-01",
+      "lemma": "trên",
+      "gloss": "on, above",
+      "pos": "prep",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "bank-01",
+      "lemma": "bờ",
+      "gloss": "bank (of a river)",
+      "pos": "n",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "around-01",
+      "lemma": "quanh",
+      "gloss": "around",
+      "pos": "prep",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "classifier-deity-01",
+      "lemma": "vị",
+      "gloss": "CLF.RESPECT (respectful classifier for persons/deities)",
+      "pos": "CLF",
+      "sv": true,
+      "han": "位",
+      "note": "Workshop anchor: derived demo bị."
+    },
+    {
+      "id": "spirit-01",
+      "lemma": "thần",
+      "gloss": "spirit, deity",
+      "pos": "n",
+      "sv": true,
+      "han": "神",
+      "note": ""
+    },
+    {
+      "id": "ask-01",
+      "lemma": "hỏi",
+      "gloss": "ask",
+      "pos": "v",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "child-01",
+      "lemma": "con",
+      "gloss": "'child' — elder-to-younger address",
+      "pos": "n/pron",
+      "sv": false,
+      "han": "",
+      "note": "Here the spirits' address to the mortal: 'you (child)', not 'I'."
+    },
+    {
+      "id": "want-01",
+      "lemma": "muốn",
+      "gloss": "want",
+      "pos": "v",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "plur-01",
+      "lemma": "chúng",
+      "gloss": "PL (plural marker, personal)",
+      "pos": "pron",
+      "sv": false,
+      "han": "",
+      "note": "In compound c-we-01 (chúng ta) 'we'."
+    },
+    {
+      "id": "we-01",
+      "lemma": "ta",
+      "gloss": "we, us (speaker-group)",
+      "pos": "pron",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "do-01",
+      "lemma": "làm",
+      "gloss": "do, make",
+      "pos": "v",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "what-01",
+      "lemma": "gì",
+      "gloss": "what, anything",
+      "pos": "pron",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "reply-01",
+      "lemma": "đáp",
+      "gloss": "reply, answer",
+      "pos": "v",
+      "sv": true,
+      "han": "答",
+      "note": "Sino-Vietnamese (答)."
+    },
+    {
+      "id": "give-01",
+      "lemma": "cho",
+      "gloss": "give; for, to",
+      "pos": "v/prep",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "people-01",
+      "lemma": "dân",
+      "gloss": "people, population",
+      "pos": "n",
+      "sv": true,
+      "han": "民",
+      "note": "In compound dân làng 'the villagers'."
+    },
+    {
+      "id": "village-01",
+      "lemma": "làng",
+      "gloss": "village",
+      "pos": "n",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "time-01",
+      "lemma": "thời",
+      "gloss": "time [SV, bound]",
+      "pos": "bound",
+      "sv": true,
+      "han": "時",
+      "note": "With gian in thời gian 'time'."
+    },
+    {
+      "id": "span-01",
+      "lemma": "gian",
+      "gloss": "interval, span [SV, bound]",
+      "pos": "bound",
+      "sv": true,
+      "han": "間",
+      "note": "With thời in thời gian 'time'."
+    },
+    {
+      "id": "bring-01",
+      "lemma": "đưa",
+      "gloss": "bring, lead, escort",
+      "pos": "v",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "each-other-01",
+      "lemma": "nhau",
+      "gloss": "each other, one another [RECP]",
+      "pos": "RECP",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "up-01",
+      "lemma": "lên",
+      "gloss": "go up, rise; up",
+      "pos": "v/prep",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "from-01",
+      "lemma": "từ",
+      "gloss": "from, since",
+      "pos": "prep",
+      "sv": true,
+      "han": "自",
+      "note": "Sino-Vietnamese (自), doublet of tự."
+    },
+    {
+      "id": "that-01",
+      "lemma": "đó",
+      "gloss": "that, there; then",
+      "pos": "det",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "when-01",
+      "lemma": "khi",
+      "gloss": "when; time",
+      "pos": "conj/n",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "cloud-01",
+      "lemma": "mây",
+      "gloss": "cloud",
+      "pos": "n",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "dark-01",
+      "lemma": "đen",
+      "gloss": "dark, black",
+      "pos": "adj",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "drag-01",
+      "lemma": "kéo",
+      "gloss": "drag, draw; roll (of clouds)",
+      "pos": "v",
+      "sv": false,
+      "han": "",
+      "note": "In compound c-roll-in-01 (kéo về) 'roll in'."
+    },
+    {
+      "id": "return-01",
+      "lemma": "về",
+      "gloss": "return, come back; towards",
+      "pos": "v/prep",
+      "sv": false,
+      "han": "",
+      "note": "Workshop anchor: derived demo bề. In R10 it occurs punctuation-adjacent as về,"
+    },
+    {
+      "id": "together-01",
+      "lemma": "cùng",
+      "gloss": "together, with each other",
+      "pos": "adv",
+      "sv": false,
+      "han": "",
+      "note": "Not tagged SV: the 'together' lexeme is not the SV 窮 'end' homograph."
+    },
+    {
+      "id": "they-01",
+      "lemma": "họ",
+      "gloss": "they, them (3PL)",
+      "pos": "pron",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "young-01",
+      "lemma": "trẻ",
+      "gloss": "young; child",
+      "pos": "adj/n",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "old-01",
+      "lemma": "già",
+      "gloss": "old",
+      "pos": "adj",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "grain-01",
+      "lemma": "hạt",
+      "gloss": "grain, seed",
+      "pos": "n",
+      "sv": false,
+      "han": "",
+      "note": "In compound c-seed-01 (hạt giống) 'seed'."
+    },
+    {
+      "id": "seed-02",
+      "lemma": "giống",
+      "gloss": "seed, breed; similar",
+      "pos": "n/adj",
+      "sv": false,
+      "han": "",
+      "note": "Homograph with giống 'similar'; here 'seed'."
+    },
+    {
+      "id": "place-02",
+      "lemma": "nơi",
+      "gloss": "place",
+      "pos": "n",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "still-01",
+      "lemma": "vẫn",
+      "gloss": "still, nevertheless",
+      "pos": "adv",
+      "sv": false,
+      "han": "",
+      "note": "Workshop anchor: derived demo bẫn."
+    },
+    {
+      "id": "but-01",
+      "lemma": "nhưng",
+      "gloss": "but",
+      "pos": "conj",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "not-01",
+      "lemma": "không",
+      "gloss": "not, no; empty",
+      "pos": "adv/adj",
+      "sv": true,
+      "han": "空",
+      "note": "Sino-Vietnamese (空), fully nativized as the main negator."
+    },
+    {
+      "id": "who-01",
+      "lemma": "ai",
+      "gloss": "who; anyone",
+      "pos": "pron",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "must-01",
+      "lemma": "phải",
+      "gloss": "must, have to; right",
+      "pos": "v/adj",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "wait-01",
+      "lemma": "chờ",
+      "gloss": "wait, wait for",
+      "pos": "v",
+      "sv": false,
+      "han": "",
+      "note": ""
+    },
+    {
+      "id": "self-01",
+      "lemma": "mình",
+      "gloss": "self, oneself",
+      "pos": "n/pron",
+      "sv": false,
+      "han": "",
+      "note": "In compound c-alone-01 (một mình) 'alone'."
+    }
+  ],
+  "compounds": [
+    {
+      "id": "c-boatkeeper-01",
+      "parts": [
+        "người",
+        "giữ",
+        "thuyền"
+      ],
+      "gloss": "boatkeeper [invented role title]",
+      "note": "Not an attested folk title; do not replace with người đưa đò 'ferryman'."
+    },
+    {
+      "id": "c-river-01",
+      "parts": [
+        "dòng",
+        "sông"
+      ],
+      "gloss": "river",
+      "note": ""
+    },
+    {
+      "id": "c-rainy-season-01",
+      "parts": [
+        "mùa",
+        "mưa"
+      ],
+      "gloss": "rainy season",
+      "note": ""
+    },
+    {
+      "id": "c-rice-field-01",
+      "parts": [
+        "đồng",
+        "lúa"
+      ],
+      "gloss": "rice field(s)",
+      "note": ""
+    },
+    {
+      "id": "c-mountain-foot-01",
+      "parts": [
+        "chân",
+        "núi"
+      ],
+      "gloss": "foot of the mountain",
+      "note": ""
+    },
+    {
+      "id": "c-son-tinh-01",
+      "parts": [
+        "Sơn",
+        "Tinh"
+      ],
+      "gloss": "Mountain Spirit (proper name)",
+      "note": "Hán 山精; identified with Tản Viên Sơn Thánh."
+    },
+    {
+      "id": "c-thuy-tinh-01",
+      "parts": [
+        "Thủy",
+        "Tinh"
+      ],
+      "gloss": "Water Spirit (proper name)",
+      "note": "Hán 水精; variant spelling Thuỷ Tinh."
+    },
+    {
+      "id": "c-plea-01",
+      "parts": [
+        "lời",
+        "khẩn",
+        "cầu"
+      ],
+      "gloss": "earnest plea",
+      "note": "Respectful/religious register."
+    },
+    {
+      "id": "c-two-hon-01",
+      "parts": [
+        "hai",
+        "ngài"
+      ],
+      "gloss": "you two (honorific)",
+      "note": ""
+    },
+    {
+      "id": "c-home-01",
+      "parts": [
+        "mái",
+        "nhà"
+      ],
+      "gloss": "homes, houses (lit. roof-house)",
+      "note": ""
+    },
+    {
+      "id": "c-alongside-river-01",
+      "parts": [
+        "ven",
+        "sông"
+      ],
+      "gloss": "along the river, riverside",
+      "note": ""
+    },
+    {
+      "id": "c-stone-01",
+      "parts": [
+        "hòn",
+        "đá"
+      ],
+      "gloss": "stone",
+      "note": ""
+    },
+    {
+      "id": "c-stream-01",
+      "parts": [
+        "dòng",
+        "nước"
+      ],
+      "gloss": "stream, current",
+      "note": ""
+    },
+    {
+      "id": "c-deity-01",
+      "parts": [
+        "vị",
+        "thần"
+      ],
+      "gloss": "deity, spirit",
+      "note": ""
+    },
+    {
+      "id": "c-we-01",
+      "parts": [
+        "chúng",
+        "ta"
+      ],
+      "gloss": "we (speaker group)",
+      "note": ""
+    },
+    {
+      "id": "c-children-01",
+      "parts": [
+        "trẻ",
+        "nhỏ"
+      ],
+      "gloss": "children",
+      "note": ""
+    },
+    {
+      "id": "c-elders-01",
+      "parts": [
+        "người",
+        "già"
+      ],
+      "gloss": "elders",
+      "note": ""
+    },
+    {
+      "id": "c-seed-01",
+      "parts": [
+        "hạt",
+        "giống"
+      ],
+      "gloss": "seed(s)",
+      "note": "Culturally: seed kept for the next season."
+    },
+    {
+      "id": "c-from-then-01",
+      "parts": [
+        "từ",
+        "đó"
+      ],
+      "gloss": "from then on",
+      "note": ""
+    },
+    {
+      "id": "c-dark-cloud-01",
+      "parts": [
+        "mây",
+        "đen"
+      ],
+      "gloss": "dark clouds",
+      "note": ""
+    },
+    {
+      "id": "c-roll-in-01",
+      "parts": [
+        "kéo",
+        "về"
+      ],
+      "gloss": "roll in (of clouds), gather back",
+      "note": ""
+    },
+    {
+      "id": "c-alone-01",
+      "parts": [
+        "một",
+        "mình"
+      ],
+      "gloss": "alone",
+      "note": ""
+    },
+    {
+      "id": "c-up-high-01",
+      "parts": [
+        "lên",
+        "cao"
+      ],
+      "gloss": "up high, to higher ground",
+      "note": ""
+    },
+    {
+      "id": "c-high-place-01",
+      "parts": [
+        "nơi",
+        "cao"
+      ],
+      "gloss": "high place, higher ground",
+      "note": ""
+    },
+    {
+      "id": "c-bring-each-other-01",
+      "parts": [
+        "đưa",
+        "nhau"
+      ],
+      "gloss": "help/bring one another along",
+      "note": ""
+    },
+    {
+      "id": "c-call-each-other-01",
+      "parts": [
+        "cùng",
+        "gọi",
+        "nhau"
+      ],
+      "gloss": "call out to one another together",
+      "note": ""
+    }
+  ]
+}

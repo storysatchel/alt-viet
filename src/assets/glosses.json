@@ -1,0 +1,722 @@
+{
+ "along_01": {
+  "gloss": "edge, alongside; riverside",
+  "lemma": "ven",
+  "pos": "n/prep",
+  "sv": false
+ },
+ "and_01": {
+  "gloss": "and",
+  "lemma": "và",
+  "pos": "conj",
+  "sv": false
+ },
+ "around_01": {
+  "gloss": "around",
+  "lemma": "quanh",
+  "pos": "prep",
+  "sv": false
+ },
+ "arrive_01": {
+  "gloss": "arrive, come to; to (purpose)",
+  "lemma": "đến",
+  "pos": "v/prep",
+  "sv": false
+ },
+ "ask_01": {
+  "gloss": "ask",
+  "lemma": "hỏi",
+  "pos": "v",
+  "sv": false
+ },
+ "bank_01": {
+  "gloss": "bank (of a river)",
+  "lemma": "bờ",
+  "pos": "n",
+  "sv": false
+ },
+ "beside_01": {
+  "gloss": "beside",
+  "lemma": "bên",
+  "pos": "prep",
+  "sv": false
+ },
+ "boat_01": {
+  "gloss": "boat, watercraft",
+  "lemma": "thuyền",
+  "pos": "n",
+  "sv": true
+ },
+ "bring_01": {
+  "gloss": "bring, lead, escort",
+  "lemma": "đưa",
+  "pos": "v",
+  "sv": false
+ },
+ "but_01": {
+  "gloss": "but",
+  "lemma": "nhưng",
+  "pos": "conj",
+  "sv": false
+ },
+ "c_alone_01": {
+  "gloss": "alone",
+  "lemma": "",
+  "pos": "compound",
+  "sv": false
+ },
+ "c_alongside_river_01": {
+  "gloss": "along the river, riverside",
+  "lemma": "",
+  "pos": "compound",
+  "sv": false
+ },
+ "c_boatkeeper_01": {
+  "gloss": "boatkeeper [invented role title]",
+  "lemma": "",
+  "pos": "compound",
+  "sv": false
+ },
+ "c_bring_each_other_01": {
+  "gloss": "help/bring one another along",
+  "lemma": "",
+  "pos": "compound",
+  "sv": false
+ },
+ "c_call_each_other_01": {
+  "gloss": "call out to one another together",
+  "lemma": "",
+  "pos": "compound",
+  "sv": false
+ },
+ "c_children_01": {
+  "gloss": "children",
+  "lemma": "",
+  "pos": "compound",
+  "sv": false
+ },
+ "c_dark_cloud_01": {
+  "gloss": "dark clouds",
+  "lemma": "",
+  "pos": "compound",
+  "sv": false
+ },
+ "c_deity_01": {
+  "gloss": "deity, spirit",
+  "lemma": "",
+  "pos": "compound",
+  "sv": false
+ },
+ "c_elders_01": {
+  "gloss": "elders",
+  "lemma": "",
+  "pos": "compound",
+  "sv": false
+ },
+ "c_from_then_01": {
+  "gloss": "from then on",
+  "lemma": "",
+  "pos": "compound",
+  "sv": false
+ },
+ "c_high_place_01": {
+  "gloss": "high place, higher ground",
+  "lemma": "",
+  "pos": "compound",
+  "sv": false
+ },
+ "c_home_01": {
+  "gloss": "homes, houses (lit. roof-house)",
+  "lemma": "",
+  "pos": "compound",
+  "sv": false
+ },
+ "c_mountain_foot_01": {
+  "gloss": "foot of the mountain",
+  "lemma": "",
+  "pos": "compound",
+  "sv": false
+ },
+ "c_plea_01": {
+  "gloss": "earnest plea",
+  "lemma": "",
+  "pos": "compound",
+  "sv": false
+ },
+ "c_rainy_season_01": {
+  "gloss": "rainy season",
+  "lemma": "",
+  "pos": "compound",
+  "sv": false
+ },
+ "c_rice_field_01": {
+  "gloss": "rice field(s)",
+  "lemma": "",
+  "pos": "compound",
+  "sv": false
+ },
+ "c_river_01": {
+  "gloss": "river",
+  "lemma": "",
+  "pos": "compound",
+  "sv": false
+ },
+ "c_roll_in_01": {
+  "gloss": "roll in (of clouds), gather back",
+  "lemma": "",
+  "pos": "compound",
+  "sv": false
+ },
+ "c_seed_01": {
+  "gloss": "seed(s)",
+  "lemma": "",
+  "pos": "compound",
+  "sv": false
+ },
+ "c_son_tinh_01": {
+  "gloss": "Mountain Spirit (proper name)",
+  "lemma": "",
+  "pos": "compound",
+  "sv": false
+ },
+ "c_stone_01": {
+  "gloss": "stone",
+  "lemma": "",
+  "pos": "compound",
+  "sv": false
+ },
+ "c_stream_01": {
+  "gloss": "stream, current",
+  "lemma": "",
+  "pos": "compound",
+  "sv": false
+ },
+ "c_thuy_tinh_01": {
+  "gloss": "Water Spirit (proper name)",
+  "lemma": "",
+  "pos": "compound",
+  "sv": false
+ },
+ "c_two_hon_01": {
+  "gloss": "you two (honorific)",
+  "lemma": "",
+  "pos": "compound",
+  "sv": false
+ },
+ "c_up_high_01": {
+  "gloss": "up high, to higher ground",
+  "lemma": "",
+  "pos": "compound",
+  "sv": false
+ },
+ "c_we_01": {
+  "gloss": "we (speaker group)",
+  "lemma": "",
+  "pos": "compound",
+  "sv": false
+ },
+ "call_01": {
+  "gloss": "call, summon",
+  "lemma": "gọi",
+  "pos": "v",
+  "sv": false
+ },
+ "carry_01": {
+  "gloss": "carry, bring",
+  "lemma": "mang",
+  "pos": "v",
+  "sv": false
+ },
+ "child_01": {
+  "gloss": "'child' — elder-to-younger address",
+  "lemma": "con",
+  "pos": "n/pron",
+  "sv": false
+ },
+ "classifier_deity_01": {
+  "gloss": "CLF.RESPECT (respectful classifier for persons/deities)",
+  "lemma": "vị",
+  "pos": "CLF",
+  "sv": true
+ },
+ "clf_boat_01": {
+  "gloss": "classifier for boats, vehicles and similar objects",
+  "lemma": "chiếc",
+  "pos": "CLF",
+  "sv": false
+ },
+ "clf_round_01": {
+  "gloss": "classifier for round, lump-like objects",
+  "lemma": "hòn",
+  "pos": "CLF",
+  "sv": false
+ },
+ "cloud_01": {
+  "gloss": "cloud",
+  "lemma": "mây",
+  "pos": "n",
+  "sv": false
+ },
+ "dark_01": {
+  "gloss": "dark, black",
+  "lemma": "đen",
+  "pos": "adj",
+  "sv": false
+ },
+ "day_01": {
+  "gloss": "day",
+  "lemma": "ngày",
+  "pos": "n",
+  "sv": false
+ },
+ "do_01": {
+  "gloss": "do, make",
+  "lemma": "làm",
+  "pos": "v",
+  "sv": false
+ },
+ "drag_01": {
+  "gloss": "drag, draw; roll (of clouds)",
+  "lemma": "kéo",
+  "pos": "v",
+  "sv": false
+ },
+ "each_01": {
+  "gloss": "each, every",
+  "lemma": "mỗi",
+  "pos": "det",
+  "sv": true
+ },
+ "each_other_01": {
+  "gloss": "each other, one another [RECP]",
+  "lemma": "nhau",
+  "pos": "RECP",
+  "sv": false
+ },
+ "entreat_01": {
+  "gloss": "entreat [SV, bound]",
+  "lemma": "khẩn",
+  "pos": "bound",
+  "sv": true
+ },
+ "ex_before": {
+  "gloss": "before, in front of",
+  "lemma": "trước",
+  "pos": "",
+  "sv": false
+ },
+ "ex_heaven": {
+  "gloss": "sky, heaven",
+  "lemma": "trời",
+  "pos": "",
+  "sv": false
+ },
+ "ex_moon": {
+  "gloss": "moon",
+  "lemma": "trăng",
+  "pos": "",
+  "sv": false
+ },
+ "ex_reason": {
+  "gloss": "reason",
+  "lemma": "lẽ",
+  "pos": "",
+  "sv": false
+ },
+ "field_01": {
+  "gloss": "field (wet-rice field)",
+  "lemma": "đồng",
+  "pos": "n",
+  "sv": false
+ },
+ "foot_01": {
+  "gloss": "foot, base",
+  "lemma": "chân",
+  "pos": "n",
+  "sv": false
+ },
+ "from_01": {
+  "gloss": "from, since",
+  "lemma": "từ",
+  "pos": "prep",
+  "sv": true
+ },
+ "give_01": {
+  "gloss": "give; for, to",
+  "lemma": "cho",
+  "pos": "v/prep",
+  "sv": false
+ },
+ "grain_01": {
+  "gloss": "grain, seed",
+  "lemma": "hạt",
+  "pos": "n",
+  "sv": false
+ },
+ "hear_01": {
+  "gloss": "hear, listen to",
+  "lemma": "nghe",
+  "pos": "v",
+  "sv": false
+ },
+ "high_01": {
+  "gloss": "high",
+  "lemma": "cao",
+  "pos": "adj",
+  "sv": false
+ },
+ "hon_you_01": {
+  "gloss": "you (respectful) [HON]",
+  "lemma": "ngài",
+  "pos": "pron",
+  "sv": false
+ },
+ "hort_01": {
+  "gloss": "HORT (hortative/imperative particle)",
+  "lemma": "hãy",
+  "pos": "part",
+  "sv": false
+ },
+ "house_01": {
+  "gloss": "house, home",
+  "lemma": "nhà",
+  "pos": "n",
+  "sv": false
+ },
+ "keep_01": {
+  "gloss": "keep, hold",
+  "lemma": "giữ",
+  "pos": "v",
+  "sv": false
+ },
+ "line_01": {
+  "gloss": "line, stream, flow; classifier for rivers/currents",
+  "lemma": "dòng",
+  "pos": "n/CLF",
+  "sv": false
+ },
+ "live_01": {
+  "gloss": "live",
+  "lemma": "sống",
+  "pos": "v",
+  "sv": false
+ },
+ "look_01": {
+  "gloss": "look at, see",
+  "lemma": "nhìn",
+  "pos": "v",
+  "sv": false
+ },
+ "mountain_01": {
+  "gloss": "mountain",
+  "lemma": "núi",
+  "pos": "n",
+  "sv": false
+ },
+ "must_01": {
+  "gloss": "must, have to; right",
+  "lemma": "phải",
+  "pos": "v/adj",
+  "sv": false
+ },
+ "not_01": {
+  "gloss": "not, no; empty",
+  "lemma": "không",
+  "pos": "adv/adj",
+  "sv": true
+ },
+ "old_01": {
+  "gloss": "old",
+  "lemma": "già",
+  "pos": "adj",
+  "sv": false
+ },
+ "on_01": {
+  "gloss": "on, above",
+  "lemma": "trên",
+  "pos": "prep",
+  "sv": false
+ },
+ "one_01": {
+  "gloss": "one, a (indefinite)",
+  "lemma": "một",
+  "pos": "num",
+  "sv": false
+ },
+ "people_01": {
+  "gloss": "people, population",
+  "lemma": "dân",
+  "pos": "n",
+  "sv": true
+ },
+ "person_01": {
+  "gloss": "person; classifier for people",
+  "lemma": "người",
+  "pos": "n/CLF",
+  "sv": false
+ },
+ "pl_01": {
+  "gloss": "PL (plural marker)",
+  "lemma": "những",
+  "pos": "det",
+  "sv": false
+ },
+ "place_01": {
+  "gloss": "place, put, set",
+  "lemma": "đặt",
+  "pos": "v",
+  "sv": false
+ },
+ "place_02": {
+  "gloss": "place",
+  "lemma": "nơi",
+  "pos": "n",
+  "sv": false
+ },
+ "please_01": {
+  "gloss": "please; beg, ask for",
+  "lemma": "xin",
+  "pos": "v/part",
+  "sv": false
+ },
+ "plur_01": {
+  "gloss": "PL (plural marker, personal)",
+  "lemma": "chúng",
+  "pos": "pron",
+  "sv": false
+ },
+ "rain_01": {
+  "gloss": "rain",
+  "lemma": "mưa",
+  "pos": "n",
+  "sv": false
+ },
+ "reply_01": {
+  "gloss": "reply, answer",
+  "lemma": "đáp",
+  "pos": "v",
+  "sv": true
+ },
+ "request_01": {
+  "gloss": "request, pray [SV, bound]",
+  "lemma": "cầu",
+  "pos": "bound",
+  "sv": true
+ },
+ "return_01": {
+  "gloss": "return, come back; towards",
+  "lemma": "về",
+  "pos": "v/prep",
+  "sv": false
+ },
+ "rice_01": {
+  "gloss": "rice (paddy)",
+  "lemma": "lúa",
+  "pos": "n",
+  "sv": false
+ },
+ "rise_01": {
+  "gloss": "rise, swell",
+  "lemma": "dâng",
+  "pos": "v",
+  "sv": false
+ },
+ "river_01": {
+  "gloss": "river",
+  "lemma": "sông",
+  "pos": "n",
+  "sv": false
+ },
+ "roof_01": {
+  "gloss": "roof",
+  "lemma": "mái",
+  "pos": "n",
+  "sv": false
+ },
+ "say_01": {
+  "gloss": "say, speak",
+  "lemma": "nói",
+  "pos": "v",
+  "sv": false
+ },
+ "season_01": {
+  "gloss": "season",
+  "lemma": "mùa",
+  "pos": "n",
+  "sv": false
+ },
+ "seed_02": {
+  "gloss": "seed, breed; similar",
+  "lemma": "giống",
+  "pos": "n/adj",
+  "sv": false
+ },
+ "self_01": {
+  "gloss": "self, oneself",
+  "lemma": "mình",
+  "pos": "n/pron",
+  "sv": false
+ },
+ "sink_01": {
+  "gloss": "sink, be submerged",
+  "lemma": "chìm",
+  "pos": "v",
+  "sv": false
+ },
+ "small_01": {
+  "gloss": "small",
+  "lemma": "nhỏ",
+  "pos": "adj",
+  "sv": false
+ },
+ "son_01": {
+  "gloss": "mountain [SV, bound]",
+  "lemma": "Sơn",
+  "pos": "bound",
+  "sv": true
+ },
+ "span_01": {
+  "gloss": "interval, span [SV, bound]",
+  "lemma": "gian",
+  "pos": "bound",
+  "sv": true
+ },
+ "spirit_01": {
+  "gloss": "spirit, deity",
+  "lemma": "thần",
+  "pos": "n",
+  "sv": true
+ },
+ "still_01": {
+  "gloss": "still, nevertheless",
+  "lemma": "vẫn",
+  "pos": "adv",
+  "sv": false
+ },
+ "stone_01": {
+  "gloss": "stone, rock",
+  "lemma": "đá",
+  "pos": "n",
+  "sv": false
+ },
+ "that_01": {
+  "gloss": "that, there; then",
+  "lemma": "đó",
+  "pos": "det",
+  "sv": false
+ },
+ "they_01": {
+  "gloss": "they, them (3PL)",
+  "lemma": "họ",
+  "pos": "pron",
+  "sv": false
+ },
+ "thuy_01": {
+  "gloss": "water [SV, bound]",
+  "lemma": "Thủy",
+  "pos": "bound",
+  "sv": true
+ },
+ "time_01": {
+  "gloss": "time [SV, bound]",
+  "lemma": "thời",
+  "pos": "bound",
+  "sv": true
+ },
+ "tinh_01": {
+  "gloss": "spirit [SV, bound]",
+  "lemma": "Tinh",
+  "pos": "bound",
+  "sv": true
+ },
+ "together_01": {
+  "gloss": "together, with each other",
+  "lemma": "cùng",
+  "pos": "adv",
+  "sv": false
+ },
+ "two_01": {
+  "gloss": "two",
+  "lemma": "hai",
+  "pos": "num",
+  "sv": false
+ },
+ "under_01": {
+  "gloss": "under, below",
+  "lemma": "dưới",
+  "pos": "prep",
+  "sv": false
+ },
+ "up_01": {
+  "gloss": "go up, rise; up",
+  "lemma": "lên",
+  "pos": "v/prep",
+  "sv": false
+ },
+ "village_01": {
+  "gloss": "village",
+  "lemma": "làng",
+  "pos": "n",
+  "sv": false
+ },
+ "wait_01": {
+  "gloss": "wait, wait for",
+  "lemma": "chờ",
+  "pos": "v",
+  "sv": false
+ },
+ "want_01": {
+  "gloss": "want",
+  "lemma": "muốn",
+  "pos": "v",
+  "sv": false
+ },
+ "water_01": {
+  "gloss": "water",
+  "lemma": "nước",
+  "pos": "n",
+  "sv": false
+ },
+ "we_01": {
+  "gloss": "we, us (speaker-group)",
+  "lemma": "ta",
+  "pos": "pron",
+  "sv": false
+ },
+ "what_01": {
+  "gloss": "what, anything",
+  "lemma": "gì",
+  "pos": "pron",
+  "sv": false
+ },
+ "when_01": {
+  "gloss": "when; time",
+  "lemma": "khi",
+  "pos": "conj/n",
+  "sv": false
+ },
+ "who_01": {
+  "gloss": "who; anyone",
+  "lemma": "ai",
+  "pos": "pron",
+  "sv": false
+ },
+ "word_01": {
+  "gloss": "word(s), speech",
+  "lemma": "lời",
+  "pos": "n",
+  "sv": false
+ },
+ "yesteryear_01": {
+  "gloss": "long ago, former times",
+  "lemma": "xưa",
+  "pos": "adj",
+  "sv": false
+ },
+ "young_01": {
+  "gloss": "young; child",
+  "lemma": "trẻ",
+  "pos": "adj/n",
+  "sv": false
+ }
+}

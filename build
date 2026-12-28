@@ -1,3 +1,18 @@
 #!/bin/sh
+# Build the site: generate Audition sources from data/, compile them with
+# Audition (multi-target build from gavmor/audition), then run mdsite.
+#
+#   AU=/path/to/audition/au ./build     (defaults to `au` on PATH)
+set -eu
+cd "$(dirname "$0")"
 
-(cd src && rm -rf *.md && au -s) && mdsite
+AU="${AU:-au}"
+TARGETS="modern,dn,ipa_dn,ipa_dt"
+
+python3 tools/build_data.py
+(cd src && rm -f ./*.md && "$AU" -s --targets "$TARGETS")
+if command -v mdsite >/dev/null 2>&1; then
+  mdsite
+else
+  npx -y @benchristel/mdsite
+fi
