@@ -1,0 +1,374 @@
+{
+  "_comment": "Sound-change rules, chronology and inventories. 'statement' is the compiler's plain summary of what the cited passages assert (it is a paraphrase and must not be quoted as the source's words); 'evidence' holds verbatim quotes with exact locators; 'notation' notes any source-specific symbol. Rules are listed per scholar and are NOT merged: where scholars differ the entries carry conflict ids. Nothing here is a rule the compiler derived.",
+  "rules": [
+    {
+      "id": "R-TONE-HAU-H",
+      "category": "tonogenesis",
+      "attributed_to": "Haudricourt 1954",
+      "stage_from": "pre-tonal Vietnamese (Haudricourt: 'Old Vietnamese (6th century)' has three tones after this step)",
+      "stage_to": "tone C (hỏi-ngã)",
+      "statement": "Final -h (from *-s or *-ś, a laryngeal produced by slackening of the larynx) lowered the pitch of the preceding vowel; when -h was lost the falling tone remained: hỏi-ngã.",
+      "support": "primary-stated",
+      "conflicts": ["CF-TONOGENESIS-MECHANISM"],
+      "evidence": [
+        {"source": "HAU1954", "locator": "preprint p.15 (Mon-Khmer comparanda: bẩy/Mon tpah, mũi/Mon muh, rễ/Mon rüh)", "quote": "The final fricative became a laryngeal h produced by an abrupt slackening of the larynx."},
+        {"source": "HAU1954", "locator": "preprint p.15", "quote": "This falling tone, which was at first a mere phonetic consequence of the final h, became a phonologically relevant tone"}
+      ]
+    },
+    {
+      "id": "R-TONE-HAU-GLOTTAL",
+      "category": "tonogenesis",
+      "attributed_to": "Haudricourt 1954",
+      "stage_from": "pre-tonal Vietnamese",
+      "stage_to": "tone B (sắc-nặng)",
+      "statement": "A coda glottal stop (increase in vocal fold tension) produced a rising tone, which became phonological when the glottal stop was lost: sắc-nặng. Evidence cited: Riang/Khmu final -ʔ against Viet lá, gạo, cá, chó, chí.",
+      "support": "primary-stated",
+      "conflicts": ["CF-TONOGENESIS-MECHANISM"],
+      "evidence": [
+        {"source": "HAU1954", "locator": "preprint p.16", "quote": "the increase in vocal fold tension in anticipation of the coda glottal stop produces a rising tone"},
+        {"source": "HAU1954", "locator": "preprint p.15", "quote": "‘leaf’ lá [la˨˦], Riang laʔ, Khmu l ̥aʔ; ‘rice’ gạo [ɣaw˨˨˨], Riang koʔ, Khmu rənkoʔ"}
+      ]
+    },
+    {
+      "id": "R-TONE-HAU-TABLE",
+      "category": "tonogenesis",
+      "attributed_to": "Haudricourt 1954 (table in the 2018 translation)",
+      "stage_from": "stage 1 (pre-tonal): *CV *CVʔ *CVh *CVC",
+      "stage_to": "stage 2 (tonal) A level, B rising, C falling, D toneless; stage 3 split by initial voicing",
+      "statement": "Tone categories A (ngang/huyền), B (sắc/nặng), C (hỏi/ngã) from *CV, *CVʔ, *CVh; syllables in stops (D) were toneless until the initial consonant shift. Voiceless initials give the high register (1), voiced the low (2).",
+      "support": "primary-stated",
+      "conflicts": ["CF-TONOGENESIS-MECHANISM"],
+      "evidence": [
+        {"source": "HAU1954", "locator": "preprint Table 8, p.18", "quote": "stage 2 (tonal) A level B rising C falling D toneless"},
+        {"source": "HAU1954", "locator": "preprint Table 8, p.18", "quote": "*voiceless Ci tone A1 (ngang) B1 (sắc) C1 (hỏi) D1 (sắc)"}
+      ],
+      "notation": "Table 8 is a note of the translation ('we provide an expanded table'), not necessarily Haudricourt's own layout."
+    },
+    {
+      "id": "R-TONE-FER2004-3WAY",
+      "category": "tonogenesis",
+      "attributed_to": "Ferlus 2004 (Late PVM)",
+      "stage_from": "Late PVM, toneless: three rhyme types -Ø, -ˀ, -h, plus checked -C",
+      "stage_to": "modern VM tone systems",
+      "statement": "All VM tone systems derive from a three-way rhyme contrast -Ø (unmarked), -ˀ (glottal constriction on voiced endings, from Proto-AA final glottal stop) and -h (laryngeal spirant); checked syllables -C stand apart. Proto-VM was toneless.",
+      "support": "primary-stated",
+      "conflicts": ["CF-TONOGENESIS-MECHANISM", "CF-GLOTTAL-CONSTRICTION"],
+      "evidence": [
+        {"source": "FER2004", "locator": "§2, p.298", "quote": "a fundamental three-way contrast of Proto-VM between -Ø (unmarked voiced ending rhyme), -ˀ (constricted voiced ending rhyme) and -h (laryngeal spirant ending rhyme)"},
+        {"source": "FER2004", "locator": "§2, p.298", "quote": "This implies that Proto-VM was a toneless language."}
+      ],
+      "notation": "ˀ is Ferlus's superscript glottal constriction; he writes -ʔ for the etymological glottal stop."
+    },
+    {
+      "id": "R-TONE-FER2004-PHASES",
+      "category": "tonogenesis",
+      "attributed_to": "Ferlus 2004",
+      "stage_from": "Late PVM three-way rhyme contrast",
+      "stage_to": "two-tone, then three-tone system, then split by initial devoicing",
+      "statement": "Two phases of laryngeal loss: -ˀ becomes a pitch/contour melody (presumed rising, slightly constricted), contrasting with -Ø; then loss of -h creates a third melody. Devoicing of plosive initials is associated with tone splitting. If devoicing came after loss of both -ˀ and -h, a six-tone system resulted (Vietnamese, Mường, Thổ); if after -ˀ but with -h kept, a four-tone system (Maleng, Arem, Sách/Rục, Thavung).",
+      "support": "primary-stated",
+      "conflicts": ["CF-TONOGENESIS-INDEPENDENCE"],
+      "evidence": [
+        {"source": "FER2004", "locator": "§3, pp.298-299", "quote": "The first phase is the change of -ˀ into a pitch/contour melody, presumed rising and slightly constricted"},
+        {"source": "FER2004", "locator": "§3, p.299", "quote": "then the language developed a six-tone basic system as in northern VM languages (Vietnamese, Mường, Thổ )"},
+        {"source": "FER2004", "locator": "§3, p.299", "quote": "then the language developed a four-tone basic system as in southern VM languages (Maleng, Arem, Sách/Rục, Thavung)"}
+      ]
+    },
+    {
+      "id": "R-TONE-FER2004-TENSE-LAX",
+      "category": "tonogenesis",
+      "attributed_to": "Ferlus 2004 (hypothesis)",
+      "stage_from": "Early PVM (beginning of our era), sesquisyllables C-CV(C) vs monosyllables CV(C)",
+      "stage_to": "Late PVM, glottal constriction on sesquisyllable rhymes",
+      "statement": "Contact with Han-period Chinese transferred a tense (sesquisyllable) vs lax (monosyllable) contrast to Early PVM. Tenseness: no effect before -p -t -c -k, -s, -h; deleted final -ʔ in sesquisyllables (giving Viet ngang-huyền where Khmu has -ʔ, e.g. mưa, bò, ngày, sâu); produced glottal constriction before -m -n -ɲ -ŋ -l (giving sắc-nặng). Monosyllables kept -ʔ, which later gave sắc-nặng. The author says the theory of Chinese monosyllabization it relies on 'has not gained wide acceptance yet' and that evidence for the hypothesis is 'difficult to find'.",
+      "support": "primary-provisional",
+      "conflicts": ["CF-TONOGENESIS-MECHANISM", "CF-TONOGENESIS-INDEPENDENCE"],
+      "evidence": [
+        {"source": "FER2004", "locator": "§8, p.310", "quote": "the tenseness that was developed on Early PVM sesquisyllables caused the loss of the final glottal stop, leaving an open syllable in Late PVM"},
+        {"source": "FER2004", "locator": "§8, p.310 (Chart)", "quote": "*sesquisyll./T not affected ʔ>Ø constriction"},
+        {"source": "FER2004", "locator": "§7, p.305", "quote": "this theory of monosyllabization in Ancient Chinese has not gained wide acceptance yet in the community of sinologists"},
+        {"source": "FER2004", "locator": "§9, p.310", "quote": "It is difficult to find evidence for the hypothesis put forward here."}
+      ]
+    },
+    {
+      "id": "R-TONE-SPLIT-DEVOICING",
+      "category": "tonogenesis",
+      "attributed_to": "Ferlus 1982, Ferlus 1992, Ferlus 2004",
+      "stage_from": "three tones A B C with voiced/voiceless initials",
+      "stage_to": "six tones (series haute / série basse)",
+      "statement": "Voiced obstruent initials merged with voiceless ones (voiced obstruents became voiceless; resonants including spirants stayed voiced or became voiced), and the three tones split into high series (ngang, sắc, hỏi; old voiceless initials) and low series (huyền, nặng, ngã; old voiced initials).",
+      "support": "primary-stated",
+      "conflicts": ["CF-DEVOICING-DATE"],
+      "evidence": [
+        {"source": "FER1992", "locator": "p.113 ('Les confusions consonantiques')", "quote": "Les obstruantes (occlusives et fricatives) sonores se sont dévoisées en se confondant avec leurs homologues sourdes, tandis que les résonantes (spirantes, nasales, liquides et semi-voyelles) restaient sonores ou se revoisaient si elles étaient sourdes."},
+        {"source": "FER1982", "locator": "§5.1, p.85", "quote": "anciennes initiales sourdes ngang sắc hỏi (série haute)"},
+        {"source": "FER1982", "locator": "§5.1, p.86", "quote": "anciennes initiales sonores huyền nặng ngã (série basse)"}
+      ]
+    },
+    {
+      "id": "R-FINAL-S-L",
+      "category": "finals",
+      "attributed_to": "Ferlus 2004",
+      "stage_from": "PVM finals *-s, *-l, *-p *-t *-c *-k",
+      "stage_to": "Vietnamese",
+      "statement": "Final -s gave -lʰ, then Viet -i/-y with hỏi-ngã; final -l gave Viet -i/-y; final plosives -p -t -c -k gave Viet -p -t -ch/-c. Genuine VM words with nasal or lateral finals do not carry hỏi-ngã.",
+      "support": "primary-stated",
+      "conflicts": [],
+      "evidence": [
+        {"source": "FER2004", "locator": "§3, p.299", "quote": "ancient lateral final (-l > Viêt -i /-y)"},
+        {"source": "FER2004", "locator": "§3, p.299", "quote": "ancient final fricative -s ( > -lʰ > Viêt -i/-y)"},
+        {"source": "FER2004", "locator": "§6, p.304", "quote": "(-p -t -c -k > viet -p -t -ch /-c)"}
+      ]
+    },
+    {
+      "id": "R-FINAL-H-RETENTION",
+      "category": "finals",
+      "attributed_to": "Ferlus 2014; Sidwell & Alves 2021",
+      "stage_from": "PVM final *-h",
+      "stage_to": "subgroups",
+      "statement": "Most archaising Vietic languages keep final -h (and so lack tones 5-6); Viet-Muong lose it (-ø). Sidwell & Alves tabulate coda reflexes of *-h, *-s, *-r, *-l by subgroup (Table 3, p.181), including *-lh > -j in Viet and *-r and *-l remaining contrastive only in Thavung-Malieng.",
+      "support": "primary-stated",
+      "conflicts": ["CF-TERMINOLOGY"],
+      "evidence": [
+        {"source": "FER2014", "locator": "'Tonogenèse', PDF p.3", "quote": "La plupart des langues archaïsantes (sous-groupes 1, 2, 3 et 4) ont conservé le -h final"},
+        {"source": "SID2021", "locator": "Table 3, p.181", "quote": "Table 3. Vietic reflexes of codas *-h, *-s, *-r, *-l"}
+      ]
+    },
+    {
+      "id": "R-SPIRANTISATION",
+      "category": "initials",
+      "attributed_to": "Ferlus 1982, 1992",
+      "stage_from": "PV/PVM medial obstruents of a sesquisyllable (second-syllable initials)",
+      "stage_to": "Vietnamese initials v d gi g/gh r (after the presyllable fell)",
+      "statement": "Medial obstruents became spirants: p-b > ɸ/β > β (v), t-d > θ/δ > δ (d), c-ɟ > ç/ʝ > ʝ (gi), tʃ-(dʒ) > ç/ʝ > ʝ (gi), k-g > χ/γ > γ (g/gh), s > ř/r > r (r). Initial (monosyllable-initial) stops instead gave b đ ch k/c/q after devoicing. When the presyllable fell, the spirants stood word-initially and were phonologised. Whether the spirants were voiceless or voiced was determined by the presyllable (see R-SPIR-PRESYLLABLE).",
+      "support": "primary-stated",
+      "conflicts": ["CF-SPIRANTISATION-DATE", "CF-SPIRANTISATION-ORIGIN"],
+      "mapping": [
+        {"from": "p - b", "to": "ɸ /β > β", "modern": "v", "quote": "p - b > ɸ /β > β"},
+        {"from": "t - d", "to": "θ /δ > δ", "modern": "d", "quote": "t - d > θ /δ > δ"},
+        {"from": "c - ɟ", "to": "ç /ʝ > ʝ", "modern": "gi", "quote": "c - ɟ > ç /ʝ > ʝ"},
+        {"from": "tʃ - (dʒ)", "to": "ç /ʝ > ʝ", "modern": "gi", "quote": "tʃ - (dʒ) > ç /ʝ > ʝ"},
+        {"from": "k - g", "to": "χ /γ > γ", "modern": "g /gh", "quote": "k - g > χ /γ > γ"},
+        {"from": "s", "to": "ř /r > r", "modern": "r", "quote": "s > ř /r > r"}
+      ],
+      "evidence": [
+        {"source": "FER1992", "locator": "p.113 ('La spirantisation en vietnamien')", "quote": "Le phénomène de spirantisation a frappé les obstruantes (occlusives et fricatives) lorsqu'elles étaient en position médiale, c'est-à-dire à l'initiale de la deuxième syllabe dans les dissyllabes."},
+        {"source": "FER1992", "locator": "p.113", "quote": "A la suite de la chute de l'élément présyllabique dans les dissyllabes vietnamiens, ces spirantes se sont phonologisées en enrichissant le système des consonnes initiales."},
+        {"source": "FER1982", "locator": "§6.2, p.88", "quote": "la série des sonores v d gi g/gh s'est formée aux dépens d'occlusives en position médiale de dissyllabe"}
+      ]
+    },
+    {
+      "id": "R-SPIR-PRESYLLABLE",
+      "category": "initials",
+      "attributed_to": "Ferlus 1982 (§9, §10); Ferlus 1999 (type 2)",
+      "stage_from": "presyllable + medial obstruent",
+      "stage_to": "tone series of the resulting Viet word",
+      "statement": "Mường (not spirantised) and Viet tones show three combinations: type 1 (h-h) voiceless medial kept voiceless (presyllable acts as 'sourde'); type 2 (h-b) expected voiceless medial revoiced (presyllable acts as 'sonore'); type 3 (b-b) voiced medial stays voiced. The source says the symbols /k a/ are not reconstructions. A fourth type (b-h) is not attested. Ferlus 1999 later ascribes type 2 to an old presyllabic r- (preserved in Sách/Rục: *r-ka gà, *r-koˀ gạo, *kr-siːp rệp).",
+      "support": "primary-provisional",
+      "conflicts": ["CF-GAO"],
+      "evidence": [
+        {"source": "FER1982", "locator": "§9.1, p.98", "quote": "/k/ maintient, ou n'influence pas, les spirantes sourdes (type 1 : h-h)"},
+        {"source": "FER1982", "locator": "§9.1, p.98", "quote": "/a/ revoise les spirantes attendues comme sourdes (type 2 : h-b)"},
+        {"source": "FER1982", "locator": "§9.1, p.98", "quote": "Il faut bien insister sur le fait que les signes /k a/ ne sont pas des reconstructions"},
+        {"source": "FER1999", "locator": "'Deuxième type de disharmonie tonale'", "quote": "est due à la présence d’un ancien r présyllabique"}
+      ]
+    },
+    {
+      "id": "R-NASAL-SCHWA-VS-FRICTION",
+      "category": "tonogenesis",
+      "attributed_to": "Ferlus 1999 (type 1 disharmony)",
+      "stage_from": "*k-ma [kᵊma] ~ [kʰma]",
+      "stage_to": "tone a² in southern languages, a¹ in Viet and Mường",
+      "statement": "In sesquisyllables with a nasal main-syllable initial, southern languages kept a schwa junction [kᵊma], so the nasal stayed voiced and took a low-series tone (a²); in the north the junction was a voiceless friction [kʰma], devoicing the nasal and giving high-series a¹ (Viet mưa). The two variants are said to be dialectal and never to coexist in one state of language.",
+      "support": "primary-stated",
+      "conflicts": ["CF-VOWEL-LENGTH-MA"],
+      "evidence": [
+        {"source": "FER1999", "locator": "'Premier type de disharmonie tonale'", "quote": "Notons bien que ces variantes [kᵊma]~[kʰma] sont dialectales et ne se rencontrent jamais, du moins en vietique, dans un même état de langue."}
+      ]
+    },
+    {
+      "id": "R-IMPLOSIVE-TO-NASAL",
+      "category": "initials",
+      "attributed_to": "Ferlus 1992",
+      "stage_from": "PV/PVM preglottalised *ɓ *ɗ *ʄ",
+      "stage_to": "Vietnamese m n nh, high-series tones",
+      "statement": "The preglottalised series is specific to PV/PVM and now appears as nasals m n nh with high-series tones. Ferlus gives the process as ɓ ɗ ʄ > ˀm ˀn ˀŋ > m n ŋ and notes that 15th-16th-century notations show nasals, glottalised or not. (The sentence writes ˀŋ for the third term although it states the modern reflex as nh; reproduced as printed.)",
+      "support": "primary-stated",
+      "conflicts": ["CF-IMPLOSIVE-BILABIAL"],
+      "evidence": [
+        {"source": "FER1992", "locator": "p.117, items 28-30", "quote": "Les préglottalisées ɓ ɗ ʄ sont spécifiques au PV et au PVM."},
+        {"source": "FER1992", "locator": "p.117, items 28-30", "quote": "Le processus de transformation a dû être ɓ ɗ ʄ > ˀm ˀn ˀŋ > m n ŋ"}
+      ],
+      "notation": "ˀ before a nasal = glottalisation; ŋ for the palatal term is as printed in the source."
+    },
+    {
+      "id": "R-IMPLOSIVE-CHAIN-SHIFT",
+      "category": "initials",
+      "attributed_to": "Ferlus 1992",
+      "stage_from": "PV system with ɓ ɗ ʄ and plain p t s",
+      "stage_to": "15th-16th century system",
+      "statement": "A chain: first ɓ ɗ ʄ > m n ɲ (merger), then p t > ɓ ɗ (recreation of implosives from plain stops, which is why modern Viet b đ are implosive), then s > ts (merger) followed by ts > t (recreation). The cell left free by glottalisation of p stayed empty.",
+      "support": "primary-stated",
+      "conflicts": ["CF-IMPLOSIVE-BILABIAL"],
+      "evidence": [
+        {"source": "FER1992", "locator": "p.119", "quote": "D'abord ɓ ɗ ʄ > m n ɲ (confusion), puis p t > ɓ ɗ (recréation) et enfin s > ts (confusion) suivi de ts > t (recréation)."}
+      ]
+    },
+    {
+      "id": "R-IMPLOSIVE-MUONG",
+      "category": "initials",
+      "attributed_to": "Ferlus 1982 (HAL revision)",
+      "stage_from": "*/ɓ ɗ ʄ/",
+      "stage_to": "Viet m n nh; Mường de Khến /b d j/",
+      "statement": "Regular correspondences are Viet m n nh and Mường de Khến /b d j/. Irregular Mường b/d against Viet v/d, which Ferlus earlier explained as spirantisation of */ɓ ɗ/, he now regards as false correspondences caused by old loans from Viet when v- d- were pronounced /β δ/.",
+      "support": "primary-stated",
+      "conflicts": ["CF-IMPLOSIVE-BILABIAL"],
+      "evidence": [
+        {"source": "FER1982", "locator": "§12, p.101", "quote": "une strate de préglottalisées */ɓ ɗ ʄ/ représentées par m n nh en viêt et par /b d j/ en muong de khến"},
+        {"source": "FER1982", "locator": "§12, pp.101-102", "quote": "nous avons à faire à des fausses correspondances dues à d’anciens emprunts"}
+      ]
+    },
+    {
+      "id": "R-INJECTIVE-B-D",
+      "category": "initials",
+      "attributed_to": "Ferlus 1982",
+      "stage_from": "devoiced */p b/ */t d/",
+      "stage_to": "Viet implosive /ɓ/ /ɗ/ (b, đ)",
+      "statement": "The glottalisation of */p b/ */t d/ to the implosives written b đ is called 'encore inexpliquée' and placed between devoicing and the change */s/ > /t/.",
+      "support": "primary-stated",
+      "conflicts": [],
+      "evidence": [
+        {"source": "FER1982", "locator": "§5.4, p.86", "quote": "Cette glottalisation, encore inexpliquée, n’a pu que s’effectuer entre le dévoisement et le change"}
+      ]
+    },
+    {
+      "id": "R-PRESYLLABLE-LOSS",
+      "category": "syllable-structure",
+      "attributed_to": "Ferlus 1982, 1992; Shimizu 2015",
+      "stage_from": "sesquisyllabic C1-C2V(C3)",
+      "stage_to": "monosyllabic C2V(C3)",
+      "statement": "Vietnamese was pushed from disyllabism to monosyllabism under Chinese influence by two processes: fall of the presyllable and compression by erasing medial consonants (spirantisation, which if continued ends in vocalisation). Vietnamese combined both: presyllables fell before the spirants had weakened further, so the spirants ended up word-initial and became phonemic. Shimizu, working from chữ Nôm, shows disyllabic structure still present at an 'Ancient Vietnamese' stage and presyllables *p- *t- *c- *k- *ʔa- (with *s-, and limited (*m-) (*l-) (*r-)) per Ferlus 2007.",
+      "support": "primary-stated",
+      "conflicts": ["CF-SPIRANTISATION-DATE"],
+      "evidence": [
+        {"source": "FER1982", "locator": "§14 (Conclusions), p.103", "quote": "Les présyllabes sont tombées alors que les spirantes n’avaient pas achevé leur évolution vers un affaiblissement plus poussé"},
+        {"source": "FER1992", "locator": "p.119", "quote": "Les premiers, à une époque difficile à préciser, se sont simplifiés du fait de la chute de l’élément présyllabique qui a transformé les dissyllabes en monosyllabes."},
+        {"source": "SHI2015", "locator": "§4.2 (16), p.141", "quote": "PVM *p- *t- *c- *k- *ʔa-"}
+      ]
+    },
+    {
+      "id": "R-CLUSTERS",
+      "category": "initials",
+      "attributed_to": "Ferlus 1992; Vu 2019",
+      "stage_from": "PV monosyllable-initial clusters occ+r, occ+l, ml, bl, kj",
+      "stage_to": "Vietnamese 15th-19th centuries",
+      "statement": "Clusters with r/l simplified separately from presyllable clusters: occ+r > kʰr > kʂ > ʂ (after the 15th-16th c.); occ+l > tl > ʈ and ml > mɲ > ɲ, near completion in the 17th c. (de Rhodes); in the north bl > z (gi). Vu 2019 finds from quốc ngữ manuscripts that mnh > nh was complete by the end of the 17th c., tl > tr by the end of the 18th, and bl/ml still occasionally written in the 18th-early 19th c.",
+      "support": "primary-stated",
+      "conflicts": [],
+      "evidence": [
+        {"source": "FER1992", "locator": "pp.119-120", "quote": "Il y a eu d’abord la chaîne des changements occ. + r > kʰr > kʂ qui s’est continuée après les XV-XVIe par kʂ > ʂ"},
+        {"source": "FER1992", "locator": "p.120", "quote": "Les évolutions occ + l > tl > ʈ (confusion) et ml > mɲ > ɲ (confusion) étaient en cours d’achèvement au XVIIe"},
+        {"source": "FER1992", "locator": "p.118 (items 43-45)", "quote": "ɓl (bl) > z (gi)"},
+        {"source": "VU2019", "locator": "Abstract, p.143", "quote": "the change of mnh (/mɲ/) to nh (/ɲ/) was complete by the end of the 17th century and that the change from tl to tr (/ʈ/) was complete by the end of the 18th"}
+      ]
+    },
+    {
+      "id": "R-CHRONOLOGY",
+      "category": "chronology",
+      "attributed_to": "Ferlus 1982, 1992, 2004",
+      "stage_from": "-",
+      "stage_to": "-",
+      "statement": "Dates the sources give: Early PVM at the beginning of our era (just before Han influence, 206 BC-220 AD per FER2004); six tones already present by the 10th c. (FER1982 §5.1, argued from Sino-Vietnamese); consonant mergers and tone split about the 11th c. (FER1992 p.113); spirantisation 'about the XIIth century' (FER2004 p.311) but 'before the confusions' (FER1982 §14); the 15th-16th c. Chinese-Vietnamese lexicon of the Ming and the 17th c. de Rhodes dictionary as reference stages.",
+      "support": "primary-stated",
+      "conflicts": ["CF-SPIRANTISATION-DATE", "CF-DEVOICING-DATE"],
+      "evidence": [
+        {"source": "FER2004", "locator": "§9, p.311", "quote": "situated at the beginning of our era"},
+        {"source": "FER2004", "locator": "§9, p.311", "quote": "the spirantization of medial obtruents (Ferlus 1982), about the XIIth century"},
+        {"source": "FER1982", "locator": "§5.1, p.85", "quote": "au Xe le viêt avait déjà formé six tons"},
+        {"source": "FER1992", "locator": "p.113", "quote": "semblent s'être produit vers le XIe siècle en vietnamien et en sino-vietnamien"},
+        {"source": "FER1982", "locator": "§14, p.103", "quote": "il semble qu’elle se soit produite avant les confusions des initiales conduisant aux bipartitions tonales"}
+      ]
+    },
+    {
+      "id": "R-INVENTORY-FER2014",
+      "category": "inventory",
+      "attributed_to": "Ferlus 2014 (version mai 2005)",
+      "stage_from": "-",
+      "stage_to": "PVM",
+      "statement": "Author's reconstructed PVM system: simple initials, finals, vowels, glottal constriction ˀ, syllable types. Brackets are the author's: aspirates are infrequent and 'doivent provenir de groupes occ + h'; the vowels (ia) (ɨa) (ua) 'ne relèvent pas du PVM' but appear in loans. Presyllable written with a hyphen, e.g. k-rɨmˀ, k-maː.",
+      "support": "primary-provisional",
+      "conflicts": ["CF-INVENTORY", "CF-GLOTTAL-CONSTRICTION"],
+      "content": [
+        {"kind": "initials", "rows": ["(pʰ) (tʰ) s (kʰ) h", "p t c tʃ k ʔ", "b d ɟ (dʒ) g", "ɓ ɗ ʄ", "m n ɲ ŋ", "v j", "r l"], "quote": "(pʰ) (tʰ) s (kʰ) h p t c tʃ k ʔ b d ɟ (dʒ) g ɓ ɗ ʄ m n ɲ ŋ v j r l"},
+        {"kind": "finals", "rows": ["p t c k", "m n ɲ ŋ", "s h", "w j", "r l"], "quote": "p t c k m n ɲ ŋ s h w j r l"},
+        {"kind": "vowels", "rows": ["iː uː i u", "eː (əː) oː ə", "ɛː aː ɔː a", "(ia) (ɨa) (ua)"], "quote": "iː uː i u eː (əː) oː ə ɛː aː ɔː a (ia) (ɨa) (ua)"},
+        {"kind": "syllable-structure", "rows": ["Monosyllabes: CiV(Cf)/(ˀ )", "Sesqui-syllabe: Cp-CiV(Cf)/(ˀ )"], "quote": "Sesqui-syllabe: Cp-CiV(Cf)/(ˀ )"}
+      ],
+      "evidence": [
+        {"source": "FER2014", "locator": "'Système reconstruit du PVM', 'Initiales simples du PVM', PDF p.2", "quote": "Initiales simples du PVM"},
+        {"source": "FER2014", "locator": "PDF p.3", "quote": "Les aspirées pʰ tʰ kʰ sont peu fréquentes et doivent provenir de groupes /occ + h/."},
+        {"source": "FER2014", "locator": "PDF p.3", "quote": "Les unités ( ) ne relèvent pas du PVM"}
+      ]
+    },
+    {
+      "id": "R-INVENTORY-FER1982",
+      "category": "inventory",
+      "attributed_to": "Ferlus 1982 (HAL revision)",
+      "stage_from": "-",
+      "stage_to": "PVM",
+      "statement": "PVM initial system 'selon les recherches en cours'; uvulars */q G/ and palatal sibilant */ś/ removed in the revision, preglottalised */ɓ ɗ ʄ/ added; voiceless sonorants and aspirates 'ne remontent probablement pas au PVM'.",
+      "support": "primary-stated",
+      "conflicts": ["CF-INVENTORY", "CF-IMPLOSIVE-BILABIAL"],
+      "content": [
+        {"kind": "initials", "rows": ["p t c č k ʔ", "b d ɟ (ǰ) g", "s h", "ɓ ɗ ʄ", "m n ɲ ŋ", "w l r j"], "quote": "p t c č k ʔ b d ɟ (ǰ) g s h ɓ ɗ ʄ m n ɲ ŋ w l r j"}
+      ],
+      "evidence": [
+        {"source": "FER1982", "locator": "§2, p.84", "quote": "rajouté la série des préglottalisées */ɓ ɗ ʄ /"},
+        {"source": "FER1982", "locator": "§5.6, p.87", "quote": "Il n’y a pas lieu de reconstruire des uvulaires */q G/"}
+      ]
+    },
+    {
+      "id": "R-INVENTORY-FER1992",
+      "category": "inventory",
+      "attributed_to": "Ferlus 1992 (update Dec 2014)",
+      "stage_from": "-",
+      "stage_to": "PV (proto vietnamien, before spirantisation and devoicing)",
+      "statement": "System of the 'proto vietnamien' (PV), explaining only Vietnamese, as against PVM which explains all VM languages; reconstruction of tʃ, possibly (dʒ), and ʄ for PVM is 'récente et n'est pas encore admise par tous les spécialistes'.",
+      "support": "primary-stated",
+      "conflicts": ["CF-INVENTORY", "CF-TERMINOLOGY"],
+      "content": [
+        {"kind": "initials", "rows": ["pʰ p b ɓ m w", "tʰ t d ɗ s n r l", "c ɟ ʄ ɲ", "tʃ (dʒ) (ɕ)", "kʰ k g ŋ", "ʔ h"], "quote": "pʰ p b ɓ m w tʰ t d ɗ s n r l c ɟ ʄ ɲ tʃ (dʒ) (ɕ) kʰ k g ŋ ʔ h"},
+        {"kind": "clusters", "rows": ["pr br tr dr kr gr", "pl bl kl gl", "ml kj"], "quote": "pr br tr dr kr gr pl bl kl gl ml kj"}
+      ],
+      "evidence": [
+        {"source": "FER1992", "locator": "pp.111-112", "quote": "La reconstruction des unités tʃ, éventuellement (dʒ), et ʄ pour le PVM, est récente et n'est pas encore admise par tous les spécialistes."}
+      ]
+    },
+    {
+      "id": "R-VOWEL-CORRESPONDENCES",
+      "category": "vowels",
+      "attributed_to": "Ferlus 2014 (after Ferlus 1997, CLAO 26)",
+      "stage_from": "PVM vowels",
+      "stage_to": "Common Pong (PC) and Vietnamese, split by open/closed syllable",
+      "statement": "Table of PVM vowels against PC and Vietnamese; Viet column 1 = open syllable value, column 2 = closed-syllable value as laid out in the PDF. Only the lines of the table are reproduced as printed.",
+      "support": "primary-provisional",
+      "conflicts": [],
+      "content": [
+        {"kind": "table-row", "raw": "aː aː a ưa / ươ ouverte/fermée", "quote": "aː aː a ưa / ươ ouverte/fermée"},
+        {"kind": "table-row", "raw": "ɔː ɔː o ua / uô ouverte/fermée", "quote": "ɔː ɔː o ua / uô ouverte/fermée"},
+        {"kind": "table-row", "raw": "ɛː ɛː e ia / iê ouverte/fermée", "quote": "ɛː ɛː e ia / iê ouverte/fermée"},
+        {"kind": "table-row", "raw": "iː iː i ây / ay ouverte", "quote": "iː iː i ây / ay ouverte"},
+        {"kind": "table-row", "raw": "iː iː i ê fermée", "quote": "iː iː i ê fermée"},
+        {"kind": "table-row", "raw": "uː uː u âu ouverte", "quote": "uː uː u âu ouverte"},
+        {"kind": "table-row", "raw": "uː uː u ô fermée", "quote": "uː uː u ô fermée"},
+        {"kind": "table-row", "raw": "eː eː - (ây/ay) / ai ouverte", "quote": "eː eː - (ây/ay) / ai ouverte"},
+        {"kind": "table-row", "raw": "eː eː ê - fermée", "quote": "eː eː ê - fermée"},
+        {"kind": "table-row", "raw": "oː oː - (âu) / ao ouverte", "quote": "oː oː - (âu) / ao ouverte"},
+        {"kind": "table-row", "raw": "oː oː ô - fermée", "quote": "oː oː ô - fermée"}
+      ],
+      "evidence": [
+        {"source": "FER2014", "locator": "'PVM, PC (Pong commun) et Vietnamien', PDF p.3", "quote": "PVM PC vietnamien finale syllabique"}
+      ]
+    }
+  ]
+}
