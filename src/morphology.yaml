@@ -1,0 +1,298 @@
+---
+# Compositional Neo-Chakobsa morphology for Audition (au)
+# Every feature is its own #TAG, applied sequentially left-to-right.
+
+inflections:
+  # --- Nominal Number ---
+  PL:
+    # Dictionary nominative plural of gifi; cases may use a different stem.
+    - ["^gifi$", "gaifi"]
+    - ["bit$", "bet"]
+    - ["^rudhi$", "raudhi"]
+    - ["^dimib$", "daimib"]
+    - ["^kaira$", "kairaa"]
+    - ["^gefth$", "gefth"]
+    - ["^ofma$", "ofma"]
+    - ["([aeiou])$", "$1n"]
+    - ["$", "i"]
+  SG:
+    - ["^(.*)$", "$1"]
+
+  # --- Nominal Case ---
+  NOM:
+    - ["^(.*)$", "$1"]
+  ACC:
+    - ["^rudhi$", "rudh"]
+    - ["^raudhi$", "rodh"]
+    - ["^dimib$", "dimbi"]
+    - ["^daimib$", "demba"]
+    - ["^gifi$", "gif"]
+    - ["^gefth$", "geftha"]
+    - ["^lisih$", "lis’hi"]
+    - ["^uzzuli$", "uzzul"]
+    - ["^nishi$", "ish"]
+    - ["([aeiou])$", "$1"]
+    - ["$", "i"]
+  GEN:
+    - ["^rudhi$", "rudha"]
+    - ["^raudhi$", "raudha"]
+    - ["^dimib$", "dimab"]
+    - ["^daimib$", "daimab"]
+    - ["^sihai$", "sihaya"]
+    - ["^vanir$", "vaanar"]
+    - ["([aeiou])$", "$1n"]
+    - ["$", "a"]
+  LOC:
+    - ["^([mbpf])", "um-$1"]
+    - ["^(.*)$", "un-$1"]
+  LOC_PLAIN:
+    - ["^(.*)$", "$1"]
+  ALL:
+    # Dictionary allative forms, keyed by singular and nominative plural.
+    - ["^gifi$", "a-gif"]
+    - ["^gaifi$", "a-gef"]
+    - ["^rudhi$", "a-rudh"]
+    - ["^raudhi$", "a-rodh"]
+    - ["^dimib$", "a-dimbi"]
+    - ["^daimib$", "a-demba"]
+    - ["^ekkeri$", "a-ker"]
+    - ["^(.*)$", "a-$1"]
+  ABL:
+    - ["^rudhi$", "is-rudha"]
+    - ["^raudhi$", "is-raudha"]
+    - ["^dimib$", "is-timab"]
+    - ["^daimib$", "is-taimab"]
+    - ["^(.*)$", "is-$1"]
+
+  # --- Voice (applied first on verb citation form) ---
+  CAUS:
+    - ["^dimala$", "dimmuul"]
+    - ["^bela$", "belluu"]
+    - ["^heshiga$", "hesshuug"]
+    - ["^gasa$", "gassu"]
+    - ["^(.*)$", "$1"]
+  PASS:
+    - ["^dimala$", "dimaalas"]
+    - ["^bela$", "belaas"]
+    - ["^heshiga$", "heshiigas"]
+    - ["a$", "aas"]
+    - ["$", "as"]
+
+  # --- Aspect (applied after Voice) ---
+  IMPF:
+    - ["^dimala$", "dimaal"]
+    - ["^heshiga$", "heshiig"]
+    - ["^(.*)$", "$1"]
+  PERF:
+    - ["^dimala$", "dinl"]
+    - ["^bela$", "bell"]
+    - ["^heshiga$", "heshg"]
+    - ["^dimmuul$", "dimmul"]
+    - ["^belluu$", "bellu"]
+    - ["^hesshuug$", "hesshug"]
+    - ["^dimaalas$", "dinlas"]
+    - ["^belaas$", "bellas"]
+    - ["^heshiigas$", "heshgas"]
+    - ["^(.*)$", "$1"]
+
+  # --- Person / Number / Relative / Mood ---
+  1SG:
+    - ["^dimala$", "dimaalii"]
+    - ["^bela$", "belii"]
+    - ["^belluu$", "belluuyi"]
+    - ["^bellu$", "belluyi"]
+    - ["^heshiga$", "heshiigii"]
+    - ["^rudhi$", "rudhii"]
+    - ["^gifth$", "gifthii"]
+    - ["^marri$", "marrii"]
+    - ["^azaagaha$", "azaagahayi"]
+    - ["[ai]$", "ii"]
+    - ["$", "ii"]
+  2SG:
+    - ["^ru$", "rush"]
+    - ["^dimala$", "dimaalash"]
+    - ["^yuchaa$", "yuchaash"]
+    - ["^dimib$", "dimbish"]
+    - ["^kaira$", "kairash"]
+    - ["^dinl$", "dinlasha"]
+    - ["^bell$", "bellasha"]
+    - ["^heshg$", "heshgasha"]
+    - ["^bellu$", "bellushu"]
+    - ["^belluu$", "belluush"]
+    - ["^dimmul$", "dimmulash"]
+    - ["^hesshug$", "hesshugash"]
+    - ["ii$", "iish"]
+    - ["(as|ul|ug)$", "$1ash"]
+    - ["a$", "aash"]
+    - ["$", "ash"]
+  3SG:
+    - ["^ru$", "ruha"]
+    - ["^dimala$", "dimaalaha"]
+    - ["^zeyasha$", "zeyaashaha"]
+    - ["^qula$", "qullaha"]
+    - ["^dinl$", "dinlaha"]
+    - ["^bell$", "bellaha"]
+    - ["^heshg$", "heshgaha"]
+    - ["^dimmul$", "dimmulha"]
+    - ["^belluu$", "belluuha"]
+    - ["^bellu$", "belluha"]
+    - ["^hesshug$", "hesshukha"]
+    - ["^marrii$", "marrii"]
+    - ["^azaagaha$", "azaagaha"]
+    - ["^yazaalaha$", "yazaalaha"]
+    - ["^hesshyu$", "hesshyu"]
+    - ["^tasa$", "tasa"]
+    - ["^uzzullu$", "uzzullu"]
+    - ["as$", "as’ha"]
+    - ["(ul|ug)$", "$1aha"]
+    - ["i$", "iha"]
+    - ["a$", "aaha"]
+    - ["$", "aha"]
+  1PL:
+    - ["^ru$", "rum"]
+    - ["^ekkeri$", "ekkerim"]
+    - ["^kaira$", "ekkerim"]
+    - ["^dimala$", "dimaalim"]
+    - ["^bela$", "beliim"]
+    - ["^dinl$", "dinlimi"]
+    - ["^bell$", "bellimi"]
+    - ["^heshg$", "heshgimi"]
+    - ["^bellu$", "bellumu"]
+    - ["^belluu$", "belluum"]
+    - ["a$", "iim"]
+    - ["$", "im"]
+  2PL:
+    - ["^ru$", "ruk"]
+    - ["^dimala$", "dimaalak"]
+    - ["^dinl$", "dinlaka"]
+    - ["^bell$", "bellaka"]
+    - ["^heshg$", "heshgaka"]
+    - ["^bellu$", "belluku"]
+    - ["^belluu$", "belluuk"]
+    - ["a$", "aak"]
+    - ["$", "ak"]
+  3PL:
+    - ["^ru$", "ruk"]
+    - ["^dimala$", "dimaalak"]
+    - ["^dinl$", "dinlaka"]
+    - ["^bell$", "bellaka"]
+    - ["^heshg$", "heshgaka"]
+    - ["^jara$", "jara"]
+    - ["as$", "asak"]
+    - ["a$", "aak"]
+    - ["$", "ak"]
+  REL:
+    - ["^bela$", "belaabit"]
+    - ["^(dimaal|bell|heshg|dinl|heshiig)$", "$1abit"]
+    - ["a$", "aabit"]
+    - ["^(.*)$", "$1bit"]
+  INF:
+    - ["^belluu$", "bellu"]
+    - ["^bellu$", "belluvu"]
+    - ["^hesshug$", "hesshugu"]
+    - ["^dimmul$", "dimmulu"]
+    - ["^(dimaal|bell|heshg)$", "$1aha"]
+    - ["^dinl$", "dinlaha"]
+    - ["^(dinlas|bellas|heshgas)$", "$1a"]
+    - ["^dimaalas$", "dimalas"]
+    - ["^heshiigas$", "heshigas"]
+    - ["^belaas$", "belas"]
+    - ["^(.*)$", "$1"]
+  IMP:
+    - ["^dimala$", "dinl"]
+    - ["^heshiga$", "heshga"]
+    - ["^dimaalas$", "dimalas"]
+    - ["^belaas$", "belas"]
+    - ["^heshiigas$", "heshigas"]
+    - ["^belluu$", "bellu"]
+    - ["^(.*)$", "$1"]
+
+  # --- Post-inflection modifiers ---
+  POSS:
+    - ["^Chani$", "Chani’s"]
+    - ["^(.*)$", "$1"]
+  OBJ:
+    - ["^ru$", "ruk"]
+    - ["^(rush|ruk|rum)$", "$1"]
+    - ["sh$", "shii"]
+    - ["aaha$", "aahao"]
+    - ["ii$", "iiho"]
+    - ["u$", "uho"]
+    - ["a$", "akaa"]
+    - ["$", "ho"]
+  SACR:
+    - ["^(.*)$", "al-$1"]
+  SACR_JOIN:
+    - ["^(.*)$", "al$1"]
+  ADJ:
+    - ["i$", "ii"]
+    - ["$", "ii"]
+  NEG:
+    - ["a$", "araha"]
+    - ["$", "hama"]
+  NEG_OBJ:
+    - ["^(.*)$", "$1-ho"]
+
+targets:
+  transliteration:
+    column: translation
+    fallback: require-explicit
+    capPolicy: ApplyCap
+  ipa:
+    fallback:
+      convertFrom: transliteration
+    capPolicy: NoOp
+    # Ordered grapheme conversion; see README for scope and sources.
+    post:
+      - ["A", "a"]
+      - ["B", "b"]
+      - ["C", "c"]
+      - ["D", "d"]
+      - ["E", "e"]
+      - ["F", "f"]
+      - ["G", "g"]
+      - ["H", "h"]
+      - ["I", "i"]
+      - ["J", "j"]
+      - ["K", "k"]
+      - ["L", "l"]
+      - ["M", "m"]
+      - ["N", "n"]
+      - ["O", "o"]
+      - ["P", "p"]
+      - ["Q", "q"]
+      - ["R", "r"]
+      - ["S", "s"]
+      - ["T", "t"]
+      - ["U", "u"]
+      - ["V", "v"]
+      - ["W", "w"]
+      - ["X", "x"]
+      - ["Y", "y"]
+      - ["Z", "z"]
+      - ["([dst])[’']h", "$1·h"]
+      - ["cch", "tʃː"]
+      - ["ddh", "ðː"]
+      - ["ssh", "ʃː"]
+      - ["tth", "θː"]
+      - ["rr", "ʀː"]
+      - ["ch", "tʃ"]
+      - ["sh", "ʃ"]
+      - ["th", "θ"]
+      - ["dh", "ð"]
+      - ['([bdfgjklmnpqstvwyz])\1', '$1ː']
+      - ["aa", "aː"]
+      - ["ii", "iː"]
+      - ["uu", "uː"]
+      - ["[’']", "ʔ"]
+      - ["r", "ɾ"]
+      - ["ʀ", "r"]
+      - ["j", "dʒ"]
+      - ["y", "j"]
+      - ["·", ""]
+  dinlih:
+    fallback:
+      convertFrom: transliteration
+    capPolicy: NoOp
+    post:
+      - ["’", "'"]

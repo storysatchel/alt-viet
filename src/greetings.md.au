@@ -1,0 +1,35 @@
+# Greetings & phrasebook
+
+Documented Neo-Chakobsa greetings and expressions from David J. Peterson's Chakobsa wiki, rendered via Audition (`au -s`) from `lexicon.csv` and `morphology.yaml`. Hover any rendered word to see its underlying Audition gloss.
+
+## Common greetings
+
+> __hello#CAP greeting__  
+> "Hello, greetings" (`sa` greeting particle + `fadla`)
+
+> __day#CAP good__  
+> "Good day, good afternoon" (`fizib` day + `gaha` good)
+
+> __water#1PL#POSS#CAP water#2SG#POSS#ALL__  
+> "Welcome" (lit. *our water to your water*; compare *ekkerim a-kairash*)
+
+## Gratitude (inflected verbs & prepositions)
+
+In Neo-Chakobsa, the benefactive preposition `ru` ("to, for") inflects for the person and number of its object (`rush` 2SG, `ruk` 2PL), while `fadil` ("to thank") inflects for subject person and number (`-ii` 1SG, `-im` 1PL).
+
+> __thank#IMPF#1SG#CAP to#2SG#OBJ__  
+> "Thank you" (I thank you, sg.)
+
+> __thank#IMPF#1SG#CAP to#2PL#OBJ__  
+> "Thank you" (I thank you, pl.)
+
+> __thank#IMPF#1PL#CAP to#2PL#OBJ__  
+> "Thank you" (we thank you, pl.)
+
+## Idioms
+
+> __whisper#IMPF#3SG#CAP unseen#SACR__  
+> "The universe is whispering"
+
+> __whisper#CAP unseen#SACR__  
+> *Lisan al-Gaib* (clipped form)
