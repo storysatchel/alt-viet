@@ -10,7 +10,7 @@
 <legend>Show</legend>
 </fieldset>
 
-Hover, focus or tap a word for its gloss. Each block lists, in order: the modern standard text; the Đàng Ngoài (northern) standard; the Đàng Trong (southern) standard; then provisional IPA for each.
+Hover, tap or focus a word on the first line of a block for its gloss. Each block lists, in order: the modern standard text; the Đàng Ngoài (northern) standard; then provisional IPA for the Đàng Ngoài and the Đàng Trong standards. The Đàng Trong spelling is not shown because it is identical to the modern text (a test checks this).
 
 ## R01
 

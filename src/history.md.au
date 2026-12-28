@@ -1,0 +1,92 @@
+# Timeline: what is documented, what is invented
+
+This page fixes the alternate history behind the workshop. It was written after asking whether the first
+choice of divergence, *Quang Trung survives his 1792 illness*, could change the language at all. It could not
+change much, and the reasons are below. Labels used throughout:
+
+- **[D]** documented in the sources on the [sources page](sources.html), at the evidence grade shown there;
+- **[C]** contested or only partly supported;
+- **[S]** speculation: invented for this workshop.
+
+## Short answer
+
+<div class="frame-note" role="note">
+<strong>Is an earlier divergence needed?</strong> For sound change, yes. By 1792 almost every large
+change that separates Vietnamese from its ancestors had already happened [D]. A script or schooling policy,
+which is what a Quang Trung divergence offers, can plausibly shift vocabulary and register within two centuries, but
+there is no known mechanism by which it changes how people pronounce their language. What does produce
+dialect-level difference is separation: two courts, two capitals, two prestige norms. That is why the
+workshop's divergence is the persistence of the Trịnh–Nguyễn partition [S]. Even so, it yields two documented
+dialect profiles, not a new language.
+</div>
+
+## What had already happened by 1651 [D]
+
+| Feature | Settled by | Basis |
+| --- | --- | --- |
+| Three tones from laryngeal final consonants, later split into six by the loss of voicing contrasts in initials | before the 10th century for the three-way system; the six-tone system is the Middle Vietnamese one | Haudricourt 1954 and the later literature (LNG-4, E2) |
+| A large layer of Chinese loanwords (Sino-Vietnamese) read in Vietnamese pronunciation | during the first millennium CE | Maspero's use of these loans in LNG-4 (E2) |
+| Initial clusters *bl-*, *ml-*, *tl-* | still written in the 17th-century missionary dictionaries; documented by Gregerson and others | LNG-1, LNG-2 (E2) |
+| Southward expansion and the start of dialect divergence | from the late 15th century | LNG-1 (E2), LNG-5 (E3) |
+
+The one change that was still running in the late 18th century was the loss of those clusters: one search
+excerpt says *tl* > *tr* was complete "by the end of the 18th century" (LNG-3, **E3, not verified**). This is why
+the workshop's sound-change layer is about clusters, and why it is small.
+
+## Candidate divergences considered
+
+| Candidate | What is documented | What it could change | Verdict |
+| --- | --- | --- | --- |
+| **A. Quang Trung survives 1792** (the research bundle's first choice) | He died in 1792; the Viện Sùng chính translation bureau (1791), Nôm in the first examinations, and a planned capital at Vinh are documented (LNG-7, E3; HIST-1, HIST-2) | Script policy, schooling, register, perhaps the vocabulary of administration. No mechanism for phonology | Kept as researched background (see `research/`), not used for the language layer |
+| **B. Hồ Quý Ly's Nôm programme survives the 1407 Ming conquest** | Nôm translations of classics under Hồ Quý Ly, 1400–1407; the Ming occupation 1407–1427 (HIST-1, HIST-12) | Less re-sinicisation of the written language; again vocabulary and script, not phonology | Not chosen; a good divergence for a *script* workshop |
+| **C. The southward advance is slower or stops** | Vietnamese expanded south into Cham and Khmer lands from the late 15th century (LNG-1, LNG-5) | Contact effects on the southern dialects. Large, but no source on Cham or Khmer contact was read for this workshop | Plausible and probably the strongest, but would need specialist sources; not modelled |
+| **D. The Gianh partition never ends** | Two ruling houses, Trịnh in Đàng Ngoài and Nguyễn in Đàng Trong, with the border mostly at the Gianh River, from 1627 to 1777; the two regions developed their own cultures (LNG-5, E3) | Separate courts and prestige norms; dialect differences of the kind already documented between north and south (LNG-1, HIST-14) | **Chosen** for the sound-change layer |
+
+## The divergence used here [S]
+
+> The peace along the Gianh River, made in the 1670s, holds. The Tây Sơn rising of 1771 does not unify the
+> country. Đàng Ngoài (court at Thăng Long) and Đàng Trong (court at Phú Xuân) remain separate states into the
+> 21st century, each standardising the speech of its own capital region.
+
+Everything after the truce is **[S]**. The two states and their standards do not exist.
+
+What the workshop does with this:
+
+1. Both states inherit the same 1651 forms [D].
+2. Each applies the sound changes that are documented for its dialect area: *bl* > *gi* in the north and *tr* in
+   the south; *ml* > *nh* in the north and *l* in the south; *tl* > *tr* in both [D, LNG-1].
+3. Each court writes its own speech down. Đàng Ngoài spells *giời, nhời, giăng*; Đàng Trong spells *trời, lời, trăng*,
+   which is also what modern quốc ngữ does [D for the modern spelling; S that two courts would spell differently].
+4. The provisional IPA for each standard follows documented Hanoi and Saigon contrasts: *tr* and *ch* merge in the
+   north while *tr* stays retroflex in the south; *d, gi, r* are /z/ in the north and /j/ or /ɹ/ in the south; *v* is /j/
+   in the south; *s* is retroflex in the south; the hỏi and ngã tones merge in the south [D in outline, LNG-1 and HIST-14;
+   the transcriptions are this project's approximations].
+
+So the sound changes are real. Only their attachment to two separate states is invented.
+
+## Counterarguments the workshop does not hide
+
+- The real border lay inside the Central dialect area, and the south was settled mostly by migrants after
+  1700. Mapping "north dialect" to Đàng Ngoài and "south dialect" to Đàng Trong is a simplification [C]
+  (LNG-6 on Central varieties).
+- Two states might have stayed linguistically closer than the real regions, through trade, migration and
+  shared Chinese-character literacy. Or they might have drifted further. There is no evidence either way [S].
+- Writing down one's own dialect is a choice. In the real record the south and the north ended up with one
+  orthography that follows neither pronunciation exactly [D].
+- The modelled change is small: three corpus words (*lời, trẻ, trên*) carry a documented cluster. That is the honest size
+  of a sound-change layer that rests only on documented changes.
+- Dating the end of cluster simplification rests on an excerpt (LNG-3, E3).
+
+## Real record and alternate history side by side
+
+| When | Real record [D] | In this alternate history [S] |
+| --- | --- | --- |
+| 1651 | Cluster initials written *bl, ml, tl* in the missionary dictionary | Same |
+| 1627–1672 | Trịnh–Nguyễn war, then the Gianh border | Same |
+| 1670s | The two houses keep the border | The border holds for good |
+| 1771–1802 | Tây Sơn rising; unification under the Nguyễn in 1802 | No unification |
+| 1791–1792 | Quang Trung founds the Viện Sùng chính and dies | Not used |
+| today | One standard spelling; pronunciations differ by region | Two standards, each spelling its own speech |
+
+The story itself is a traditional-legend retelling and makes no claim about any of this. It is just a text to
+run the rules on.

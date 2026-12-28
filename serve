@@ -1,5 +1,4 @@
 #!/bin/bash
-
-# -o: open the index page in a browser once the server is running
-# -c-1: disable caching
-bunx http-server -o -c-1 -p 3000 docs
+# Serve the built site locally. Run ./build first.
+# -c-1 disables caching.
+bunx http-server -c-1 -p 3000 docs

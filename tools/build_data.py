@@ -217,8 +217,10 @@ def render_story(data):
         "<legend>Show</legend>",
         "</fieldset>",
         "",
-        "Hover, focus or tap a word for its gloss. Each block lists, in order: the modern standard text; the "
-        "Đàng Ngoài (northern) standard; the Đàng Trong (southern) standard; then provisional IPA for each.",
+        "Hover, tap or focus a word on the first line of a block for its gloss. Each block lists, in order: the modern "
+        "standard text; the Đàng Ngoài (northern) standard; then provisional IPA for the Đàng Ngoài and the "
+        "Đàng Trong standards. The Đàng Trong spelling is not shown because it is identical to the modern text "
+        "(a test checks this).",
         "",
     ]
     for seg in data.segments:
@@ -238,16 +240,16 @@ def render_interlinear(data):
         "",
         "One table per segment. Every word is a lexicon entry; the *lexeme* column is the id used in the "
         "Audition source, so two words that look alike are never confused. "
-        "SV marks Sino-Vietnamese words. The glosses are an English working translation.",
+        "The last column marks Sino-Vietnamese words. The glosses are an English working translation.",
         "",
     ]
     for seg in data.segments:
         lines += [f"## {seg['id']}", "", f"{seg['vi']}", "", f"*{seg['en']}*", "",
-                  "| Word | Lexeme | Gloss | POS | |", "| --- | --- | --- | --- | --- |"]
+                  "| Word | Lexeme | Gloss | POS | Sino-Vietnamese |", "| --- | --- | --- | --- | --- |"]
         for t in segment_tokens(data, seg["id"]):
             if t["kind"] != "word":
                 continue
-            sv = "SV" if t["sv"] else ""
+            sv = "yes" if t["sv"] else "no"
             lines.append(f"| {t['token']} | `{au_id(t['lexeme_id'])}` | {t['token_gloss']} | {t['pos']} | {sv} |")
         lines.append("")
     return "\n".join(lines).rstrip() + "\n"

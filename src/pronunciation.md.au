@@ -1,0 +1,50 @@
+# Pronunciation
+
+**Provisional.** The IPA on this site is a broad, automatic transcription of the spelling produced by Audition
+rules (`ipa_prepare`, `ipa_onsets_*`, `ipa_nuclei`, `ipa_codas` in `src/morphology.yaml`). It has not been checked
+by a speaker or against a phonetic description, and it is not a recording or an analysis of anyone's speech. Check it
+against the sources before relying on it: Kirby 2011 (HIST-16) and Phạm & McLeod 2016 (HIST-14), neither of which has been
+read in full for this workshop.
+
+No audio is included. The template this site came from had speech engines tuned to a different language; none has
+been validated for Vietnamese, and unverified pronunciation would teach errors.
+
+## Two profiles
+
+Both profiles start from the same spelling-to-sound table and differ in the ways documented between the northern
+(Hanoi) and southern (Saigon) speech (LNG-1):
+
+| Spelling | Đàng Ngoài (Hanoi-like) | Đàng Trong (Saigon-like) |
+| --- | --- | --- |
+| *tr-* | /c/, the same as *ch-* | /ʈ/ |
+| *d-, gi-* | /z/ | /j/ |
+| *r-* | /z/ | /ɹ/ |
+| *v-* | /v/ | /j/ |
+| *s-* | /s/ | /ʂ/ |
+| *x-* | /s/ | /s/ |
+| hỏi and ngã tones | different | one tone |
+
+Tone letters are this project's approximations of the six tones, not measurements:
+
+| Tone | Example | Đàng Ngoài | Đàng Trong |
+| --- | --- | --- | --- |
+| ngang (level) | xưa | __@ipa_dn yesteryear_01__ | __@ipa_dt yesteryear_01__ |
+| huyền (grave) | ngày | __@ipa_dn day_01__ | __@ipa_dt day_01__ |
+| hỏi (hook) | nhỏ | __@ipa_dn small_01__ | __@ipa_dt small_01__ |
+| ngã (tilde) | giữ | __@ipa_dn keep_01__ | __@ipa_dt keep_01__ |
+| sắc (acute) | nước | __@ipa_dn water_01__ | __@ipa_dt water_01__ |
+| nặng (dot) | một | __@ipa_dn one_01__ | __@ipa_dt one_01__ |
+
+## How the rules work
+
+Audition's `normalize: NFD` option splits each letter into a base letter and its combining marks, so the five tone
+marks are single characters the rules can find. Each syllable is wrapped in markers, its tone mark is moved to the
+end as a digit, onsets, vowels and final consonants are converted in that order, and the digit finally becomes tone
+letters. Named rule groups (`rules:` in the YAML) are shared between the two profiles, which differ only in the onset
+group and the tone letters. Both options were added to Audition for this site; see [About](about.html).
+
+## Not modelled
+
+Stress is not an issue in Vietnamese, but these are ignored: the labialisation of final *-ng* and *-c* after rounded
+vowels, the raising of vowels before *-nh* and *-ch* in the north, the glottalisation details of the tones, regional
+vowel mergers, and connected-speech effects. A speaker reading the IPA will see differences.
