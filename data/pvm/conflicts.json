@@ -1,0 +1,127 @@
+{
+  "_comment": "Disagreements between scholars (or between a scholar's earlier and later work), recorded rather than resolved. 'position' is the compiler's neutral summary; 'quote' is verbatim from the named source. status: open = no resolution in the sources read; revised-by-author = the same author changed position in a later text. Sources that were only seen as search excerpts or via another author are marked in the position text.",
+  "conflicts": [
+    {
+      "id": "CF-TERMINOLOGY",
+      "topic": "What 'Proto-Viet-Muong' (PVM) and 'PV' denote",
+      "status": "open",
+      "positions": [
+        {"holder": "Ferlus 2004", "source": "FER2004", "locator": "§1, p.297", "position": "PVM = Proto-Vietic and VM = Vietic: Viet-Muong is the name of the whole group.", "quote": "VM: Viet-Muong (=Vietic). PVM: Proto-Viet-Muong (=Proto-Vietic)"},
+        {"holder": "Sidwell & Alves 2021", "source": "SID2021", "locator": "Abstract, p.166", "position": "Viet-Muong (VM) is one of five principal subgroups of Vietic, next to Thavung-Malieng, Chut-Arem, Pong-Toum and Cuoi-Tho; its ancestor is not proto-Vietic.", "quote": "five principal sub-groups: Thavung-Malieng (TM), Chut-Arem, Pong-Toum, Cuoi-Tho, and Viet-Muong (VM)"},
+        {"holder": "Ferlus 1992", "source": "FER1992", "locator": "p.111, 'Le proto vietnamien'", "position": "PV = proto vietnamien, the stage before spirantisation and devoicing, explaining Vietnamese only; PVM explains all VM languages.", "quote": "Le système phonétique du proto vietnamien (PV)"},
+        {"holder": "Ferlus 1999", "source": "FER1999", "locator": "opening section", "position": "PV = proto-vietique, mother of all eight subgroups.", "quote": "appelée proto-vietique (PV)"}
+      ],
+      "note": "The same abbreviation PV therefore means 'proto-Vietnamese' in FER1992 and 'proto-Vietic' in FER1999. Any implementation must carry the stage label the source used."
+    },
+    {
+      "id": "CF-IMPLOSIVE-BILABIAL",
+      "topic": "Proto-Vietic labial reflected by Viet m: prenasalised */mb/, glottalised */ʔb/ or implosive */ɓ/",
+      "status": "revised-by-author",
+      "positions": [
+        {"holder": "Maspero 1912, Sokolovskaya 1978, Barker 1963 (as reported by Vu 2019)", "source": "VU2019", "locator": "§'Discussion', p.160", "position": "prenasalised */mb/", "quote": "reconstructed the ProtoVietic */mb/"},
+        {"holder": "Haudricourt 1950, Gregerson 1969, Ferlus 1982 (as reported by Vu 2019)", "source": "VU2019", "locator": "p.160", "position": "glottalised */ʔb/. The HAL revision of Ferlus 1982 (read directly) instead posits preglottalised */ɓ ɗ ʄ/, so Vu's attribution may refer to the 1982 print.", "quote": "reconstructed */Ɂb/"},
+        {"holder": "Diffloth 1989, 1990; Nguyễn Tài Cẩn 1995; Ferlus 1991, 2014; Nguyễn Văn Lợi 2010; Shimizu 2015 (as reported by Vu 2019)", "source": "VU2019", "locator": "p.160", "position": "implosive */ɓ/", "quote": "reconstructed proto-Vietic implosive */ɓ/, a voiced implosive bilabial stop."},
+        {"holder": "Vu 2019", "source": "VU2019", "locator": "p.160 and Abstract p.143", "position": "Favours */ɓ/ but argues the underlying correspondence must be revised: Viet /m/ and /b/ against Vietic *b and *p, not /m/ alone.", "quote": "I am in favor of the reconstruction of */ɓ/."},
+        {"holder": "Ferlus 1982 (HAL revision)", "source": "FER1982", "locator": "§12, p.101", "position": "Reconstructs a stratum of preglottalised */ɓ ɗ ʄ/; irregular Mường b/d ~ Viet v/d reinterpreted as loan artefacts.", "quote": "il s’est formé une strate de préglottalisées */ɓ ɗ ʄ/"}
+      ]
+    },
+    {
+      "id": "CF-TONOGENESIS-MECHANISM",
+      "topic": "Origin of the sắc-nặng and hỏi-ngã tone pairs",
+      "status": "open",
+      "positions": [
+        {"holder": "Haudricourt 1954", "source": "HAU1954", "locator": "preprint pp.15-16", "position": "Coda -ʔ gave a rising tone (sắc-nặng), coda -h a falling tone (hỏi-ngã); then initial devoicing split three tones into six.", "quote": "the increase in vocal fold tension in anticipation of the coda glottal stop produces a rising tone"},
+        {"holder": "Diffloth 1989 (as reported by Ferlus 2004)", "source": "FER2004", "locator": "§5, p.302", "position": "Proto-AA creaky vs clear voice; in Proto-Vietic there was no final glottal stop, and sắc-nặng reflects earlier creaky voice.", "quote": "Gérard Diffloth (1989) made the hypothesis that Proto-AA had a two-way contrast, creaky voice vs clear voice"},
+        {"holder": "Gage 1985 (as reported by Ferlus 2004)", "source": "FER2004", "locator": "§4, p.301", "position": "Mon-Khmer -ʔ corresponds to Viet sắc-nặng and also to ngang-huyền, an apparent counter-example to Haudricourt.", "quote": "William A. Gage (1985) remarked that a final glottal stop -ʔ in Mon-Khmer languages can be related with Vietnamese words in sắc-nặng (expected correspondences) as well as with ngang-huyền (unexpected correspondences)"},
+        {"holder": "Ferlus 2004", "source": "FER2004", "locator": "§6, p.305; §8", "position": "Rejects a Proto-AA creaky voice; derives constriction and loss of -ʔ from the tense/lax contrast on sesquisyllable vs monosyllable in Early PVM under Chinese influence.", "quote": "the phonetic features in question can hardly originate from a \"Proto-AA creaky voice\""},
+        {"holder": "Sokolovskaya 1978 (as described by Sidwell & Alves 2021)", "source": "SID2021", "locator": "Table 1, p.172", "position": "Proto-Vietic treated as non-tonal and non-glottalised.", "quote": "Proto-Vietic treated as non-tonal, non-glottalized"},
+        {"holder": "Thurgood 2002 (as excerpted in the Phonetica 2004 article listing; search excerpt only)", "source": "MICHAUD2004", "locator": "excerpt, not read in full", "position": "Claims that present-day Vietnamese final stops co-occur with glottal closure and that this goes back a long way. The text of the article was not read; treat as a lead only.", "quote": "Thurgood [2002, pp. 337-341] claims that present-day Vietnamese final stops co-occur with glottal closure"}
+      ]
+    },
+    {
+      "id": "CF-TONOGENESIS-INDEPENDENCE",
+      "topic": "Single Late-PVM tonogenesis vs independent development in subgroups",
+      "status": "open",
+      "positions": [
+        {"holder": "Ferlus 2004", "source": "FER2004", "locator": "§9, p.312", "position": "The loss of -ʔ in sesquisyllables but not monosyllables marks the birth of the VM branch and created the first tonal contrast.", "quote": "The loss of final glottal stop -ʔ in sesquisyllables, but not in monosyllables, between Early PVM and Late PVM, created the condition for the emergence of the first tonal contrast."},
+        {"holder": "Sidwell & Alves 2021", "source": "SID2021", "locator": "Abstract, p.166", "position": "Syllable restructuring and tonogenesis developed largely independently among Vietic subgroups, with broad areal convergence.", "quote": "have developed largely independently among subgroups"}
+      ]
+    },
+    {
+      "id": "CF-SPIRANTISATION-DATE",
+      "topic": "When medial obstruents spirantised",
+      "status": "open",
+      "positions": [
+        {"holder": "Ferlus 1982 (HAL revision)", "source": "FER1982", "locator": "§14 (Conclusions), p.103", "position": "No firm date; it seems to precede the consonant confusions that split the tones.", "quote": "Il est difficile de proposer une date pour la spirantisation"},
+        {"holder": "Ferlus 2004", "source": "FER2004", "locator": "§9, p.311", "position": "Places spirantisation about the 12th century.", "quote": "about the XIIth century"}
+      ],
+      "note": "Both are Ferlus. FER1992 p.113 dates the consonant confusions to about the 11th century, which would make a 12th-century spirantisation later than the confusions, against FER1982."
+    },
+    {
+      "id": "CF-DEVOICING-DATE",
+      "topic": "When initial devoicing and the six-tone split happened",
+      "status": "open",
+      "positions": [
+        {"holder": "Ferlus 1982 (HAL revision)", "source": "FER1982", "locator": "§5.1, p.85", "position": "Six tones already formed by the 10th century (argued from Sino-Vietnamese preserving Chinese tone distinctions).", "quote": "au Xe le viêt avait déjà formé six tons et était donc susceptible d'avoir achevé son dévoisement"},
+        {"holder": "Ferlus 1992 (update 2014)", "source": "FER1992", "locator": "p.113", "position": "Confusions and tone bipartition seem to occur around the 11th century.", "quote": "semblent s'être produit vers le XIe siècle en vietnamien et en sino-vietnamien"}
+      ]
+    },
+    {
+      "id": "CF-NORTH-SOUTH-VOICING",
+      "topic": "Two reconstructions per etymon: voiceless (north) vs voiced (south) initial",
+      "status": "open",
+      "positions": [
+        {"holder": "Ferlus 1999 (listing)", "source": "FER1999", "locator": "'Troisième type', after the list", "position": "Gives each of 19 etyma two proto-Vietic forms differing only in initial voicing: nord p t c k, sud b d ɟ g.", "quote": "un même étymon de cette liste aura deux reconstructions en proto vietique qui ne se différencieront que par le trait ‘sourd’ ou ‘sonore’ de l’initiale de la syllabe tonique"},
+        {"holder": "Ferlus 1999 (comparative argument)", "source": "FER1999", "locator": "'Troisième type', after the list", "position": "Considers the correspondence an 'anomalie' and suggests the southern voiced forms may be the normal proto-Vietic ones, on the evidence of Khmu comparanda for 'pied' and 'téter' only.", "quote": "les formes normales en proto-vietique pourraient bien être les formes du sud avec leurs initiales occlusives sonores"}
+      ],
+      "note": "He also states that this argument is weak ('deux mots pour étayer une hypothèse c’est peu'). Prenasalised stops are explicitly rejected as the cause."
+    },
+    {
+      "id": "CF-GAO",
+      "topic": "Reconstruction of 'husked rice' (Viet gạo) and its nặng tone",
+      "status": "open",
+      "positions": [
+        {"holder": "Ferlus 1982 (HAL revision)", "source": "FER1982", "locator": "§10, type 2 (h-b), p.99", "position": "Listed under */k/ type 2: presyllable acting as voiced revoices the spirant; Mường kaaw´, Thavung ako³.", "quote": "kaaw´ gạo ako³"},
+        {"holder": "Ferlus 1999", "source": "FER1999", "locator": "'Deuxième type', table", "position": "*r-koˀ; presyllabic r devoiced the spirant and produced the low-series tone.", "quote": "*r-koˀ rᵊko³ (sách/rục) gạo riz décortiqué"},
+        {"holder": "Ferlus 2004", "source": "FER2004", "locator": "§9, pp.311-312", "position": "Early PVM rkoʔ; the nặng tone is unexpected because a sesquisyllable with final -ʔ should have lost it; explained by the soft presyllabic trill failing to create tenseness.", "quote": "The explanation is that the presyllabic trill r- presents a soft articulation"}
+      ]
+    },
+    {
+      "id": "CF-GLOTTAL-CONSTRICTION",
+      "topic": "Phonological status of final glottal constriction ˀ",
+      "status": "open",
+      "positions": [
+        {"holder": "Ferlus 2014", "source": "FER2014", "locator": "'Constriction glottale', PDF p.3", "position": "On vowels, ˀ may equally be read as a final glottal stop /vːʔ/, which etymology supports.", "quote": "cette constriction peut tout aussi bien être interprétée comme une occlusion glottale finale /vːʔ/"},
+        {"holder": "Ferlus 2014 against Sidwell", "source": "FER2014", "locator": "PDF p.3", "position": "On nasals, semivowels and liquids (mˀ nˀ ɲˀ ŋˀ wˀ jˀ rˀ lˀ) it is a different phenomenon and the /ʔ/ interpretation is not justified, 'contra Sidwell'. Sidwell's own text was not read.", "quote": "(contra Sidwell <Mon-Khmer.com>)"}
+      ]
+    },
+    {
+      "id": "CF-INVENTORY",
+      "topic": "PVM initial inventory differs between Ferlus's own versions",
+      "status": "revised-by-author",
+      "positions": [
+        {"holder": "Ferlus 1982 (HAL revision)", "source": "FER1982", "locator": "§2, p.84", "position": "Semivowel /w/; č and (ǰ); no aspirates; preglottalised ɓ ɗ ʄ.", "quote": "p t c č k ʔ b d ɟ (ǰ) g s h ɓ ɗ ʄ m n ɲ ŋ w l r j"},
+        {"holder": "Ferlus 1992", "source": "FER1992", "locator": "p.111, 'Le proto vietnamien'", "position": "PV includes aspirates pʰ tʰ kʰ and /w/; tʃ and (dʒ) with (ɕ) due to Chinese.", "quote": "pʰ p b ɓ m w"},
+        {"holder": "Ferlus 2014 (version mai 2005)", "source": "FER2014", "locator": "PDF p.2", "position": "Labial semivowel written v (not w); aspirates in brackets and infrequent; tʃ reconstructed but dʒ 'rare'.", "quote": "v j"}
+      ]
+    },
+    {
+      "id": "CF-VOWEL-LENGTH-MA",
+      "topic": "Form of 'rain' / Viet mưa",
+      "status": "open",
+      "positions": [
+        {"holder": "Ferlus 1999", "source": "FER1999", "locator": "'Premier type de disharmonie tonale'", "position": "*k-ma, no vowel length; junction variants [kᵊma] ~ [kʰma].", "quote": "restituable par *k-ma"},
+        {"holder": "Ferlus 2014", "source": "FER2014", "locator": "'Les reconstructions', PDF p.4", "position": "k-maː with long vowel; effective forms PPC kə̆maː and PMV kʰmaː.", "quote": "PVM k-maː “pluie” a deux formes effectives"}
+      ]
+    },
+    {
+      "id": "CF-SPIRANTISATION-ORIGIN",
+      "topic": "Cause of spirantisation of medial obstruents",
+      "status": "open",
+      "positions": [
+        {"holder": "Haudricourt 1965 (as reported by Ferlus 1982)", "source": "FER1982", "locator": "§6.2, p.89", "position": "A prefix /r-/, attested in common words, could be the origin.", "quote": "un préfixe /r-/, attesté dans des mots courants, pouvait être à l’origine de la spirantisation"},
+        {"holder": "Thompson 1976 (as reported by Ferlus 1982)", "source": "FER1982", "locator": "§6.2, p.89", "position": "Also envisaged spirantisation to explain Viet against Mường, but with phonetic arguments different from Ferlus's, and inferred PVM disyllables before Thavung data were known.", "quote": "les arguments phonétiques qu’il avance sont différents des nôtres"}
+      ]
+    }
+  ]
+}

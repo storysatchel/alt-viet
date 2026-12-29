@@ -17,9 +17,9 @@ concurrency:
 
 env:
   # The multi-target Audition with rule groups, `normalize` and multi-hop post
-  # rules. Pin to a ref; switch to `main` once gavmor/audition#5 is merged.
+  # rules. Pin to a ref; switch to `main` once gavmor/audition#5 and #6 are merged.
   AUDITION_REPO: gavmor/audition
-  AUDITION_REF: feat/sound-change-support
+  AUDITION_REF: feat/literal-columns
 
 jobs:
   build:

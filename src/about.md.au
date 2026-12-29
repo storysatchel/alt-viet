@@ -42,12 +42,17 @@ Building this site exposed five gaps in the multi-target Audition, fixed in one 
 4. curly quotes, guillemets and dashes were glued to words instead of being punctuation;
 5. an inline `__@target ...__` span could only name a target listed in `--targets`.
 
-CI builds against that branch until the pull request is merged.
+The [Proto-Viet-Muong page](pvm.html) needed a sixth, in a second pull request stacked on the first,
+[gavmor/audition#6](https://github.com/gavmor/audition/pull/6): a lexicon column was always parsed as a gloss, so
+reconstruction notation such as `*cin/cən` or `*-ŋamʔ (?)` was a pointer or a parse error. A target can now say
+`cell: verbatim` and its column is read as literal text. It is opt-in and changes nothing else.
+
+CI builds against the second branch (which contains the first) until the pull requests are merged.
 
 ## Build and test
 
 ```
-git clone https://github.com/gavmor/audition && cd audition && git checkout feat/sound-change-support && bun install
+git clone https://github.com/gavmor/audition && cd audition && git checkout feat/literal-columns && bun install
 AU=/path/to/audition/au ./build                         # writes docs/
 AU=/path/to/audition/au python3 -m unittest discover -s tests -v
 node --test tests/ui.test.mjs
